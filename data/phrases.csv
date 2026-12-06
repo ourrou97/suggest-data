@@ -77,7 +77,7 @@ the emperors new groove,4,trend,2026-11-17,2026-12-05,5,17,t
 the book was better,4,trend,2026-11-17,2026-12-05,5,18,t
 the secret life of walter mitty,6,trend,2026-11-17,2026-12-05,7,19,t
 sports,1,pop,2026-11-17,2026-11-19,4,1,s
-snoopy,1,pop,2026-11-17,2026-11-18,2,2,s
+snoopy,1,pop,2026-11-17,2026-12-06,3,2,s
 superhero,1,pop,2026-11-17,2026-12-05,4,3,s
 stray kids,2,pop,2026-11-17,2026-12-01,7,4,s
 demon slayer,2,pop,2026-11-17,2026-11-27,6,5,s
@@ -115,12 +115,12 @@ shaun the sheep,3,trend,2026-11-17,2026-12-05,3,18,s
 summer house,2,trend,2026-11-17,2026-11-19,6,19,s
 zelda,1,pop,2026-11-17,2026-11-18,3,0,z
 dragon ball z,3,pop,2026-11-17,2026-12-05,7,1,z
-legend of zelda,3,pop,2026-11-17,2026-11-18,6,2,z
+legend of zelda,3,pop,2026-11-17,2026-12-06,7,2,z
 zach bryan,2,pop,2026-11-17,2026-12-05,6,3,z
 new zealand,2,pop,2026-11-17,2026-11-29,5,4,z
 zara larsson,2,pop,2026-11-17,2026-11-22,5,5,z
 led zepelin,2,pop,2026-11-17,2026-11-20,5,6,z
-the legend of zelda,4,pop,2026-11-17,2026-11-18,6,7,z
+the legend of zelda,4,pop,2026-11-17,2026-12-06,7,7,z
 zenless zone zero,3,pop,2026-11-17,2026-11-24,6,8,z
 zoro,1,pop,2026-11-17,2026-11-18,3,9,z
 invader zim,2,pop,2026-11-17,2026-11-30,5,10,z
@@ -165,7 +165,7 @@ iron lung,2,pop,2026-11-17,2026-12-03,6,12,l
 lewd,1,pop,2026-11-17,2026-12-02,4,13,l
 linux,1,pop,2026-11-17,2026-11-24,3,14,l
 david lynch,2,pop,2026-11-17,2026-12-05,5,15,l
-lightning mcqueen,2,pop,2026-11-17,2026-11-19,2,16,l
+lightning mcqueen,2,pop,2026-11-17,2026-12-06,3,16,l
 solo leveling,2,pop,2026-11-17,2026-11-20,5,17,l
 kendrick lamar,2,pop,2026-11-17,2026-11-25,6,18,l
 liverpool,1,pop,2026-11-17,2026-11-19,2,19,l
@@ -178,7 +178,7 @@ lara croft,2,trend,2026-11-17,2026-11-22,5,5,l
 lazio,1,trend,2026-11-17,2026-11-25,4,6,l
 lollipop chainsaw,2,trend,2026-11-17,2026-11-18,2,7,l
 lebron sixers,2,trend,2026-11-17,2026-12-02,4,8,l
-lime scooter,2,trend,2026-11-17,2026-11-21,3,9,l
+lime scooter,2,trend,2026-11-17,2026-12-06,4,9,l
 lake norman,2,trend,2026-11-17,2026-11-21,3,10,l
 lauren hill,2,trend,2026-11-17,2026-11-28,6,11,l
 lost show,2,trend,2026-11-17,2026-12-01,4,12,l
@@ -316,7 +316,7 @@ fortnite,1,pop,2026-11-17,2026-11-18,3,18,f
 gravity falls,2,pop,2026-11-17,2026-12-05,7,19,f
 fauci,1,trend,2026-11-17,2026-11-18,2,0,f
 forza,1,trend,2026-11-17,2026-11-18,2,1,f
-festina lente,2,trend,2026-11-17,2026-11-18,2,2,f
+festina lente,2,trend,2026-11-17,2026-12-06,4,2,f
 fortnite sprites,2,trend,2026-11-17,2026-11-30,6,5,f
 funny science,2,trend,2026-11-17,2026-11-30,8,6,f
 fugees,1,trend,2026-11-17,2026-11-23,3,7,f
@@ -370,18 +370,18 @@ vera bradley purple paisley,4,trend,2026-11-17,2026-11-26,5,16,v
 victor gideon,2,trend,2026-11-17,2026-11-17,2,17,v
 vocaloid gumi,2,trend,2026-11-17,2026-11-28,5,18,v
 vampire teeth,2,trend,2026-11-17,2026-11-28,5,19,v
-yoshitomo nara,2,pop,2026-11-17,2026-11-18,5,0,y
+yoshitomo nara,2,pop,2026-11-17,2026-12-06,6,0,y
 y2k,1,pop,2026-11-17,2026-11-19,2,1,y
 new york,2,pop,2026-11-17,2026-11-30,5,2,y
 yungblud,1,pop,2026-11-17,2026-12-05,4,3,y
 make your own,3,pop,2026-11-17,2026-11-21,7,4,y
-yellowjackets,1,pop,2026-11-17,2026-11-18,3,5,y
+yellowjackets,1,pop,2026-11-17,2026-12-06,4,5,y
 yugioh,1,pop,2026-11-17,2026-11-18,3,6,y
 new york knicks,3,pop,2026-11-17,2026-11-30,9,7,y
 yoga,1,pop,2026-11-17,2026-11-18,3,8,y
-nara yoshitomo,2,pop,2026-11-17,2026-11-18,5,9,y
+nara yoshitomo,2,pop,2026-11-17,2026-12-06,6,9,y
 i think you should leave,5,pop,2026-11-17,2026-11-21,5,10,y
-yellow,1,pop,2026-11-17,2026-11-18,2,11,y
+yellow,1,pop,2026-11-17,2026-12-06,3,11,y
 how i met your mother,5,pop,2026-11-17,2026-12-05,5,12,y
 10 things i hate about you,6,pop,2026-11-17,2026-11-21,3,13,y
 lamine yamal,2,pop,2026-11-17,2026-11-27,6,14,y
@@ -390,8 +390,8 @@ yakuza,1,pop,2026-11-17,2026-11-19,3,16,y
 yamaha,1,pop,2026-11-17,2026-11-27,4,17,y
 yeat,1,pop,2026-11-17,2026-11-18,2,18,y
 neil young,2,pop,2026-11-17,2026-11-20,8,19,y
-yoshimoto,1,trend,2026-11-17,2026-11-17,2,0,y
-yoshitomo nara exhibition,3,trend,2026-11-17,2026-11-18,8,1,y
+yoshimoto,1,trend,2026-11-17,2026-12-06,4,0,y
+yoshitomo nara exhibition,3,trend,2026-11-17,2026-12-06,10,1,y
 you shall not pass,4,trend,2026-11-17,2026-11-27,5,2,y
 yoga alliance,2,trend,2026-11-17,2026-11-18,4,3,y
 you drew stars around my scars,6,trend,2026-11-17,2026-11-17,3,4,y
@@ -402,7 +402,7 @@ yahweh,1,trend,2026-11-17,2026-11-19,4,8,y
 yhwh,1,trend,2026-11-17,2026-11-18,3,9,y
 your own,2,trend,2026-11-17,2026-11-21,6,10,y
 yabujin,1,trend,2026-11-17,2026-11-28,4,11,y
-yellowstone rip,2,trend,2026-11-17,2026-11-18,3,12,y
+yellowstone rip,2,trend,2026-11-17,2026-12-06,5,12,y
 yokohama,1,trend,2026-11-17,2026-11-29,4,13,y
 yamal world cup,3,trend,2026-11-17,2026-11-27,4,14,y
 ye bear,2,trend,2026-11-17,2026-11-17,1,15,y
@@ -565,7 +565,7 @@ the last unicorn,3,pop,2026-11-17,2026-12-05,8,7,u
 uber,1,pop,2026-11-17,2026-11-18,2,8,u
 uma musume,2,pop,2026-11-17,2026-11-19,3,9,u
 usa,1,pop,2026-11-17,2026-11-18,2,10,u
-leeds united,2,pop,2026-11-17,2026-11-28,5,11,u
+leeds united,2,pop,2026-11-17,2026-12-06,6,11,u
 ufo,1,pop,2026-11-17,2026-11-19,3,12,u
 unstable smp,2,pop,2026-11-17,2026-11-27,6,13,u
 surfs up,2,pop,2026-11-17,2026-11-18,4,14,u
@@ -752,7 +752,7 @@ river phoenix,2,trend,2026-11-17,2026-11-25,5,5,r
 rene magritte,2,trend,2026-11-17,2026-11-17,1,6,r
 rick rolled,2,trend,2026-11-17,2026-12-04,4,7,r
 redhood,1,trend,2026-11-17,2026-11-22,4,8,r
-reggaeton,1,trend,2026-11-17,2026-11-17,1,9,r
+reggaeton,1,trend,2026-11-17,2026-12-06,3,9,r
 richard nixon,2,trend,2026-11-17,2026-12-04,5,10,r
 rowsdower,1,trend,2026-11-17,2026-11-17,2,11,r
 ren music,2,trend,2026-11-17,2026-11-18,2,12,r
@@ -856,7 +856,7 @@ disney balloon,2,trend,2026-11-17,2026-12-05,5,14,d
 do hard things,3,trend,2026-11-17,2026-11-21,3,15,d
 dave,1,trend,2026-11-17,2026-12-05,4,16,d
 downton abbey,2,trend,2026-11-17,2026-11-27,4,17,d
-dungeon crawler carl i am yelling,6,trend,2026-11-17,2026-11-27,11,18,d
+dungeon crawler carl i am yelling,6,trend,2026-11-17,2026-12-06,13,18,d
 drive by truckers,3,trend,2026-11-17,2026-11-19,6,19,d
 pokemon,1,pop,2026-11-17,2026-11-19,4,0,p
 one piece,2,pop,2026-11-17,2026-12-05,5,1,p
@@ -897,11 +897,11 @@ oliver tree,2,pop,2026-11-17,2026-11-18,3,11,o
 occupations,1,pop,2026-11-17,2026-12-02,4,13,o
 formula one,2,pop,2026-11-17,2026-12-05,5,14,o
 octopus,1,pop,2026-11-17,2026-12-05,4,17,o
-league of legends,3,pop,2026-11-17,2026-11-18,4,18,o
+league of legends,3,pop,2026-11-17,2026-12-06,5,18,o
 outer wilds,2,pop,2026-11-17,2026-11-29,6,19,o
 occupation,1,trend,2026-11-17,2026-12-02,5,0,o
 off campus garrett graham,4,trend,2026-11-17,2026-12-05,9,1,o
-orchid flower,2,trend,2026-11-17,2026-11-22,5,2,o
+orchid flower,2,trend,2026-11-17,2026-12-06,7,2,o
 oceanside ca,2,trend,2026-11-17,2026-11-28,6,3,o
 opera,1,trend,2026-11-17,2026-12-02,5,4,o
 olivia rodrigo you seem pretty sad for a girl so in love,12,trend,2026-11-17,2026-12-05,13,5,o
@@ -929,7 +929,7 @@ django unchained,2,pop,2026-11-17,2026-11-27,3,3,dj
 django,1,pop,2026-11-17,2026-11-21,2,4,dj
 djungelskog,1,pop,2026-11-17,2026-11-17,1,5,dj
 djokovic,1,pop,2026-11-17,2026-11-20,3,6,dj
-bruce lee dj,3,pop,2026-11-17,2026-11-17,1,7,dj
+bruce lee dj,3,pop,2026-11-17,2026-12-06,2,7,dj
 dj shadow,2,pop,2026-11-17,2026-11-17,1,8,dj
 pioneer dj,2,pop,2026-11-17,2026-11-23,2,9,dj
 dj smokey,2,pop,2026-11-17,2026-11-25,2,10,dj
@@ -1300,27 +1300,27 @@ xj 9,2,pop,2026-11-17,2026-11-17,1,7,xj
 jaguar xj,2,pop,2026-11-17,2026-11-17,1,8,xj
 xjr,1,pop,2026-11-17,2026-11-17,1,9,xj
 yeti,1,pop,2026-11-17,2026-11-20,2,3,ye
-yellowstone,1,pop,2026-11-17,2026-11-18,2,4,ye
+yellowstone,1,pop,2026-11-17,2026-12-06,3,4,ye
 yes band,2,pop,2026-11-17,2026-12-05,3,5,ye
 year of the horse,4,pop,2026-11-17,2026-12-05,3,7,ye
 eren yeager,2,pop,2026-11-17,2026-11-17,2,8,ye
 happy new year,3,pop,2026-11-17,2026-11-27,2,9,ye
 yes,1,pop,2026-11-17,2026-12-05,2,10,ye
-yellowstone national park,3,pop,2026-11-17,2026-11-24,3,11,ye
-yelena belova,2,pop,2026-11-17,2026-11-30,2,12,ye
+yellowstone national park,3,pop,2026-11-17,2026-12-06,4,11,ye
+yelena belova,2,pop,2026-11-17,2026-12-06,3,12,ye
 new year,2,pop,2026-11-17,2026-11-17,1,13,ye
 yeah yeah yeahs,3,pop,2026-11-17,2026-11-17,1,14,ye
 chinese new year,3,pop,2026-11-17,2026-11-17,1,15,ye
 the wonder years,3,pop,2026-11-17,2026-11-21,2,16,ye
-yellowstone show,2,pop,2026-11-17,2026-11-18,2,17,ye
-yellowcard,1,pop,2026-11-17,2026-11-18,2,18,ye
-king in yellow,3,pop,2026-11-17,2026-11-18,2,19,ye
-yellow stone,2,trend,2026-11-17,2026-11-30,4,2,ye
+yellowstone show,2,pop,2026-11-17,2026-12-06,3,17,ye
+yellowcard,1,pop,2026-11-17,2026-12-06,3,18,ye
+king in yellow,3,pop,2026-11-17,2026-12-06,3,19,ye
+yellow stone,2,trend,2026-11-17,2026-12-06,5,2,ye
 yes band logo,3,trend,2026-11-17,2026-12-05,3,3,ye
 yet,1,trend,2026-11-17,2026-11-20,3,4,ye
 bleach thousand year blood war,5,trend,2026-11-17,2026-12-01,3,6,ye
-mello yello,2,trend,2026-11-17,2026-11-20,3,7,ye
-white with pale yellow hearts,5,trend,2026-11-17,2026-11-28,4,8,ye
+mello yello,2,trend,2026-11-17,2026-12-06,5,7,ye
+white with pale yellow hearts,5,trend,2026-11-17,2026-12-06,5,8,ye
 are we there yet,4,trend,2026-11-17,2026-11-20,5,9,ye
 xsr,1,pop,2026-11-17,2026-11-17,1,0,xs
 xscape,1,pop,2026-11-17,2026-11-17,1,1,xs
@@ -1363,7 +1363,7 @@ avocado,1,pop,2026-11-17,2026-12-01,2,9,av
 avatar pandora,2,pop,2026-11-17,2026-11-21,3,10,av
 avatar the last airbender appa,5,pop,2026-11-17,2026-11-19,5,11,av
 pandora avatar,2,pop,2026-11-17,2026-11-21,3,12,av
-avenged seven fold,3,pop,2026-11-17,2026-11-17,1,13,av
+avenged seven fold,3,pop,2026-11-17,2026-12-06,2,13,av
 avatar movie,2,pop,2026-11-17,2026-11-19,2,14,av
 aviator nation,2,pop,2026-11-17,2026-11-24,2,15,av
 avett brothers,2,pop,2026-11-17,2026-11-17,1,16,av
@@ -1433,7 +1433,7 @@ jd vance,2,pop,2026-11-17,2026-11-17,1,1,jd
 jdm car,2,pop,2026-11-17,2026-11-19,2,2,jd
 jdm cars,2,pop,2026-11-17,2026-11-19,2,3,jd
 jdm toyota,2,pop,2026-11-17,2026-11-19,2,4,jd
-jd habibi,2,pop,2026-11-17,2026-11-17,1,5,jd
+jd habibi,2,pop,2026-11-17,2026-12-06,2,5,jd
 honda jdm,2,pop,2026-11-17,2026-11-19,2,6,jd
 jd salinger,2,pop,2026-11-17,2026-11-17,1,7,jd
 jdm bride,2,pop,2026-11-17,2026-11-19,2,8,jd
@@ -1454,7 +1454,7 @@ tf2 scout,2,pop,2026-11-17,2026-11-17,1,2,tf
 tft,1,pop,2026-11-17,2026-11-17,1,3,tf
 tf2 medic,2,pop,2026-11-17,2026-11-17,1,4,tf
 tfc,1,pop,2026-11-17,2026-11-22,2,5,tf
-tfb,1,pop,2026-11-17,2026-11-17,1,6,tf
+tfb,1,pop,2026-11-17,2026-12-06,2,6,tf
 tf2 engineer,2,pop,2026-11-17,2026-11-17,1,7,tf
 tf2 spy,2,pop,2026-11-17,2026-12-01,2,8,tf
 tf2 pyro,2,pop,2026-11-17,2026-11-17,1,9,tf
@@ -1508,7 +1508,7 @@ ahh real monsters,3,pop,2026-11-17,2026-11-17,1,16,ah
 ahti,1,pop,2026-11-17,2026-11-17,1,17,ah
 shin ah,2,pop,2026-11-17,2026-11-17,1,18,ah
 chips ahoy airpod,3,pop,2026-11-17,2026-11-17,1,19,ah
-scoops ahoy ice cream parlor,5,trend,2026-11-17,2026-11-18,3,0,ah
+scoops ahoy ice cream parlor,5,trend,2026-11-17,2026-12-06,4,0,ah
 xzibit,1,pop,2026-11-17,2026-11-17,1,0,xz
 obsession movie,2,pop,2026-11-17,2026-11-20,4,0,ob
 obsession,1,pop,2026-11-17,2026-11-20,2,1,ob
@@ -1557,7 +1557,7 @@ redbubble seller login,3,pop,2026-11-17,2026-11-30,5,8,re
 golden retriever,2,pop,2026-11-17,2026-11-22,2,9,re
 red dead redemption 2,4,pop,2026-11-17,2026-11-24,6,10,re
 rec room,2,pop,2026-11-17,2026-11-17,2,11,re
-regular show,2,pop,2026-11-17,2026-11-19,2,13,re
+regular show,2,pop,2026-11-17,2026-12-06,3,13,re
 red dwarf,2,pop,2026-11-17,2026-11-19,3,14,re
 rebel loon,2,pop,2026-11-17,2026-11-18,2,15,re
 redbubble australia,2,pop,2026-11-17,2026-11-29,5,16,re
@@ -1567,10 +1567,10 @@ retro computer,2,trend,2026-11-17,2026-11-22,5,7,re
 red japanese dragon,3,trend,2026-11-17,2026-11-28,8,9,re
 retro floral,2,trend,2026-11-17,2026-11-22,8,10,re
 retired social worker,3,trend,2026-11-17,2026-11-27,3,11,re
-regency era,2,trend,2026-11-17,2026-12-03,3,12,re
+regency era,2,trend,2026-11-17,2026-12-06,4,12,re
 real madrid logo,3,trend,2026-11-17,2026-12-01,4,13,re
 retro movie,2,trend,2026-11-17,2026-11-22,6,14,re
-registered flex offender,3,trend,2026-11-17,2026-11-27,2,15,re
+registered flex offender,3,trend,2026-11-17,2026-12-06,4,15,re
 revolver,1,trend,2026-11-17,2026-11-17,1,16,re
 retro horror,2,trend,2026-11-17,2026-12-05,6,17,re
 reason studios,2,trend,2026-11-17,2026-12-01,2,18,re
@@ -1592,7 +1592,7 @@ mccafferty,1,pop,2026-11-17,2026-11-30,3,15,mc
 scrooge mcduck,2,pop,2026-11-17,2026-12-04,2,16,mc
 rory mcilroy,2,pop,2026-11-17,2026-11-29,2,17,mc
 mckenna grace,2,pop,2026-11-17,2026-12-05,2,18,mc
-mcqueen,1,pop,2026-11-17,2026-11-17,1,19,mc
+mcqueen,1,pop,2026-11-17,2026-12-06,2,19,mc
 mcdaniel college,2,trend,2026-11-17,2026-11-17,1,1,mc
 tate mcrae sports car,4,trend,2026-11-17,2026-12-04,7,2,mc
 big ern mccracken,3,trend,2026-11-17,2026-11-30,4,3,mc
@@ -1738,7 +1738,7 @@ terraforming,1,trend,2026-11-17,2026-11-17,1,12,te
 tesla bumper,2,trend,2026-11-17,2026-11-18,3,13,te
 tenjin,1,trend,2026-11-17,2026-11-22,2,14,te
 texas aggies,2,trend,2026-11-17,2026-11-23,4,15,te
-tennis snoopy,2,trend,2026-11-17,2026-11-22,3,16,te
+tennis snoopy,2,trend,2026-11-17,2026-12-06,4,16,te
 teal mustard gray multicolor,4,trend,2026-11-17,2026-11-21,2,17,te
 terry hall,2,trend,2026-11-17,2026-11-17,1,18,te
 team skull,2,trend,2026-11-17,2026-11-21,2,19,te
@@ -1838,10 +1838,10 @@ dua lipa,2,pop,2026-11-17,2026-11-30,4,19,li
 life is better in flip flops,6,trend,2026-11-17,2026-11-24,4,4,li
 liberty university,2,trend,2026-11-17,2026-11-28,2,5,li
 little miss dogs,3,trend,2026-11-17,2026-12-05,3,6,li
-lisa marie presley,3,trend,2026-11-17,2026-11-17,1,7,li
+lisa marie presley,3,trend,2026-11-17,2026-12-06,2,7,li
 linda ronstadt,2,trend,2026-11-17,2026-11-30,5,8,li
 libertarian porcupine,2,trend,2026-11-17,2026-11-26,2,9,li
-lisa the painful,3,trend,2026-11-17,2026-11-17,1,10,li
+lisa the painful,3,trend,2026-11-17,2026-12-06,3,10,li
 live laugh lobotomy,3,trend,2026-11-17,2026-11-29,5,11,li
 liverpool city,2,trend,2026-11-17,2026-11-23,4,13,li
 lincoln cathedral,2,trend,2026-11-17,2026-11-24,2,14,li
@@ -2133,7 +2133,7 @@ executive standard sgs,3,pop,2026-11-17,2026-11-23,2,13,sg
 gibson sg,2,pop,2026-11-17,2026-11-17,1,14,sg
 sgs implementation std,3,pop,2026-11-17,2026-11-23,2,15,sg
 sgs test method,3,pop,2026-11-17,2026-11-23,2,16,sg
-wood pellet sgs,3,pop,2026-11-17,2026-11-23,2,17,sg
+wood pellet sgs,3,pop,2026-11-17,2026-12-06,3,17,sg
 sgs test report,3,pop,2026-11-17,2026-11-23,2,18,sg
 tested by sgs,3,pop,2026-11-17,2026-11-23,2,19,sg
 cvs,1,pop,2026-11-17,2026-12-05,2,0,cv
@@ -2189,7 +2189,7 @@ absolutely fabulous,2,pop,2026-11-17,2026-11-30,3,10,ab
 aba,1,pop,2026-11-17,2026-12-04,2,11,ab
 aboriginal art,2,pop,2026-11-17,2026-11-17,1,12,ab
 made in abyss,3,pop,2026-11-17,2026-11-30,3,13,ab
-abby lee miller,3,pop,2026-11-17,2026-11-17,1,14,ab
+abby lee miller,3,pop,2026-11-17,2026-12-06,2,14,ab
 abbey road,2,pop,2026-11-17,2026-11-24,2,15,ab
 abibas,1,pop,2026-11-17,2026-11-17,1,16,ab
 jack abbot,2,pop,2026-11-17,2026-11-17,1,17,ab
@@ -2233,7 +2233,7 @@ ice nine kills,3,pop,2026-11-17,2026-11-21,3,12,ni
 nissan,1,pop,2026-11-17,2026-12-02,2,13,ni
 ninja ninjesus,2,pop,2026-11-17,2026-11-21,2,14,ni
 nickelodeon,1,pop,2026-11-17,2026-11-17,1,15,ni
-nirvanna the band show,4,pop,2026-11-17,2026-11-19,3,16,ni
+nirvanna the band show,4,pop,2026-11-17,2026-12-06,4,16,ni
 niche,1,pop,2026-11-17,2026-11-17,1,17,ni
 little nightmares,2,pop,2026-11-17,2026-12-04,2,18,ni
 nina simone,2,pop,2026-11-17,2026-12-01,3,19,ni
@@ -2265,7 +2265,7 @@ kv2,1,pop,2026-11-17,2026-11-17,1,16,kv
 qatar,1,pop,2026-11-17,2026-11-28,2,1,qa
 qatar airways,2,pop,2026-11-17,2026-11-28,2,2,qa
 qatar airline,2,pop,2026-11-17,2026-11-28,2,3,qa
-doha qatar,2,pop,2026-11-17,2026-11-28,2,4,qa
+doha qatar,2,pop,2026-11-17,2026-12-06,3,4,qa
 qantas airlines,2,pop,2026-11-17,2026-12-02,3,5,qa
 i love qatar,3,pop,2026-11-17,2026-11-28,2,6,qa
 qatar 2022,2,pop,2026-11-17,2026-11-28,2,7,qa
@@ -2420,7 +2420,7 @@ funny vet,2,trend,2026-11-17,2026-11-30,5,16,fu
 funny toolbox,2,trend,2026-11-17,2026-12-05,4,17,fu
 twice kpop,2,pop,2026-11-17,2026-11-18,3,2,kp
 ive kpop,2,pop,2026-11-17,2026-11-27,4,3,kp
-seventeen kpop,2,pop,2026-11-17,2026-11-18,2,4,kp
+seventeen kpop,2,pop,2026-11-17,2026-12-06,3,4,kp
 kpmg,1,pop,2026-11-17,2026-11-17,1,5,kp
 babymonster kpop,2,pop,2026-11-17,2026-11-18,2,6,kp
 kpop demon hunters huntrix,4,pop,2026-11-17,2026-11-19,4,7,kp
@@ -2588,7 +2588,7 @@ usa peace,2,trend,2026-11-17,2026-11-29,3,2,us
 us grant,2,trend,2026-11-17,2026-11-17,1,3,us
 one piece usopp,3,trend,2026-11-17,2026-12-05,6,4,us
 the secret of us,4,trend,2026-11-17,2026-11-17,1,5,us
-jack hughes usa,3,trend,2026-11-17,2026-11-28,4,6,us
+jack hughes usa,3,trend,2026-11-17,2026-12-06,6,6,us
 i use math in real life,6,trend,2026-11-17,2026-12-01,3,7,us
 i used to be cool,5,trend,2026-11-17,2026-11-19,4,8,us
 ateez,1,pop,2026-11-17,2026-11-17,1,1,at
@@ -2641,7 +2641,7 @@ oel ngati kameie,3,pop,2026-11-17,2026-12-01,3,7,oe
 cyber city oedo 808,4,pop,2026-11-17,2026-11-24,2,8,oe
 aloha oe,2,pop,2026-11-17,2026-11-17,1,9,oe
 lake oeschinen,2,pop,2026-11-17,2026-11-29,2,10,oe
-oem,1,pop,2026-11-17,2026-11-17,1,11,oe
+oem,1,pop,2026-11-17,2026-12-06,2,11,oe
 oef,1,pop,2026-11-17,2026-11-20,2,12,oe
 cyber city oedo,3,pop,2026-11-17,2026-11-24,2,13,oe
 oecd,1,pop,2026-11-17,2026-11-28,2,14,oe
@@ -2707,7 +2707,7 @@ ryan reynolds,2,trend,2026-11-17,2026-11-21,3,5,ry
 economics,1,pop,2026-11-17,2026-11-21,2,0,ec
 echo and the bunnymen,4,pop,2026-11-17,2026-11-17,1,1,ec
 ecnl,1,pop,2026-11-17,2026-11-17,1,2,ec
-ecuador,1,pop,2026-11-17,2026-11-17,1,3,ec
+ecuador,1,pop,2026-11-17,2026-12-06,2,3,ec
 ecco2k,1,pop,2026-11-17,2026-11-17,1,4,ec
 ecnl soccer patch,3,pop,2026-11-17,2026-11-27,2,5,ec
 ecology,1,pop,2026-11-17,2026-11-21,2,6,ec
@@ -2715,7 +2715,7 @@ echidna,1,pop,2026-11-17,2026-11-17,1,7,ec
 eclectic,1,pop,2026-11-17,2026-11-23,2,8,ec
 london school of economics,4,pop,2026-11-17,2026-11-21,3,9,ec
 eclipse,1,pop,2026-11-17,2026-11-23,2,10,ec
-ecu,1,pop,2026-11-17,2026-11-17,1,11,ec
+ecu,1,pop,2026-11-17,2026-12-06,2,11,ec
 eco,1,pop,2026-11-17,2026-11-21,2,12,ec
 echo,1,pop,2026-11-17,2026-11-17,1,13,ec
 solar eclipse,2,pop,2026-11-17,2026-11-23,2,14,ec
@@ -2724,7 +2724,7 @@ ecstasy,1,pop,2026-11-17,2026-11-30,2,16,ec
 ecg,1,pop,2026-11-17,2026-11-23,2,17,ec
 ecca vandal,2,pop,2026-11-17,2026-11-17,1,18,ec
 echo bike,2,pop,2026-11-17,2026-11-17,1,19,ec
-ecuador flag,2,trend,2026-11-17,2026-11-17,1,0,ec
+ecuador flag,2,trend,2026-11-17,2026-12-06,3,0,ec
 eclipses science,2,trend,2026-11-17,2026-11-23,3,2,ec
 eclipses science funny,3,trend,2026-11-17,2026-11-23,3,3,ec
 eckerd college,2,trend,2026-11-17,2026-11-29,3,4,ec
@@ -2768,7 +2768,7 @@ blackpink,1,pop,2026-11-17,2026-12-01,2,9,bl
 black clover,2,pop,2026-11-17,2026-12-01,3,10,bl
 peaky blinders,2,pop,2026-11-17,2026-11-29,4,11,bl
 blue lock,2,pop,2026-11-17,2026-11-30,3,12,bl
-legally blonde,2,pop,2026-11-17,2026-11-18,2,13,bl
+legally blonde,2,pop,2026-11-17,2026-12-06,3,13,bl
 toronto blue jays,3,pop,2026-11-17,2026-12-05,5,14,bl
 cherry blossom,2,pop,2026-11-17,2026-12-04,2,15,bl
 blood orange,2,pop,2026-11-17,2026-11-30,3,16,bl
@@ -2873,7 +2873,7 @@ halibut,1,trend,2026-11-17,2026-11-17,1,13,ha
 haitian,1,trend,2026-11-17,2026-11-20,2,14,ha
 haddonfield,1,trend,2026-11-17,2026-11-17,1,15,ha
 hamsters,1,trend,2026-11-17,2026-11-22,2,16,ha
-habitat for humanity,3,trend,2026-11-17,2026-11-17,2,17,ha
+habitat for humanity,3,trend,2026-11-17,2026-12-06,4,17,ha
 ham,1,trend,2026-11-17,2026-11-22,2,18,ha
 cinema,1,pop,2026-11-17,2026-11-23,2,1,ci
 city,1,pop,2026-11-17,2026-11-23,2,2,ci
@@ -3035,31 +3035,31 @@ goblincore,1,trend,2026-11-17,2026-11-17,1,16,go
 gojo jujutsu kaisen,3,trend,2026-11-17,2026-11-27,8,17,go
 goalkeeper dad,2,trend,2026-11-17,2026-12-01,2,18,go
 golphin,1,trend,2026-11-17,2026-11-17,1,19,go
-seraphim cherub cherubim,3,pop,2026-11-17,2026-12-04,3,2,se
+seraphim cherub cherubim,3,pop,2026-11-17,2026-12-06,4,2,se
 seinfeld,1,pop,2026-11-17,2026-11-20,2,3,se
-severance,1,pop,2026-11-17,2026-11-17,1,5,se
+severance,1,pop,2026-11-17,2026-12-06,2,5,se
 selling,1,pop,2026-11-17,2026-11-27,2,6,se
 neil the seal,3,pop,2026-11-17,2026-12-04,4,7,se
 best selling,2,pop,2026-11-17,2026-12-05,4,8,se
 sell,1,pop,2026-11-17,2026-11-27,2,9,se
 seal,1,pop,2026-11-17,2026-12-04,2,10,se
-kikis delivery service,3,pop,2026-11-17,2026-11-17,2,11,se
-life series,2,pop,2026-11-17,2026-11-17,1,12,se
+kikis delivery service,3,pop,2026-11-17,2026-12-06,3,11,se
+life series,2,pop,2026-11-17,2026-12-06,2,12,se
 seattle seahawks,2,pop,2026-11-17,2026-12-04,2,13,se
 sewing,1,pop,2026-11-17,2026-11-17,1,14,se
 sea,1,pop,2026-11-17,2026-12-04,2,15,se
 seattle,1,pop,2026-11-17,2026-12-04,2,16,se
-seventeen,1,pop,2026-11-17,2026-11-17,1,17,se
-firefly serenity,2,pop,2026-11-17,2026-11-28,2,18,se
+seventeen,1,pop,2026-11-17,2026-12-06,2,17,se
+firefly serenity,2,pop,2026-11-17,2026-12-06,3,18,se
 seahawks,1,pop,2026-11-17,2026-12-04,2,19,se
 see you space cowboy,4,trend,2026-11-17,2026-11-29,8,0,se
 seaside florida,2,trend,2026-11-17,2026-12-04,4,1,se
 sewanee,1,trend,2026-11-17,2026-11-17,1,2,se
-seven,1,trend,2026-11-17,2026-11-17,1,3,se
-serenity by jan,3,trend,2026-11-17,2026-11-29,3,4,se
+seven,1,trend,2026-11-17,2026-12-06,3,3,se
+serenity by jan,3,trend,2026-11-17,2026-12-06,4,4,se
 seattle kraken,2,trend,2026-11-17,2026-12-04,7,5,se
 seneca rocks,2,trend,2026-11-17,2026-11-27,3,6,se
-server,1,trend,2026-11-17,2026-11-17,1,7,se
+server,1,trend,2026-11-17,2026-12-06,2,7,se
 seattle washington,2,trend,2026-11-17,2026-12-04,2,8,se
 sea shore san diego,4,trend,2026-11-17,2026-12-04,5,9,se
 sexi woman hot,3,trend,2026-11-17,2026-12-05,5,10,se
@@ -3088,7 +3088,7 @@ fnaf balls meme,3,pop,2026-11-17,2026-11-19,2,15,fn
 fnf rule 34,3,pop,2026-11-17,2026-11-21,2,16,fn
 fnaf movie,2,pop,2026-11-17,2026-11-19,2,17,fn
 fnaf israel,2,pop,2026-11-17,2026-11-27,3,18,fn
-fnaf mimic,2,pop,2026-11-17,2026-11-19,2,19,fn
+fnaf mimic,2,pop,2026-11-17,2026-12-06,3,19,fn
 puppet fnaf,2,trend,2026-11-17,2026-12-02,6,0,fn
 kbo,1,pop,2026-11-17,2026-11-17,1,0,kb
 kbg,1,pop,2026-11-17,2026-11-17,1,1,kb
@@ -3143,11 +3143,11 @@ citroen saxo vts,3,pop,2026-11-17,2026-11-17,1,19,vt
 pga tour,2,pop,2026-11-17,2026-11-17,1,0,pg
 pg tips,2,pop,2026-11-17,2026-11-25,2,1,pg
 pga,1,pop,2026-11-17,2026-11-17,1,2,pg
-pglang,1,pop,2026-11-17,2026-11-17,1,3,pg
+pglang,1,pop,2026-11-17,2026-12-06,2,3,pg
 pg tips monkey,3,pop,2026-11-17,2026-11-25,2,4,pg
 pg wodehouse,2,pop,2026-11-17,2026-11-17,1,5,pg
 pga championship,2,pop,2026-11-17,2026-11-17,1,6,pg
-pgl,1,pop,2026-11-17,2026-11-17,1,7,pg
+pgl,1,pop,2026-11-17,2026-12-06,2,7,pg
 pgr,1,pop,2026-11-17,2026-11-29,2,8,pg
 pg 13,2,pop,2026-11-17,2026-11-17,1,9,pg
 pgn,1,pop,2026-11-17,2026-11-19,2,10,pg
@@ -3183,7 +3183,7 @@ university of ottawa,3,pop,2026-11-17,2026-11-19,2,14,ot
 ottoman empire,2,pop,2026-11-17,2026-11-19,2,15,ot
 othello,1,pop,2026-11-17,2026-12-01,2,16,ot
 otto dix,2,pop,2026-11-17,2026-11-27,3,17,ot
-emu otori,2,pop,2026-11-17,2026-12-05,2,18,ot
+emu otori,2,pop,2026-11-17,2026-12-06,3,18,ot
 my other car is a,5,pop,2026-11-17,2026-12-01,2,19,ot
 otto von bismarck,3,trend,2026-11-17,2026-11-28,4,1,ot
 be excellent to each other,5,trend,2026-11-17,2026-12-01,6,3,ot
@@ -3318,39 +3318,39 @@ bne,1,pop,2026-11-17,2026-11-20,2,16,bn
 fc bnei sakhnin,3,pop,2026-11-17,2026-11-20,2,17,bn
 midnight bnha,2,pop,2026-11-17,2026-11-17,1,18,bn
 bnp paribas indian wells,4,pop,2026-11-17,2026-11-17,1,19,bn
-snowboard,1,pop,2026-11-17,2026-11-17,1,1,sn
+snowboard,1,pop,2026-11-17,2026-12-06,2,1,sn
 snake,1,pop,2026-11-17,2026-11-17,1,2,sn
-snorlax,1,pop,2026-11-17,2026-11-17,1,3,sn
+snorlax,1,pop,2026-11-17,2026-12-06,2,3,sn
 todd snider,2,pop,2026-11-17,2026-12-05,4,4,sn
-snowboarding,1,pop,2026-11-17,2026-11-17,1,5,sn
+snowboarding,1,pop,2026-11-17,2026-12-06,2,5,sn
 snl,1,pop,2026-11-17,2026-11-25,2,6,sn
 snail,1,pop,2026-11-17,2026-11-17,1,7,sn
 sneaky sasquatch,2,pop,2026-11-17,2026-11-27,3,8,sn
-snow,1,pop,2026-11-17,2026-11-17,1,9,sn
-snoop dogg,2,pop,2026-11-17,2026-11-23,3,10,sn
-peanuts snoopy,2,pop,2026-11-17,2026-11-29,6,11,sn
-snow strippers,2,pop,2026-11-17,2026-11-17,1,12,sn
-snow leopard,2,pop,2026-11-17,2026-11-29,2,13,sn
-snoopy peanuts,2,pop,2026-11-17,2026-11-29,3,14,sn
-snoopy christmas,2,pop,2026-11-17,2026-11-18,3,15,sn
-snowman,1,pop,2026-11-17,2026-11-17,1,16,sn
+snow,1,pop,2026-11-17,2026-12-06,2,9,sn
+snoop dogg,2,pop,2026-11-17,2026-12-06,4,10,sn
+peanuts snoopy,2,pop,2026-11-17,2026-12-06,8,11,sn
+snow strippers,2,pop,2026-11-17,2026-12-06,2,12,sn
+snow leopard,2,pop,2026-11-17,2026-12-06,3,13,sn
+snoopy peanuts,2,pop,2026-11-17,2026-12-06,4,14,sn
+snoopy christmas,2,pop,2026-11-17,2026-12-06,4,15,sn
+snowman,1,pop,2026-11-17,2026-12-06,2,16,sn
 snus,1,pop,2026-11-17,2026-11-30,2,17,sn
-snowflake,1,pop,2026-11-17,2026-11-17,1,18,sn
-snooker,1,pop,2026-11-17,2026-11-17,1,19,sn
-snoopy hiking,2,trend,2026-11-17,2026-11-18,4,0,sn
-snorks,1,trend,2026-11-17,2026-11-17,1,1,sn
-snowbowl,1,trend,2026-11-17,2026-11-17,1,2,sn
-snow leopard nature,3,trend,2026-11-17,2026-11-29,4,3,sn
+snowflake,1,pop,2026-11-17,2026-12-06,2,18,sn
+snooker,1,pop,2026-11-17,2026-12-06,2,19,sn
+snoopy hiking,2,trend,2026-11-17,2026-12-06,5,0,sn
+snorks,1,trend,2026-11-17,2026-12-06,2,1,sn
+snowbowl,1,trend,2026-11-17,2026-12-06,2,2,sn
+snow leopard nature,3,trend,2026-11-17,2026-12-06,5,3,sn
 snapper rocks,2,trend,2026-11-17,2026-11-20,2,4,sn
 snk,1,trend,2026-11-17,2026-11-29,3,5,sn
-snot,1,trend,2026-11-17,2026-11-17,1,6,sn
-snow in summer,3,trend,2026-11-17,2026-11-19,3,7,sn
+snot,1,trend,2026-11-17,2026-12-06,3,6,sn
+snow in summer,3,trend,2026-11-17,2026-12-06,4,7,sn
 snap on tools,3,trend,2026-11-17,2026-12-05,3,8,sn
-cute snoopy,2,trend,2026-11-17,2026-11-18,5,9,sn
-bfdi snowball,2,trend,2026-11-17,2026-11-19,3,11,sn
+cute snoopy,2,trend,2026-11-17,2026-12-06,6,9,sn
+bfdi snowball,2,trend,2026-11-17,2026-12-06,4,11,sn
 vending machine snacks,3,trend,2026-11-17,2026-12-05,4,12,sn
-collant pour casque de snow,5,trend,2026-11-17,2026-12-05,2,13,sn
-red baron snoopy,3,trend,2026-11-17,2026-11-19,4,14,sn
+collant pour casque de snow,5,trend,2026-11-17,2026-12-06,3,13,sn
+red baron snoopy,3,trend,2026-11-17,2026-12-06,5,14,sn
 death by snu snu,4,trend,2026-11-17,2026-11-30,5,15,sn
 zta,1,pop,2026-11-17,2026-11-17,1,0,zt
 ztt,1,pop,2026-11-17,2026-11-17,1,1,zt
@@ -3500,14 +3500,14 @@ wfl,1,pop,2026-11-17,2026-11-17,1,5,wf
 wfp,1,pop,2026-11-17,2026-11-17,1,6,wf
 wfr,1,pop,2026-11-17,2026-11-17,1,7,wf
 jimin,1,pop,2026-11-17,2026-11-17,1,1,ji
-jigsaw,1,pop,2026-11-17,2026-11-17,1,3,ji
+jigsaw,1,pop,2026-11-17,2026-12-06,2,3,ji
 jimmy buffett,2,pop,2026-11-17,2026-11-20,3,4,ji
 jiu jitsu,2,pop,2026-11-17,2026-12-05,2,5,ji
 jill valentine,2,pop,2026-11-17,2026-11-17,2,6,ji
 jiraiya,1,pop,2026-11-17,2026-11-29,2,7,ji
 jimny,1,pop,2026-11-17,2026-11-17,1,8,ji
 suzuki jimny,2,pop,2026-11-17,2026-11-29,2,10,ji
-jigglypuff,1,pop,2026-11-17,2026-11-17,1,11,ji
+jigglypuff,1,pop,2026-11-17,2026-12-06,2,11,ji
 xi jinping,2,pop,2026-11-17,2026-11-23,3,12,ji
 jim carrey,2,pop,2026-11-17,2026-11-17,1,13,ji
 jim croce,2,pop,2026-11-17,2026-11-17,1,15,ji
@@ -3610,12 +3610,12 @@ pokemon tcg,2,pop,2026-11-17,2026-11-19,3,1,tc
 tcu frogs,2,pop,2026-11-17,2026-11-19,2,2,tc
 tcu horned frogs,3,pop,2026-11-17,2026-11-19,2,3,tc
 tchaikovsky,1,pop,2026-11-17,2026-11-30,2,4,tc
-tcnj,1,pop,2026-11-17,2026-11-17,1,6,tc
+tcnj,1,pop,2026-11-17,2026-12-06,2,6,tc
 tcm,1,pop,2026-11-17,2026-11-17,1,7,tc
 fab tcg,2,pop,2026-11-17,2026-11-19,2,8,tc
 tcoaal,1,pop,2026-11-17,2026-12-05,2,9,tc
 tcg,1,pop,2026-11-17,2026-11-17,1,10,tc
-tcc,1,pop,2026-11-17,2026-11-17,1,11,tc
+tcc,1,pop,2026-11-17,2026-12-06,2,11,tc
 tc tuggers,2,pop,2026-11-17,2026-12-02,2,12,tc
 chaotic tcg,2,pop,2026-11-17,2026-11-17,1,13,tc
 pantone 19 3832 tcx navy blue,6,pop,2026-11-17,2026-11-17,1,14,tc
@@ -3901,7 +3901,7 @@ paul klee,2,pop,2026-11-17,2026-11-25,2,6,kl
 klm,1,pop,2026-11-17,2026-11-19,2,7,kl
 klance,1,pop,2026-11-17,2026-12-02,2,8,kl
 klaus mikaelson,2,pop,2026-11-17,2026-12-02,3,9,kl
-jurgen klopp,2,pop,2026-11-17,2026-11-21,2,10,kl
+jurgen klopp,2,pop,2026-11-17,2026-12-06,3,10,kl
 tj klune,2,pop,2026-11-17,2026-12-02,3,11,kl
 klee,1,pop,2026-11-17,2026-11-25,2,12,kl
 klein tools,2,pop,2026-11-17,2026-12-05,3,13,kl
@@ -4037,7 +4037,7 @@ cutthroat trout,2,trend,2026-11-17,2026-11-24,2,3,cu
 cute dessert,2,trend,2026-11-17,2026-11-20,3,4,cu
 cute and funny,3,trend,2026-11-17,2026-11-30,4,7,cu
 curiosity,1,trend,2026-11-17,2026-11-17,1,9,cu
-customer service,2,trend,2026-11-17,2026-11-26,5,10,cu
+customer service,2,trend,2026-11-17,2026-12-06,6,10,cu
 cute coffee bean,3,trend,2026-11-17,2026-11-27,4,11,cu
 cute monkey,2,trend,2026-11-17,2026-12-02,3,12,cu
 culture club,2,trend,2026-11-17,2026-11-20,7,13,cu
@@ -4055,7 +4055,7 @@ pickleball,1,pop,2026-11-17,2026-11-23,2,8,pi
 pikachu,1,pop,2026-11-17,2026-11-17,1,9,pi
 pizza,1,pop,2026-11-17,2026-11-23,2,10,pi
 pirates of the caribbean,4,pop,2026-11-17,2026-11-18,3,11,pi
-scott pilgrim,2,pop,2026-11-17,2026-11-29,3,12,pi
+scott pilgrim,2,pop,2026-11-17,2026-12-06,4,12,pi
 pinkpantheress,1,pop,2026-11-17,2026-12-02,4,13,pi
 miss piggy,2,pop,2026-11-17,2026-12-05,4,15,pi
 piano,1,pop,2026-11-17,2026-11-17,1,16,pi
@@ -4449,7 +4449,7 @@ japan vhs 180,3,pop,2026-11-17,2026-11-17,1,18,vh
 vhs movies,2,pop,2026-11-17,2026-11-17,1,19,vh
 uw madison,2,pop,2026-11-17,2026-11-30,2,0,uw
 uwu,1,pop,2026-11-17,2026-11-17,1,1,uw
-uwo,1,pop,2026-11-17,2026-11-17,1,2,uw
+uwo,1,pop,2026-11-17,2026-12-06,2,2,uw
 uwu emoji,2,pop,2026-11-17,2026-11-17,1,3,uw
 uwc,1,pop,2026-11-17,2026-12-05,2,4,uw
 uwu face,2,pop,2026-11-17,2026-11-17,1,5,uw
@@ -4506,7 +4506,7 @@ npr,1,pop,2026-11-17,2026-11-17,1,0,np
 npc,1,pop,2026-11-17,2026-11-17,1,1,np
 npm,1,pop,2026-11-17,2026-11-25,2,2,np
 npmd,1,pop,2026-11-17,2026-11-25,2,3,np
-nps,1,pop,2026-11-17,2026-11-17,1,4,np
+nps,1,pop,2026-11-17,2026-12-06,2,4,np
 npb,1,pop,2026-11-17,2026-11-17,1,5,np
 npr tiny desk,3,pop,2026-11-17,2026-11-17,1,6,np
 npc wojak meme,3,pop,2026-11-17,2026-11-21,2,7,np
@@ -4547,15 +4547,15 @@ four square,2,trend,2026-11-17,2026-12-05,4,4,sq
 orange,1,pop,2026-11-17,2026-11-30,2,0,or
 orange cat,2,pop,2026-11-17,2026-11-30,3,1,or
 new order,2,pop,2026-11-17,2026-11-18,2,2,or
-orca,1,pop,2026-11-17,2026-11-17,1,4,or
+orca,1,pop,2026-11-17,2026-12-06,2,4,or
 jenna ortega,2,pop,2026-11-17,2026-11-20,3,5,or
 orthodox,1,pop,2026-11-17,2026-11-17,1,6,or
 new orleans,2,pop,2026-11-17,2026-11-18,2,7,or
-law and order svu,4,pop,2026-11-17,2026-11-27,3,8,or
-orchid,1,pop,2026-11-17,2026-11-17,1,9,or
+law and order svu,4,pop,2026-11-17,2026-12-06,4,8,or
+orchid,1,pop,2026-11-17,2026-12-06,2,9,or
 oregon,1,pop,2026-11-17,2026-11-21,2,10,or
 clockwork orange,2,pop,2026-11-17,2026-11-30,2,11,or
-electric light orchestra,3,pop,2026-11-17,2026-12-01,3,12,or
+electric light orchestra,3,pop,2026-11-17,2026-12-06,4,12,or
 oregon ducks,2,pop,2026-11-17,2026-11-26,3,13,or
 george orwell,2,pop,2026-11-17,2026-11-26,2,14,or
 baltimore orioles,2,pop,2026-11-17,2026-12-05,2,15,or
@@ -4574,7 +4574,7 @@ orkney islands,2,trend,2026-11-17,2026-11-20,3,9,or
 orange and black brocade,4,trend,2026-11-17,2026-11-30,2,10,or
 newport oregon,2,trend,2026-11-17,2026-11-21,3,12,or
 the orville,2,trend,2026-11-17,2026-11-17,1,13,or
-new orleans jazz festival,4,trend,2026-11-17,2026-12-01,5,14,or
+new orleans jazz festival,4,trend,2026-11-17,2026-12-06,7,14,or
 football layton orient,3,trend,2026-11-17,2026-12-01,4,15,or
 greetings from oregon,3,trend,2026-11-17,2026-11-22,3,16,or
 a clockwork orange movie,4,trend,2026-11-17,2026-11-30,2,17,or
@@ -4601,7 +4601,7 @@ kiss fm,2,pop,2026-11-17,2026-11-17,1,17,fm
 absolute radio fm,3,pop,2026-11-17,2026-11-17,1,18,fm
 fmx,1,pop,2026-11-17,2026-11-23,2,19,fm
 ajr,1,pop,2026-11-17,2026-11-17,1,0,aj
-aj lee,2,pop,2026-11-17,2026-11-17,1,1,aj
+aj lee,2,pop,2026-11-17,2026-12-06,2,1,aj
 aja wilson,2,pop,2026-11-17,2026-11-21,2,2,aj
 ajj,1,pop,2026-11-17,2026-11-28,2,3,aj
 aj applegate,2,pop,2026-11-17,2026-11-17,1,4,aj
@@ -4687,7 +4687,7 @@ xing xing,2,pop,2026-11-17,2026-12-02,2,2,xi
 xing xing monkey,3,pop,2026-11-17,2026-12-02,2,4,xi
 xiaomi,1,pop,2026-11-17,2026-11-20,2,5,xi
 fangyuan reverendinsanity xianxia,3,pop,2026-11-17,2026-11-20,2,6,xi
-xiu xiu,2,pop,2026-11-17,2026-11-17,1,7,xi
+xiu xiu,2,pop,2026-11-17,2026-12-06,2,7,xi
 final fantasy xi,3,pop,2026-11-17,2026-11-19,3,8,xi
 john xina,2,pop,2026-11-17,2026-12-02,2,9,xi
 xiao,1,pop,2026-11-17,2026-11-20,2,10,xi
@@ -4797,7 +4797,7 @@ ntnu,1,pop,2026-11-17,2026-12-04,2,7,nt
 nts,1,pop,2026-11-17,2026-11-19,2,8,nt
 ntvg,1,pop,2026-11-17,2026-11-17,1,9,nt
 ntpa,1,pop,2026-11-17,2026-11-30,2,10,nt
-nirvanna ntbts,2,pop,2026-11-17,2026-12-02,2,11,nt
+nirvanna ntbts,2,pop,2026-11-17,2026-12-06,3,11,nt
 katherine nt,2,pop,2026-11-17,2026-11-17,1,12,nt
 darwin nt,2,pop,2026-11-17,2026-11-17,1,13,nt
 jr ntr,2,pop,2026-11-17,2026-11-17,1,14,nt
@@ -4958,7 +4958,7 @@ port power,2,trend,2026-11-17,2026-11-26,2,12,po
 port de pollencia mallorca,4,trend,2026-11-17,2026-12-04,4,13,po
 pose,1,trend,2026-11-17,2026-12-05,2,14,po
 pointer dog,2,trend,2026-11-17,2026-11-19,3,15,po
-possessed seven churches,3,trend,2026-11-17,2026-12-05,2,16,po
+possessed seven churches,3,trend,2026-11-17,2026-12-06,3,16,po
 polar plunge,2,trend,2026-11-17,2026-12-04,3,17,po
 pottery get centered,3,trend,2026-11-17,2026-11-28,5,18,po
 poguelandia,1,trend,2026-11-17,2026-11-17,1,19,po
@@ -5161,7 +5161,7 @@ montana grizzlies,2,trend,2026-11-17,2026-12-02,2,15,mo
 movie production,2,trend,2026-11-17,2026-11-19,2,16,mo
 mom patrol,2,trend,2026-11-17,2026-11-22,2,17,mo
 moscow russia,2,trend,2026-11-17,2026-11-25,3,18,mo
-mona lisa cat,3,trend,2026-11-17,2026-12-02,2,19,mo
+mona lisa cat,3,trend,2026-11-17,2026-12-06,3,19,mo
 fbi,1,pop,2026-11-17,2026-12-04,2,0,fb
 fbc,1,pop,2026-11-17,2026-12-04,2,1,fb
 fbg,1,pop,2026-11-17,2026-11-17,1,2,fb
@@ -5416,7 +5416,7 @@ knicks champions,2,pop,2026-11-17,2026-11-26,3,10,kn
 knights templar,2,pop,2026-11-17,2026-11-26,2,11,kn
 knight rider,2,pop,2026-11-17,2026-11-27,3,12,kn
 johnny knoxville,2,pop,2026-11-17,2026-11-27,2,13,kn
-lee know,2,pop,2026-11-17,2026-11-17,1,15,kn
+lee know,2,pop,2026-11-17,2026-12-06,2,15,kn
 knife,1,pop,2026-11-17,2026-11-26,2,17,kn
 leslie knope,2,pop,2026-11-17,2026-11-27,2,19,kn
 knower of stuff fixer of things,6,trend,2026-11-17,2026-11-21,2,0,kn
@@ -5475,7 +5475,7 @@ ptarmigan,1,pop,2026-11-17,2026-11-26,2,11,pt
 complex ptsd,2,pop,2026-11-17,2026-11-25,2,12,pt
 ptmc,1,pop,2026-11-17,2026-11-28,2,13,pt
 pto,1,pop,2026-11-17,2026-11-21,2,14,pt
-fck ptn,2,pop,2026-11-17,2026-12-02,2,15,pt
+fck ptn,2,pop,2026-11-17,2026-12-06,3,15,pt
 pterosaurs,1,pop,2026-11-17,2026-11-22,2,16,pt
 ptsd awareness,2,pop,2026-11-17,2026-11-25,2,17,pt
 pteranodon,1,pop,2026-11-17,2026-11-22,2,18,pt
@@ -5502,7 +5502,7 @@ nature animals,2,trend,2026-11-17,2026-11-27,7,6,na
 national nutrition month,3,trend,2026-11-17,2026-12-04,6,7,na
 nadja doll,2,trend,2026-11-17,2026-11-19,3,8,na
 nature protection,2,trend,2026-11-17,2026-11-24,4,9,na
-nancy pelosi,2,trend,2026-11-17,2026-11-17,1,10,na
+nancy pelosi,2,trend,2026-11-17,2026-12-06,3,10,na
 naval air station miramar,4,trend,2026-11-17,2026-11-27,3,11,na
 nana manga,2,trend,2026-11-17,2026-11-18,3,12,na
 native american medicine wheel,4,trend,2026-11-17,2026-11-27,5,13,na
@@ -5654,7 +5654,7 @@ coquette aesthetic,2,pop,2026-11-17,2026-11-27,3,17,ae
 aesthetic pack,2,pop,2026-11-17,2026-11-27,3,18,ae
 green aesthetic,2,pop,2026-11-17,2026-11-18,7,19,ae
 aeon flux,2,trend,2026-11-17,2026-11-17,1,1,ae
-aedes aegypti,2,trend,2026-11-17,2026-11-17,1,3,ae
+aedes aegypti,2,trend,2026-11-17,2026-12-06,3,3,ae
 iup,1,pop,2026-11-17,2026-11-20,2,0,iu
 audentes fortuna iuvat,3,pop,2026-11-17,2026-11-23,2,1,iu
 iud,1,pop,2026-11-17,2026-11-24,2,2,iu
@@ -5697,11 +5697,11 @@ dtm racing,2,pop,2026-11-17,2026-11-21,2,4,dt
 dtm circuit,2,pop,2026-11-17,2026-11-21,2,5,dt
 dtb,1,pop,2026-11-17,2026-11-28,2,6,dt
 dtmf bad bunny,3,pop,2026-11-17,2026-11-21,2,7,dt
-dtw,1,pop,2026-11-17,2026-11-17,1,8,dt
+dtw,1,pop,2026-11-17,2026-12-06,2,8,dt
 dtg,1,pop,2026-11-17,2026-11-17,1,9,dt
 dts,1,pop,2026-11-17,2026-11-17,1,10,dt
 dta,1,pop,2026-11-17,2026-11-17,1,11,dt
-dtwd,1,pop,2026-11-17,2026-11-17,1,12,dt
+dtwd,1,pop,2026-11-17,2026-12-06,2,12,dt
 dtm car,2,pop,2026-11-17,2026-11-21,2,13,dt
 dtp,1,pop,2026-11-17,2026-11-17,1,14,dt
 dont be a d 3x dt 3,7,pop,2026-11-17,2026-11-17,1,15,dt
@@ -5733,7 +5733,7 @@ dvm,1,pop,2026-11-17,2026-11-17,1,5,dv
 dvd video,2,pop,2026-11-17,2026-11-27,2,6,dv
 dvs,1,pop,2026-11-17,2026-12-01,2,7,dv
 only fools and horses dvd set anyall bbc priority platformsonly fools and horsesonly fools and horses dvd set,18,pop,2026-11-17,2026-11-27,2,8,dv
-dvc,1,pop,2026-11-17,2026-11-17,1,9,dv
+dvc,1,pop,2026-11-17,2026-12-06,2,9,dv
 only fools and horses dvd set,6,pop,2026-11-17,2026-11-27,2,10,dv
 dvsn,1,pop,2026-11-17,2026-12-01,2,11,dv
 dvg fam,2,pop,2026-11-17,2026-11-17,1,12,dv
@@ -5845,7 +5845,7 @@ bts ddaeng,2,pop,2026-11-17,2026-11-30,2,9,dd
 dds,1,pop,2026-11-17,2026-11-17,1,10,dd
 dd 214,2,pop,2026-11-17,2026-11-17,1,11,dd
 ddg,1,pop,2026-11-17,2026-11-23,2,12,dd
-dde daily driven exotics,4,pop,2026-11-17,2026-12-04,2,13,dd
+dde daily driven exotics,4,pop,2026-11-17,2026-12-06,3,13,dd
 dd dice,2,pop,2026-11-17,2026-11-17,1,14,dd
 dday,1,pop,2026-11-17,2026-11-30,2,15,dd
 daddy ddlg,2,pop,2026-11-17,2026-11-20,2,16,dd
@@ -6067,7 +6067,7 @@ artic monkeys am,3,trend,2026-11-17,2026-12-02,4,7,ar
 armada,1,trend,2026-11-17,2026-11-27,2,8,ar
 arrow video,2,trend,2026-11-17,2026-12-05,2,9,ar
 art deco shells,3,trend,2026-11-17,2026-12-05,4,10,ar
-arthur lee love,3,trend,2026-11-17,2026-11-28,6,11,ar
+arthur lee love,3,trend,2026-11-17,2026-12-06,7,11,ar
 arconia,1,trend,2026-11-17,2026-11-17,1,12,ar
 art is resistance,3,trend,2026-11-17,2026-11-29,3,13,ar
 arthurs pass,2,trend,2026-11-17,2026-11-28,4,14,ar
@@ -6405,10 +6405,10 @@ fear and hunger,3,pop,2026-11-17,2026-12-04,3,19,hu
 huh,1,trend,2026-11-17,2026-12-02,3,4,hu
 humpback whale tail,3,trend,2026-11-17,2026-11-23,2,5,hu
 sarcastic work humor,3,trend,2026-11-17,2026-11-18,3,7,hu
-dry humor,2,trend,2026-11-17,2026-11-18,2,9,hu
+dry humor,2,trend,2026-11-17,2026-12-06,4,9,hu
 deer hunting,2,trend,2026-11-17,2026-12-02,4,12,hu
 dolores huerta,2,trend,2026-11-17,2026-11-27,4,14,hu
-edward robert hughes,3,trend,2026-11-17,2026-12-03,3,16,hu
+edward robert hughes,3,trend,2026-11-17,2026-12-06,4,16,hu
 the human centipede,3,trend,2026-11-17,2026-11-20,3,18,hu
 tk maxx,2,pop,2026-11-17,2026-11-27,2,0,tk
 tkps,1,pop,2026-11-17,2026-11-17,1,1,tk
@@ -6598,7 +6598,7 @@ old birthday,2,trend,2026-11-17,2026-11-17,1,8,ol
 olipop,1,trend,2026-11-17,2026-11-17,1,9,ol
 olga dorenko,2,trend,2026-11-17,2026-11-17,1,10,ol
 old person,2,trend,2026-11-17,2026-12-01,2,12,ol
-old orchard beach,3,trend,2026-11-17,2026-11-19,2,13,ol
+old orchard beach,3,trend,2026-11-17,2026-12-06,4,13,ol
 oldest brother,2,trend,2026-11-17,2026-11-17,1,14,ol
 this old dog,3,trend,2026-11-17,2026-11-21,3,18,ol
 getting old birthday dogs,4,trend,2026-11-17,2026-11-28,4,19,ol
@@ -6846,7 +6846,7 @@ ozric tentacles,2,pop,2026-11-17,2026-11-28,2,5,oz
 lake of the ozarks,4,pop,2026-11-17,2026-11-27,2,7,oz
 ozma,1,pop,2026-11-17,2026-11-17,1,8,oz
 ozymandias,1,pop,2026-11-17,2026-11-29,2,9,oz
-ozora festival,2,pop,2026-11-17,2026-12-01,2,10,oz
+ozora festival,2,pop,2026-11-17,2026-12-06,3,10,oz
 ozu,1,pop,2026-11-17,2026-11-17,1,11,oz
 ozuna,1,pop,2026-11-17,2026-11-17,1,12,oz
 ozujsko pivo croatia,3,pop,2026-11-17,2026-11-22,2,14,oz
@@ -6855,7 +6855,7 @@ mago de oz,3,pop,2026-11-17,2026-11-17,1,16,oz
 ozarks,1,pop,2026-11-17,2026-11-27,2,17,oz
 mesut ozil,2,pop,2026-11-17,2026-11-26,2,18,oz
 ozark mountain daredevils,3,pop,2026-11-17,2026-11-27,2,19,oz
-luffy,1,pop,2026-11-17,2026-11-17,1,1,lu
+luffy,1,pop,2026-11-17,2026-12-06,2,1,lu
 luggage,1,pop,2026-11-17,2026-11-19,2,2,lu
 luke combs,2,pop,2026-11-17,2026-11-19,2,3,lu
 lucki,1,pop,2026-11-17,2026-11-27,2,4,lu
@@ -6865,14 +6865,14 @@ lucifer,1,pop,2026-11-17,2026-11-27,4,7,lu
 luigi,1,pop,2026-11-17,2026-11-17,1,8,lu
 luka doncic,2,pop,2026-11-17,2026-11-19,2,9,lu
 lucky,1,pop,2026-11-17,2026-11-27,2,10,lu
-monkey d luffy,3,pop,2026-11-17,2026-11-17,1,11,lu
+monkey d luffy,3,pop,2026-11-17,2026-12-06,2,11,lu
 lucy dacus,2,pop,2026-11-17,2026-12-05,3,12,lu
 lucky star,2,pop,2026-11-17,2026-11-27,2,13,lu
 luxembourg,1,pop,2026-11-17,2026-12-05,2,14,lu
 lujan,1,pop,2026-11-17,2026-11-17,1,15,lu
 lula,1,pop,2026-11-17,2026-11-17,2,16,lu
 lucky cat,2,pop,2026-11-17,2026-11-27,2,17,lu
-one piece luffy,3,pop,2026-11-17,2026-12-05,3,18,lu
+one piece luffy,3,pop,2026-11-17,2026-12-06,4,18,lu
 lucky strike,2,pop,2026-11-17,2026-11-27,2,19,lu
 lupe fiasco,2,trend,2026-11-17,2026-12-05,5,2,lu
 luggage tags,2,trend,2026-11-17,2026-11-19,3,3,lu
@@ -6976,7 +6976,7 @@ jk rowling transphobic,3,pop,2026-11-17,2026-11-17,1,5,jk
 jk rowling terf,3,pop,2026-11-17,2026-11-17,1,6,jk
 jk simmons,2,pop,2026-11-17,2026-11-17,1,7,jk
 jkd,1,pop,2026-11-17,2026-11-17,1,8,jk
-yolo jk brb jesus,4,pop,2026-11-17,2026-11-20,2,9,jk
+yolo jk brb jesus,4,pop,2026-11-17,2026-12-06,3,9,jk
 anti jk rowling,3,pop,2026-11-17,2026-11-17,1,10,jk
 ronipool bts jungkook jk kpop army bt21 cooky,8,pop,2026-11-17,2026-11-17,1,11,jk
 jk name initials,3,pop,2026-11-17,2026-11-17,1,12,jk
@@ -7135,7 +7135,7 @@ uav,1,pop,2026-11-17,2026-11-17,1,9,ua
 uae cycling,2,pop,2026-11-17,2026-11-19,2,10,ua
 uae team emirates,3,pop,2026-11-17,2026-11-19,2,11,ua
 uanl tigres,2,pop,2026-11-17,2026-11-30,2,12,ua
-uaw,1,pop,2026-11-17,2026-11-17,1,13,ua
+uaw,1,pop,2026-11-17,2026-12-06,2,13,ua
 uaz,1,pop,2026-11-17,2026-12-05,2,14,ua
 uae national day,3,pop,2026-11-17,2026-11-19,2,15,ua
 ual,1,pop,2026-11-17,2026-11-29,2,16,ua
@@ -7193,7 +7193,7 @@ fhp,1,pop,2026-11-17,2026-11-17,1,9,fh
 dhmis,1,pop,2026-11-17,2026-11-17,1,0,dh
 dhoni,1,pop,2026-11-17,2026-11-17,1,1,dh
 dharma initiative,2,pop,2026-11-17,2026-11-21,2,2,dh
-abu dhabi,2,pop,2026-11-17,2026-11-17,1,3,dh
+abu dhabi,2,pop,2026-11-17,2026-12-06,2,3,dh
 dharma,1,pop,2026-11-17,2026-11-17,1,5,dh
 alpe dhuez,2,pop,2026-11-17,2026-11-20,2,6,dh
 dhar mann,2,pop,2026-11-17,2026-11-17,1,7,dh
@@ -7201,13 +7201,13 @@ dhanush,1,pop,2026-11-17,2026-11-17,1,8,dh
 dhaka,1,pop,2026-11-17,2026-11-17,1,9,dh
 dhalsim,1,pop,2026-11-17,2026-11-17,1,10,dh
 dharma wheel,2,pop,2026-11-17,2026-11-17,1,11,dh
-seaworld abu dhabi,3,pop,2026-11-17,2026-11-17,1,12,dh
+seaworld abu dhabi,3,pop,2026-11-17,2026-12-06,2,12,dh
 dhaka bangladesh,2,pop,2026-11-17,2026-11-17,1,13,dh
 slay dhd,2,pop,2026-11-17,2026-11-23,2,14,dh
 ap dhillon,2,pop,2026-11-17,2026-11-22,2,15,dh
-abu dhabi grand prix,4,pop,2026-11-17,2026-11-17,1,16,dh
+abu dhabi grand prix,4,pop,2026-11-17,2026-12-06,2,16,dh
 dhol,1,pop,2026-11-17,2026-11-17,1,17,dh
-abu dhabi airport,3,pop,2026-11-17,2026-11-17,1,18,dh
+abu dhabi airport,3,pop,2026-11-17,2026-12-06,2,18,dh
 dhs,1,pop,2026-11-17,2026-11-30,2,19,dh
 ttpd,1,pop,2026-11-17,2026-11-17,1,0,tt
 isle of man tt,4,pop,2026-11-17,2026-11-17,1,1,tt
@@ -7233,7 +7233,7 @@ amsterdam,1,pop,2026-11-17,2026-11-17,1,1,am
 american flag,2,pop,2026-11-17,2026-11-19,3,3,am
 america,1,pop,2026-11-17,2026-11-19,2,5,am
 american dad,2,pop,2026-11-17,2026-11-19,2,7,am
-yoshitaka amano,2,pop,2026-11-17,2026-11-17,2,8,am
+yoshitaka amano,2,pop,2026-11-17,2026-12-06,3,8,am
 the amazing world of gumball,5,pop,2026-11-17,2026-11-28,3,9,am
 american traditional,2,pop,2026-11-17,2026-11-30,3,10,am
 tori amos,2,pop,2026-11-17,2026-12-04,3,12,am
@@ -7613,17 +7613,17 @@ ssdgm,1,pop,2026-11-17,2026-11-17,1,16,ss
 le sserafim chaewon,3,pop,2026-11-17,2026-12-01,2,17,ss
 ss united states,3,pop,2026-11-17,2026-11-17,1,18,ss
 ssd,1,pop,2026-11-17,2026-11-17,1,19,ss
-yoshi,1,pop,2026-11-17,2026-11-17,1,12,yo
+yoshi,1,pop,2026-11-17,2026-12-06,2,12,yo
 young miko,2,pop,2026-11-17,2026-11-28,2,16,yo
 nba youngboy,2,pop,2026-11-17,2026-11-18,3,17,yo
 youngboy,1,trend,2026-11-17,2026-11-17,1,11,yo
 yorha,1,trend,2026-11-17,2026-11-30,2,12,yo
-yoshi mario,2,trend,2026-11-17,2026-11-17,1,13,yo
+yoshi mario,2,trend,2026-11-17,2026-12-06,3,13,yo
 your schedule is fine,4,trend,2026-11-17,2026-12-04,3,14,yo
 your text here,3,trend,2026-11-17,2026-11-17,1,15,yo
-yosimite national park,3,trend,2026-11-17,2026-11-17,1,16,yo
+yosimite national park,3,trend,2026-11-17,2026-12-06,2,16,yo
 you cant tell me what to do youre not my dog,11,trend,2026-11-17,2026-11-27,3,17,yo
-yosemite valley,2,trend,2026-11-17,2026-11-17,1,18,yo
+yosemite valley,2,trend,2026-11-17,2026-12-06,2,18,yo
 your lie in april piano scene,6,trend,2026-11-17,2026-12-05,5,19,yo
 apothecary diaries,2,pop,2026-11-17,2026-12-03,4,0,ap
 apple,1,pop,2026-11-17,2026-11-17,1,1,ap
@@ -7634,7 +7634,7 @@ the apothecary diaries,3,pop,2026-11-17,2026-12-03,4,5,ap
 aperture science,2,pop,2026-11-17,2026-11-23,3,6,ap
 apocalypse now,2,pop,2026-11-17,2026-12-03,3,7,ap
 aperol spritz,2,pop,2026-11-17,2026-11-30,3,8,ap
-apex legends,2,pop,2026-11-17,2026-11-23,2,9,ap
+apex legends,2,pop,2026-11-17,2026-12-06,3,9,ap
 aperol,1,pop,2026-11-17,2026-11-23,2,10,ap
 apple logo,2,pop,2026-11-17,2026-11-30,2,11,ap
 apollo,1,pop,2026-11-17,2026-12-03,2,13,ap
@@ -7870,7 +7870,7 @@ vote for ladybird,3,trend,2026-11-17,2026-12-04,4,2,vo
 voltaire,1,trend,2026-11-17,2026-11-17,1,3,vo
 voyager,1,trend,2026-11-17,2026-11-28,3,4,vo
 voivod,1,trend,2026-11-17,2026-11-21,3,5,vo
-voltron legendary defender,3,trend,2026-11-17,2026-12-01,3,6,vo
+voltron legendary defender,3,trend,2026-11-17,2026-12-06,5,6,vo
 volunteer,1,trend,2026-11-17,2026-11-17,1,7,vo
 volcom logo,2,trend,2026-11-17,2026-11-17,1,8,vo
 vintage vogue barabie,3,trend,2026-11-17,2026-11-18,2,10,vo
@@ -7968,7 +7968,7 @@ cha eun woo,3,pop,2026-11-17,2026-11-19,2,8,eu
 eureka seven,2,pop,2026-11-17,2026-11-17,1,9,eu
 euchre,1,pop,2026-11-17,2026-11-17,1,10,eu
 eurythmics,1,pop,2026-11-17,2026-11-17,1,11,eu
-eustass kid,2,pop,2026-11-17,2026-11-17,1,12,eu
+eustass kid,2,pop,2026-11-17,2026-12-06,2,12,eu
 eurotrip,1,pop,2026-11-17,2026-11-17,1,13,eu
 cha eunwoo,2,pop,2026-11-17,2026-11-19,4,14,eu
 european,1,pop,2026-11-17,2026-11-17,1,15,eu
@@ -8105,7 +8105,7 @@ daddy is a state of mind,6,trend,2026-11-17,2026-11-24,2,15,is
 this is england,3,trend,2026-11-17,2026-12-04,4,18,is
 wunderhorse,1,pop,2026-11-17,2026-12-03,2,2,wu
 wuwa,1,pop,2026-11-17,2026-11-23,2,3,wu
-huggy wuggy,2,pop,2026-11-17,2026-11-21,2,4,wu
+huggy wuggy,2,pop,2026-11-17,2026-12-06,3,4,wu
 wug,1,pop,2026-11-17,2026-11-21,2,5,wu
 wei wuxian,2,pop,2026-11-17,2026-11-25,3,7,wu
 wow wow wubbzy,3,pop,2026-11-17,2026-11-17,1,9,wu
@@ -8271,7 +8271,7 @@ ford rs,2,pop,2026-11-17,2026-11-17,1,17,rs
 renault clio rs,3,pop,2026-11-17,2026-11-17,1,18,rs
 rsl,1,pop,2026-11-17,2026-11-17,1,19,rs
 kuromi,1,pop,2026-11-17,2026-11-17,1,0,ku
-kubz scouts,2,pop,2026-11-17,2026-11-24,3,2,ku
+kubz scouts,2,pop,2026-11-17,2026-12-06,4,2,ku
 kung fu panda,3,pop,2026-11-17,2026-12-03,3,3,ku
 kubernetes,1,pop,2026-11-17,2026-11-24,2,5,ku
 kurdistan,1,pop,2026-11-17,2026-11-17,1,6,ku
@@ -8364,9 +8364,9 @@ zuma,1,pop,2026-11-18,2026-11-25,2,16,zu
 lorenzo zurzolo,2,pop,2026-11-18,2026-11-18,1,17,zu
 jeremy zucker,2,pop,2026-11-18,2026-12-05,2,18,zu
 zushi,1,pop,2026-11-18,2026-11-18,1,19,zu
-svu,1,pop,2026-11-18,2026-11-18,1,1,sv
+svu,1,pop,2026-11-18,2026-12-06,2,1,sv
 sverigedemokraterna,1,pop,2026-11-18,2026-12-03,2,2,sv
-law order svu,3,pop,2026-11-18,2026-11-27,2,3,sv
+law order svu,3,pop,2026-11-18,2026-12-06,3,3,sv
 svalbard,1,pop,2026-11-18,2026-11-28,2,4,sv
 svsss,1,pop,2026-11-18,2026-11-18,1,5,sv
 sverige,1,pop,2026-11-18,2026-12-03,2,6,sv
@@ -8384,11 +8384,11 @@ svalbard longyearbyen norway,3,pop,2026-11-18,2026-11-28,2,17,sv
 vitas svetlana grachyova,3,pop,2026-11-18,2026-12-03,2,18,sv
 svd,1,pop,2026-11-18,2026-11-23,2,19,sv
 excel,1,pop,2026-11-18,2026-11-18,1,2,ex
-serial experiments lain,3,pop,2026-11-18,2026-11-28,3,3,ex
+serial experiments lain,3,pop,2026-11-18,2026-12-06,4,3,ex
 expedition,1,pop,2026-11-18,2026-11-28,2,4,ex
 expanse,1,pop,2026-11-18,2026-11-28,2,5,ex
-exo,1,pop,2026-11-18,2026-11-18,1,7,ex
-the exorcist,2,pop,2026-11-18,2026-11-18,1,8,ex
+exo,1,pop,2026-11-18,2026-12-06,2,7,ex
+the exorcist,2,pop,2026-11-18,2026-12-06,2,8,ex
 explicit,1,pop,2026-11-18,2026-11-28,2,9,ex
 dora the explorer,3,pop,2026-11-18,2026-11-28,2,10,ex
 northern exposure,2,pop,2026-11-18,2026-11-28,2,11,ex
@@ -8396,12 +8396,12 @@ chungking express,2,pop,2026-11-18,2026-11-28,2,12,ex
 extra small,2,pop,2026-11-18,2026-11-27,2,13,ex
 excavator,1,pop,2026-11-18,2026-11-18,1,14,ex
 montreal expos,2,pop,2026-11-18,2026-11-28,2,15,ex
-metro exodus,2,pop,2026-11-18,2026-11-18,1,16,ex
+metro exodus,2,pop,2026-11-18,2026-12-06,2,16,ex
 deus ex,2,pop,2026-11-18,2026-11-18,1,17,ex
 exercise,1,pop,2026-11-18,2026-11-18,1,18,ex
 exclamation points,2,trend,2026-11-18,2026-11-19,2,0,ex
 extinction rebellion,2,trend,2026-11-18,2026-11-18,1,1,ex
-exotic dancer,2,trend,2026-11-18,2026-12-03,2,2,ex
+exotic dancer,2,trend,2026-11-18,2026-12-06,4,2,ex
 expect disappointment,2,trend,2026-11-18,2026-11-28,3,3,ex
 exist loudly,2,trend,2026-11-18,2026-11-27,3,4,ex
 the expanse rocinante,3,trend,2026-11-18,2026-11-28,5,7,ex
@@ -8417,16 +8417,16 @@ tv shows,2,pop,2026-11-18,2026-11-19,3,5,tv
 community tv show,3,pop,2026-11-18,2026-11-19,3,6,tv
 vintage tv,2,pop,2026-11-18,2026-11-18,2,7,tv
 bones tv show,3,pop,2026-11-18,2026-11-19,3,8,tv
-from tv series,3,pop,2026-11-18,2026-11-22,2,10,tv
+from tv series,3,pop,2026-11-18,2026-12-06,3,10,tv
 funny tv shows,3,pop,2026-11-18,2026-11-18,2,11,tv
 the middle tv,3,pop,2026-11-18,2026-11-18,1,13,tv
 survivor tv show,3,pop,2026-11-18,2026-11-18,2,14,tv
 lost tv,2,pop,2026-11-18,2026-12-01,2,15,tv
 supernatural tv show,3,pop,2026-11-18,2026-12-05,4,16,tv
-tv series,2,pop,2026-11-18,2026-11-18,1,17,tv
+tv series,2,pop,2026-11-18,2026-12-06,2,17,tv
 tvd,1,pop,2026-11-18,2026-12-05,2,18,tv
 dropout tv,2,pop,2026-11-18,2026-11-30,2,19,tv
-the boys tv series,4,trend,2026-11-18,2026-11-18,1,1,tv
+the boys tv series,4,trend,2026-11-18,2026-12-06,2,1,tv
 longmire tv show,3,trend,2026-11-18,2026-11-19,3,2,tv
 the end tv,3,trend,2026-11-18,2026-11-23,3,3,tv
 roswell tv show,3,trend,2026-11-18,2026-11-19,3,4,tv
@@ -8531,7 +8531,7 @@ wgn,1,pop,2026-11-18,2026-11-18,1,3,wg
 anthropic,1,pop,2026-11-18,2026-11-18,1,6,an
 animal,1,pop,2026-11-18,2026-11-27,2,8,an
 sonny angel,2,pop,2026-11-18,2026-12-05,3,9,an
-legendary animals,2,pop,2026-11-18,2026-11-27,4,13,an
+legendary animals,2,pop,2026-11-18,2026-12-06,5,13,an
 angela white,2,pop,2026-11-18,2026-11-18,2,14,an
 wes anderson,2,pop,2026-11-18,2026-11-18,2,16,an
 andor,1,pop,2026-11-18,2026-11-18,1,19,an
@@ -8750,7 +8750,7 @@ byeon woo seok,3,pop,2026-11-18,2026-12-02,2,15,by
 directed by,2,pop,2026-11-18,2026-12-03,2,16,by
 byd,1,pop,2026-11-18,2026-11-28,2,18,by
 north by northwest,3,pop,2026-11-18,2026-11-18,1,19,by
-how do you love by the regrettes,7,trend,2026-11-18,2026-12-05,4,6,by
+how do you love by the regrettes,7,trend,2026-11-18,2026-12-06,5,6,by
 hc kladno hockey,3,pop,2026-11-18,2026-11-18,1,0,hc
 hc fribourg gotteron,3,pop,2026-11-18,2026-11-18,1,1,hc
 hcli,1,pop,2026-11-18,2026-11-18,1,2,hc
@@ -8774,7 +8774,7 @@ johns hopkins,2,trend,2026-11-18,2026-11-28,4,6,jo
 journalist,1,trend,2026-11-18,2026-11-18,1,7,jo
 john denver,2,trend,2026-11-18,2026-11-27,4,8,jo
 john locke,2,trend,2026-11-18,2026-11-30,4,9,jo
-joan collins,2,trend,2026-11-18,2026-11-18,1,10,jo
+joan collins,2,trend,2026-11-18,2026-12-06,3,10,jo
 john steinbeck,2,trend,2026-11-18,2026-11-30,3,11,jo
 joey diaz,2,trend,2026-11-18,2026-11-27,5,12,jo
 john lemon,2,trend,2026-11-18,2026-11-27,3,14,jo
@@ -8921,7 +8921,7 @@ studebaker,1,trend,2026-11-18,2026-11-18,1,4,st
 stethoscope,1,trend,2026-11-18,2026-11-30,2,6,st
 starlink,1,trend,2026-11-18,2026-12-03,2,7,st
 stay curious,2,trend,2026-11-18,2026-12-03,2,8,st
-st maximilian kolbe,3,trend,2026-11-18,2026-11-27,3,9,st
+st maximilian kolbe,3,trend,2026-11-18,2026-12-06,5,9,st
 stranger things steve,3,trend,2026-11-18,2026-12-01,6,10,st
 storm chaser,2,trend,2026-11-18,2026-11-30,2,11,st
 st andrews golf,3,trend,2026-11-18,2026-11-18,2,12,st
@@ -9098,14 +9098,14 @@ wpnz,1,pop,2026-11-18,2026-11-18,1,13,wp
 rwby,1,pop,2026-11-18,2026-11-18,1,0,rw
 rwb,1,pop,2026-11-18,2026-11-18,1,1,rw
 rwrb,1,pop,2026-11-18,2026-11-18,1,2,rw
-rwanda,1,pop,2026-11-18,2026-11-18,1,3,rw
+rwanda,1,pop,2026-11-18,2026-12-06,2,3,rw
 rwby bumbleby,2,pop,2026-11-18,2026-11-18,1,4,rw
 rwc,1,pop,2026-11-18,2026-12-05,2,5,rw
 rwby ruby rose,3,pop,2026-11-18,2026-11-18,1,6,rw
 rwd,1,pop,2026-11-18,2026-11-18,1,7,rw
 rwby neo,2,pop,2026-11-18,2026-11-18,1,8,rw
 rwby penny,2,pop,2026-11-18,2026-11-18,1,9,rw
-kigali rwanda,2,pop,2026-11-18,2026-12-03,2,10,rw
+kigali rwanda,2,pop,2026-11-18,2026-12-06,3,10,rw
 rwby blake,2,pop,2026-11-18,2026-11-18,1,11,rw
 rwb porsche,2,pop,2026-11-18,2026-11-18,1,12,rw
 rwby yang,2,pop,2026-11-18,2026-11-18,1,13,rw
@@ -9164,16 +9164,16 @@ boneworks vr,2,pop,2026-11-18,2026-11-18,1,6,vr
 vr chat,2,pop,2026-11-18,2026-11-18,1,7,vr
 marcus vr,2,pop,2026-11-18,2026-11-18,1,8,vr
 vr6,1,pop,2026-11-18,2026-11-18,1,9,vr
-vroom vroom,2,pop,2026-11-18,2026-11-18,1,10,vr
+vroom vroom,2,pop,2026-11-18,2026-12-06,2,10,vr
 animal company vr,3,pop,2026-11-18,2026-11-18,1,11,vr
 vr game,2,pop,2026-11-18,2026-11-18,1,12,vr
 vriska serket,2,pop,2026-11-18,2026-12-05,2,13,vr
 vr 46 logo,3,pop,2026-11-18,2026-11-18,1,14,vr
-vro,1,pop,2026-11-18,2026-11-18,1,15,vr
+vro,1,pop,2026-11-18,2026-12-06,2,15,vr
 vr troopers,2,pop,2026-11-18,2026-11-18,1,16,vr
 vrindavan,1,pop,2026-11-18,2026-12-05,2,17,vr
 vrsic pass slovenia,3,pop,2026-11-18,2026-12-01,2,18,vr
-vroom,1,pop,2026-11-18,2026-11-18,1,19,vr
+vroom,1,pop,2026-11-18,2026-12-06,2,19,vr
 nba jersey,2,pop,2026-11-18,2026-11-18,2,2,nb
 nba 2k,2,pop,2026-11-18,2026-11-18,2,3,nb
 nba jam,2,pop,2026-11-18,2026-11-18,2,4,nb
@@ -9268,7 +9268,7 @@ uhn,1,pop,2026-11-18,2026-12-03,2,16,uh
 uhtred of bebbanburg,3,pop,2026-11-18,2026-11-27,3,17,uh
 uh 60 black hawk,4,pop,2026-11-18,2026-11-18,1,18,uh
 uhh meme,2,pop,2026-11-18,2026-11-24,2,19,uh
-scooby doo,2,pop,2026-11-18,2026-11-25,3,2,do
+scooby doo,2,pop,2026-11-18,2026-12-06,4,2,do
 dogs,1,pop,2026-11-18,2026-11-18,2,3,do
 dorohedoro,1,pop,2026-11-18,2026-11-18,1,6,do
 doom,1,pop,2026-11-18,2026-11-25,2,7,do
@@ -9291,7 +9291,7 @@ does this make me look professionally developed,7,trend,2026-11-18,2026-11-23,4,
 dollhouse,1,trend,2026-11-18,2026-11-18,1,12,do
 dog in board,3,trend,2026-11-18,2026-11-23,3,13,do
 dog balloon,2,trend,2026-11-18,2026-12-05,3,14,do
-dodgers world series,3,trend,2026-11-18,2026-11-25,3,15,do
+dodgers world series,3,trend,2026-11-18,2026-12-06,4,15,do
 dominican republic stamp,3,trend,2026-11-18,2026-11-24,3,17,do
 domundi,1,trend,2026-11-18,2026-11-21,2,18,do
 donegal car rally,3,trend,2026-11-18,2026-12-05,2,19,do
@@ -9336,7 +9336,7 @@ mk1 escort,2,pop,2026-11-18,2026-11-18,1,19,mk
 sri lanka,2,pop,2026-11-18,2026-11-27,3,0,sr
 sriracha,1,pop,2026-11-18,2026-11-27,2,1,sr
 sr 71,2,pop,2026-11-18,2026-11-18,1,2,sr
-sr pelo,2,pop,2026-11-18,2026-11-18,1,3,sr
+sr pelo,2,pop,2026-11-18,2026-12-06,2,3,sr
 sram,1,pop,2026-11-18,2026-11-18,1,4,sr
 srebrenica,1,pop,2026-11-18,2026-11-22,2,5,sr
 sri yantra,2,pop,2026-11-18,2026-11-28,3,6,sr
@@ -9512,7 +9512,7 @@ classic movies,2,trend,2026-11-18,2026-11-26,7,0,cl
 clowns to the left jokers to the right,8,trend,2026-11-18,2026-12-05,5,1,cl
 claddagh ring,2,trend,2026-11-18,2026-11-26,3,2,cl
 cleveland monsters,2,trend,2026-11-18,2026-12-05,3,3,cl
-clan scott t female,4,trend,2026-11-18,2026-11-26,3,4,cl
+clan scott t female,4,trend,2026-11-18,2026-12-06,4,4,cl
 claire name,2,trend,2026-11-18,2026-11-26,2,5,cl
 clearwater canada,2,trend,2026-11-18,2026-12-05,3,6,cl
 clojure,1,trend,2026-11-18,2026-11-18,1,7,cl
@@ -9759,14 +9759,14 @@ playboi carti wlr,3,pop,2026-11-18,2026-11-18,1,13,wl
 wlr album,2,pop,2026-11-18,2026-11-18,1,14,wl
 junji ito,2,pop,2026-11-18,2026-11-18,2,4,ju
 justin beiber,2,pop,2026-11-18,2026-11-18,1,5,ju
-jurrasic park,2,pop,2026-11-18,2026-11-18,1,6,ju
+jurrasic park,2,pop,2026-11-18,2026-12-06,2,6,ju
 jul,1,pop,2026-11-18,2026-11-20,2,7,ju
 social justice,2,pop,2026-11-18,2026-11-27,3,9,ju
 romeo and juliet,3,pop,2026-11-18,2026-11-20,2,10,ju
 boca juniors,2,pop,2026-11-18,2026-11-19,2,11,ju
 4th of july,3,pop,2026-11-18,2026-11-20,2,12,ju
 juventus,1,pop,2026-11-18,2026-12-03,2,13,ju
-jurassic,1,pop,2026-11-18,2026-11-18,1,14,ju
+jurassic,1,pop,2026-11-18,2026-12-06,2,14,ju
 judge judy,2,pop,2026-11-18,2026-12-04,2,15,ju
 judge dredd,2,pop,2026-11-18,2026-12-04,2,16,ju
 h2o just add water,4,pop,2026-11-18,2026-11-21,3,17,ju
@@ -9865,7 +9865,7 @@ brainrot,1,pop,2026-11-18,2026-11-18,1,4,br
 brasil,1,pop,2026-11-18,2026-11-18,1,9,br
 broadway,1,pop,2026-11-18,2026-11-18,1,10,br
 brooklyn 99,2,pop,2026-11-18,2026-11-18,1,11,br
-bruce lee,2,pop,2026-11-18,2026-11-24,2,12,br
+bruce lee,2,pop,2026-11-18,2026-12-06,3,12,br
 brat,1,pop,2026-11-18,2026-11-18,1,13,br
 brazil,1,pop,2026-11-18,2026-11-18,1,14,br
 brain,1,pop,2026-11-18,2026-11-18,1,15,br
@@ -9936,7 +9936,7 @@ p fkn r,3,pop,2026-11-18,2026-11-18,1,7,fk
 fk8,1,pop,2026-11-18,2026-11-18,1,8,fk
 fk spartak moskva,3,pop,2026-11-18,2026-11-18,1,9,fk
 fk partizan beograd,3,pop,2026-11-18,2026-11-30,2,10,fk
-fka twigs eusexua,3,pop,2026-11-18,2026-11-18,1,11,fk
+fka twigs eusexua,3,pop,2026-11-18,2026-12-06,2,11,fk
 fk partizani,2,pop,2026-11-18,2026-11-18,1,12,fk
 fka twigs caprisongs,3,pop,2026-11-18,2026-11-18,1,13,fk
 civic fk8,2,pop,2026-11-18,2026-11-18,1,14,fk
@@ -10036,7 +10036,7 @@ rtc,1,pop,2026-11-18,2026-11-18,1,7,rt
 geforce rtx,2,pop,2026-11-18,2026-12-04,2,8,rt
 rtl,1,pop,2026-11-18,2026-12-03,2,10,rt
 rtte,1,pop,2026-11-18,2026-11-18,1,11,rt
-rtv,1,pop,2026-11-18,2026-11-18,1,12,rt
+rtv,1,pop,2026-11-18,2026-12-06,2,12,rt
 rtfm it crowd,3,pop,2026-11-18,2026-11-18,1,13,rt
 rtd,1,pop,2026-11-18,2026-12-05,2,14,rt
 rtr,1,pop,2026-11-18,2026-11-20,2,15,rt
@@ -10052,7 +10052,7 @@ wednesday addams,2,pop,2026-11-18,2026-12-04,4,15,we
 werewolf,1,pop,2026-11-18,2026-12-01,2,16,we
 wemmbu,1,pop,2026-11-18,2026-11-18,1,17,we
 wednesday,1,pop,2026-11-18,2026-12-04,2,18,we
-wet leg,2,pop,2026-11-18,2026-11-29,2,19,we
+wet leg,2,pop,2026-11-18,2026-12-06,3,19,we
 welcome to the bathroom a cat will be with you shortly,11,trend,2026-11-18,2026-12-05,5,3,we
 west ham united,3,trend,2026-11-18,2026-11-28,4,4,we
 wedding crashers,2,trend,2026-11-18,2026-12-04,3,5,we
@@ -10107,7 +10107,7 @@ noah kahan porchlight,3,trend,2026-11-18,2026-12-05,5,15,no
 noah name,2,trend,2026-11-18,2026-12-05,2,16,no
 no one sings like you anymore,6,trend,2026-11-18,2026-12-05,4,17,no
 northern england,2,trend,2026-11-18,2026-12-04,2,18,no
-north olmsted ohio,3,trend,2026-11-18,2026-11-22,3,19,no
+north olmsted ohio,3,trend,2026-11-18,2026-12-06,5,19,no
 rust eze,2,pop,2026-11-18,2026-11-18,1,0,ez
 tony ezekiel,2,pop,2026-11-18,2026-11-29,2,1,ez
 ezln,1,pop,2026-11-18,2026-12-02,2,2,ez
@@ -10286,7 +10286,7 @@ insect warfare,2,trend,2026-11-18,2026-12-05,3,5,in
 inter,1,trend,2026-11-18,2026-11-18,1,6,in
 inspirational teacher,2,trend,2026-11-18,2026-12-05,4,7,in
 infinity gauntlet,2,trend,2026-11-18,2026-12-01,4,9,in
-indian scout,2,trend,2026-11-18,2026-12-05,4,10,in
+indian scout,2,trend,2026-11-18,2026-12-06,5,10,in
 infertility,1,trend,2026-11-18,2026-12-01,2,11,in
 innsbruck austria,2,trend,2026-11-18,2026-11-29,2,12,in
 inanimate insanity bright lights,4,trend,2026-11-18,2026-12-05,3,13,in
@@ -10365,7 +10365,7 @@ eye of horus,3,pop,2026-11-18,2026-11-26,2,14,ey
 third eye,2,pop,2026-11-18,2026-11-26,2,15,ey
 side eye emoji,3,pop,2026-11-18,2026-12-05,5,16,ey
 black eyed peas,3,pop,2026-11-18,2026-11-26,2,17,ey
-lightning mcqueen eyes,3,pop,2026-11-18,2026-11-26,3,18,ey
+lightning mcqueen eyes,3,pop,2026-11-18,2026-12-06,4,18,ey
 all seeing eye,3,pop,2026-11-18,2026-11-29,3,19,ey
 eyes wide shut movie,4,trend,2026-11-18,2026-11-30,6,0,ey
 gymnastics,1,pop,2026-11-18,2026-11-24,3,1,gy
@@ -10464,7 +10464,7 @@ dr prepper,2,trend,2026-11-18,2026-11-18,1,11,dr
 dragon on,2,trend,2026-11-18,2026-11-27,3,12,dr
 dr wilson,2,trend,2026-11-18,2026-11-29,2,13,dr
 driftless area,2,trend,2026-11-18,2026-11-19,3,14,dr
-dry cleaning band,3,trend,2026-11-18,2026-12-05,2,15,dr
+dry cleaning band,3,trend,2026-11-18,2026-12-06,4,15,dr
 dreckly,1,trend,2026-11-18,2026-11-18,1,16,dr
 driver picks the music shotgun shuts his cakehole,8,trend,2026-11-18,2026-12-03,8,17,dr
 dr doofenshmirtz,2,trend,2026-11-18,2026-11-25,2,18,dr
@@ -10529,7 +10529,7 @@ ethnic,1,pop,2026-11-18,2026-11-18,1,17,et
 etta james,2,pop,2026-11-18,2026-11-18,1,18,et
 eternal happiness,2,pop,2026-11-18,2026-11-18,1,19,et
 scream,1,pop,2026-11-18,2026-12-04,2,3,sc
-scotland,1,pop,2026-11-18,2026-11-18,1,4,sc
+scotland,1,pop,2026-11-18,2026-12-06,2,4,sc
 school,1,pop,2026-11-18,2026-12-04,2,5,sc
 scary,1,pop,2026-11-18,2026-11-18,1,13,sc
 scp,1,pop,2026-11-18,2026-11-24,2,14,sc
@@ -10537,20 +10537,20 @@ scenecore,1,pop,2026-11-18,2026-12-05,2,15,sc
 science fiction,2,pop,2026-11-18,2026-11-29,3,19,sc
 scarlett witch,2,trend,2026-11-18,2026-11-18,3,0,sc
 scuba dive,2,trend,2026-11-18,2026-11-18,1,2,sc
-scout,1,trend,2026-11-18,2026-11-18,1,4,sc
-scottie pippen,2,trend,2026-11-18,2026-12-05,3,5,sc
+scout,1,trend,2026-11-18,2026-12-06,2,4,sc
+scottie pippen,2,trend,2026-11-18,2026-12-06,4,5,sc
 school bus graveyard,3,trend,2026-11-18,2026-12-05,7,6,sc
 school social work,3,trend,2026-11-18,2026-12-04,3,7,sc
 scrum,1,trend,2026-11-18,2026-12-04,2,8,sc
 school house rock,3,trend,2026-11-18,2026-12-04,3,9,sc
-scouts,1,trend,2026-11-18,2026-11-18,1,10,sc
+scouts,1,trend,2026-11-18,2026-12-06,2,10,sc
 scrap mechanic,2,trend,2026-11-18,2026-12-04,4,11,sc
 scenic route,2,trend,2026-11-18,2026-12-05,3,12,sc
-scotch whisky,2,trend,2026-11-18,2026-11-18,1,13,sc
+scotch whisky,2,trend,2026-11-18,2026-12-06,2,13,sc
 scheveningen,1,trend,2026-11-18,2026-12-04,2,14,sc
 scallop shell,2,trend,2026-11-18,2026-12-05,2,15,sc
-scott pilgrim comic,3,trend,2026-11-18,2026-11-29,2,17,sc
-scottie,1,trend,2026-11-18,2026-11-18,1,18,sc
+scott pilgrim comic,3,trend,2026-11-18,2026-12-06,3,17,sc
+scottie,1,trend,2026-11-18,2026-12-06,2,18,sc
 qld,1,pop,2026-11-18,2026-11-18,1,0,ql
 qld maroons,2,pop,2026-11-18,2026-11-18,1,1,ql
 qlimax,1,pop,2026-11-18,2026-11-18,1,2,ql
@@ -10710,7 +10710,7 @@ yugoslavia,1,pop,2026-11-18,2026-11-18,1,5,yu
 yuyu hakusho,2,pop,2026-11-18,2026-11-23,2,8,yu
 yume nikki,2,pop,2026-11-18,2026-12-03,3,9,yu
 yuru camp,2,pop,2026-11-18,2026-11-26,2,10,yu
-yule cat,2,pop,2026-11-18,2026-11-18,1,11,yu
+yule cat,2,pop,2026-11-18,2026-12-06,2,11,yu
 yuzuru hanyu,2,pop,2026-11-18,2026-11-18,1,12,yu
 yung blud,2,pop,2026-11-18,2026-12-05,2,13,yu
 yuno gasai,2,pop,2026-11-18,2026-12-05,3,15,yu
@@ -10728,7 +10728,7 @@ violet evergarden,2,pop,2026-11-18,2026-11-29,2,14,ev
 every time i die,4,pop,2026-11-18,2026-12-01,3,15,ev
 star vs the forces of evil,6,pop,2026-11-18,2026-11-24,3,16,ev
 date everything,2,pop,2026-11-18,2026-11-29,3,17,ev
-a series of unfortunate events,5,pop,2026-11-18,2026-11-29,3,18,ev
+a series of unfortunate events,5,pop,2026-11-18,2026-12-06,4,18,ev
 resident evil 2,3,pop,2026-11-18,2026-11-29,4,19,ev
 everlast,1,trend,2026-11-18,2026-11-29,2,3,ev
 everybody scream,2,trend,2026-11-18,2026-12-04,3,4,ev
@@ -10769,7 +10769,7 @@ gmt800,1,pop,2026-11-18,2026-11-28,2,13,gm
 gmu,1,pop,2026-11-18,2026-11-18,1,14,gm
 gmu patriots,2,pop,2026-11-18,2026-11-18,1,15,gm
 gmfb,1,pop,2026-11-18,2026-11-23,2,16,gm
-gmp,1,pop,2026-11-18,2026-11-18,1,17,gm
+gmp,1,pop,2026-11-18,2026-12-06,2,17,gm
 gmc jimmy,2,pop,2026-11-18,2026-11-18,1,18,gm
 gmt,1,pop,2026-11-18,2026-11-28,2,19,gm
 mari lwyd,2,pop,2026-11-18,2026-11-18,1,0,lw
@@ -10864,14 +10864,14 @@ lewd anime,2,pop,2026-11-18,2026-12-02,5,19,le
 lethal company,2,trend,2026-11-18,2026-11-18,1,2,le
 les mis,2,trend,2026-11-18,2026-12-05,5,3,le
 less than jake,3,trend,2026-11-18,2026-11-27,5,4,le
-lee morgan,2,trend,2026-11-18,2026-11-27,2,5,le
-lee scratch perry,3,trend,2026-11-18,2026-12-04,3,6,le
+lee morgan,2,trend,2026-11-18,2026-12-06,3,5,le
+lee scratch perry,3,trend,2026-11-18,2026-12-06,5,6,le
 leo leclerc,2,trend,2026-11-18,2026-11-29,2,7,le
 leon russell,2,trend,2026-11-18,2026-11-29,3,8,le
-leelanau state park,3,trend,2026-11-18,2026-11-18,1,9,le
+leelanau state park,3,trend,2026-11-18,2026-12-06,2,9,le
 leave a tip,3,trend,2026-11-18,2026-11-25,2,10,le
 lesserafim,1,trend,2026-11-18,2026-11-27,3,11,le
-legs,1,trend,2026-11-18,2026-11-18,1,12,le
+legs,1,trend,2026-11-18,2026-12-06,2,12,le
 leonard cohen was right,4,trend,2026-11-18,2026-11-29,2,13,le
 lenticular,1,trend,2026-11-18,2026-11-18,1,15,le
 lesbian love,2,trend,2026-11-18,2026-11-27,6,16,le
@@ -10909,7 +10909,7 @@ once upon a time in the west,7,pop,2026-11-18,2026-11-18,1,15,up
 ups,1,pop,2026-11-18,2026-11-18,1,16,up
 upside down,2,pop,2026-11-18,2026-11-27,2,17,up
 up girls,2,pop,2026-11-18,2026-11-18,1,18,up
-upchurch,1,pop,2026-11-18,2026-11-18,1,19,up
+upchurch,1,pop,2026-11-18,2026-12-06,2,19,up
 uppsala,1,trend,2026-11-18,2026-11-18,1,2,up
 upload,1,trend,2026-11-18,2026-12-01,3,3,up
 get up kids,3,trend,2026-11-18,2026-11-30,5,6,up
@@ -10930,7 +10930,7 @@ entourage,1,pop,2026-11-18,2026-11-18,1,18,en
 english rock bands,3,pop,2026-11-18,2026-12-04,3,19,en
 entombed band,2,trend,2026-11-18,2026-11-19,2,2,en
 enhypen memes,2,trend,2026-11-18,2026-12-01,7,3,en
-england legend of robin hood,5,trend,2026-11-18,2026-12-04,4,5,en
+england legend of robin hood,5,trend,2026-11-18,2026-12-06,5,5,en
 england thomas a becket,4,trend,2026-11-18,2026-12-04,3,6,en
 england battle of hastings,4,trend,2026-11-18,2026-12-04,4,7,en
 endor national park,3,trend,2026-11-18,2026-11-23,2,8,en
@@ -11031,7 +11031,7 @@ xlxx be rolx,3,pop,2026-11-18,2026-11-20,2,1,xl
 fireball xl5,2,pop,2026-11-18,2026-11-18,1,2,xl
 google pixel 10 pro xl,5,pop,2026-11-18,2026-11-18,1,3,xl
 google pixel 10 pro xl case,6,pop,2026-11-18,2026-11-18,1,4,xl
-xlm,1,pop,2026-11-18,2026-11-18,1,5,xl
+xlm,1,pop,2026-11-18,2026-12-06,2,5,xl
 pixel 10 pro xl,4,pop,2026-11-18,2026-11-18,1,6,xl
 google pixel 9 pro xl,5,pop,2026-11-18,2026-11-18,1,7,xl
 beluga xl,2,pop,2026-11-18,2026-11-18,1,8,xl
@@ -11086,7 +11086,7 @@ zizek,1,pop,2026-11-18,2026-11-28,2,14,zi
 ziggy,1,pop,2026-11-18,2026-11-23,2,16,zi
 zippo,1,pop,2026-11-18,2026-11-18,1,17,zi
 ziferblat,1,pop,2026-11-18,2026-11-18,1,19,zi
-maximillian kolbe zippered,3,trend,2026-11-18,2026-11-27,3,3,zi
+maximillian kolbe zippered,3,trend,2026-11-18,2026-12-06,4,3,zi
 cheshire cat zip,3,trend,2026-11-18,2026-12-04,2,4,zi
 hgtv,1,pop,2026-11-18,2026-11-18,1,0,hg
 hg wells,2,pop,2026-11-18,2026-11-18,1,1,hg
@@ -11126,13 +11126,13 @@ barcelona fc,2,pop,2026-11-18,2026-11-18,1,18,fc
 sydney fc,2,pop,2026-11-18,2026-11-20,2,19,fc
 og anunoby,2,pop,2026-11-18,2026-11-19,2,0,og
 oguri,1,pop,2026-11-18,2026-11-24,2,1,og
-oggy,1,pop,2026-11-18,2026-11-18,1,2,og
-oggy and the cockroaches,4,pop,2026-11-18,2026-11-18,1,4,og
+oggy,1,pop,2026-11-18,2026-12-06,2,2,og
+oggy and the cockroaches,4,pop,2026-11-18,2026-12-06,2,4,og
 rio da yung og,4,pop,2026-11-18,2026-12-05,2,5,og
 ogopogo,1,pop,2026-11-18,2026-11-18,1,6,og
 ogham,1,pop,2026-11-18,2026-11-18,1,7,og
 hilda ogden,2,pop,2026-11-18,2026-11-20,2,8,og
-oggy cockroaches,2,pop,2026-11-18,2026-11-18,1,9,og
+oggy cockroaches,2,pop,2026-11-18,2026-12-06,2,9,og
 ogae rest of the world,5,pop,2026-11-18,2026-11-27,2,10,og
 ogas cantina,2,pop,2026-11-18,2026-11-27,2,13,og
 oglala lakota,2,pop,2026-11-18,2026-11-21,2,14,og
@@ -11214,7 +11214,7 @@ perrot state park,3,trend,2026-11-18,2026-12-01,2,4,pe
 pearl horror,2,trend,2026-11-18,2026-12-05,4,5,pe
 persephone,1,trend,2026-11-18,2026-12-01,3,6,pe
 penguins of madagascar,3,trend,2026-11-18,2026-11-30,4,9,pe
-penelope scott,2,trend,2026-11-18,2026-11-27,2,10,pe
+penelope scott,2,trend,2026-11-18,2026-12-06,3,10,pe
 peashooter,1,trend,2026-11-18,2026-11-29,2,11,pe
 pensacola florida,2,trend,2026-11-18,2026-11-27,3,12,pe
 pebble beach golf,3,trend,2026-11-18,2026-11-21,5,13,pe
@@ -11386,7 +11386,7 @@ dbz,1,pop,2026-11-18,2026-11-21,2,0,db
 dbd,1,pop,2026-11-18,2026-11-18,1,1,db
 dbt,1,pop,2026-11-18,2026-11-18,1,2,db
 db cooper,2,pop,2026-11-18,2026-11-18,1,3,db
-dbh,1,pop,2026-11-18,2026-11-18,1,4,db
+dbh,1,pop,2026-11-18,2026-12-06,2,4,db
 piccolo dbz,2,pop,2026-11-18,2026-11-21,2,5,db
 dbt therapy,2,pop,2026-11-18,2026-11-18,1,6,db
 trunks dbz,2,pop,2026-11-18,2026-11-21,2,7,db
@@ -11396,7 +11396,7 @@ dbz gym,2,pop,2026-11-18,2026-11-21,2,10,db
 dbd perks,2,pop,2026-11-18,2026-11-18,1,11,db
 huntress dbd,2,pop,2026-11-18,2026-11-18,1,12,db
 dbz abridged,2,pop,2026-11-18,2026-11-21,2,13,db
-connor dbh,2,pop,2026-11-18,2026-11-18,1,14,db
+connor dbh,2,pop,2026-11-18,2026-12-06,2,14,db
 aston martin db5,3,pop,2026-11-18,2026-11-18,1,15,db
 dba,1,pop,2026-11-18,2026-11-18,1,16,db
 dragonball z dbz,3,pop,2026-11-18,2026-11-21,3,17,db
@@ -11561,7 +11561,7 @@ keep tahoe blue,3,trend,2026-11-18,2026-12-02,4,7,ke
 keep on keeping on,4,trend,2026-11-18,2026-12-02,2,8,ke
 kentucky wildcat,2,trend,2026-11-18,2026-11-29,3,10,ke
 kelpie horse,2,trend,2026-11-18,2026-12-05,4,11,ke
-keith scott body shop,4,trend,2026-11-18,2026-12-04,6,12,ke
+keith scott body shop,4,trend,2026-11-18,2026-12-06,7,12,ke
 hokuto no ken,3,trend,2026-11-18,2026-11-25,2,16,ke
 villa kerylos,2,trend,2026-11-18,2026-12-03,2,17,ke
 hotel key,2,trend,2026-11-18,2026-12-05,2,19,ke
@@ -11885,7 +11885,7 @@ xherdan shaqiri,2,pop,2026-11-18,2026-11-18,1,5,xh
 surf,1,pop,2026-11-18,2026-11-18,1,4,su
 subnautica,1,pop,2026-11-18,2026-11-23,2,5,su
 sun,1,pop,2026-11-18,2026-12-04,2,6,su
-suicideboys,1,pop,2026-11-18,2026-11-18,1,7,su
+suicideboys,1,pop,2026-11-18,2026-12-06,2,7,su
 subaru,1,pop,2026-11-18,2026-11-23,2,8,su
 sunflower,1,pop,2026-11-18,2026-12-04,2,9,su
 surfing,1,pop,2026-11-18,2026-11-18,1,10,su
@@ -11945,7 +11945,7 @@ omniscient reader,2,pop,2026-11-18,2026-12-05,3,4,om
 omar rudberg,2,pop,2026-11-18,2026-11-28,2,5,om
 bad omens band,3,pop,2026-11-18,2026-11-19,2,6,om
 omegaverse,1,pop,2026-11-18,2026-11-19,2,7,om
-omni auto scoring,3,pop,2026-11-18,2026-12-05,2,8,om
+omni auto scoring,3,pop,2026-11-18,2026-12-06,3,8,om
 omd,1,pop,2026-11-18,2026-11-23,2,9,om
 chi omega,2,pop,2026-11-18,2026-11-19,2,10,om
 crowley good omens,3,pop,2026-11-18,2026-11-19,2,11,om
@@ -12003,7 +12003,7 @@ lexus gs300,2,pop,2026-11-18,2026-11-18,1,19,gs
 im coming to the cottage,5,pop,2026-11-18,2026-11-18,1,4,im
 impractical jokers,2,pop,2026-11-18,2026-11-21,3,5,im
 first of all im a delight,6,pop,2026-11-18,2026-11-28,2,7,im
-dont hug me im scared,5,pop,2026-11-18,2026-11-18,1,8,im
+dont hug me im scared,5,pop,2026-11-18,2026-12-06,2,8,im
 impressionism,1,pop,2026-11-18,2026-11-21,2,9,im
 im just a girl,4,pop,2026-11-18,2026-11-18,1,10,im
 mission impossible,2,pop,2026-11-18,2026-12-05,3,11,im
@@ -12195,7 +12195,7 @@ lowrider,1,trend,2026-11-18,2026-11-18,1,12,lo
 longwood university,2,trend,2026-11-18,2026-11-28,2,13,lo
 los lobos,2,trend,2026-11-18,2026-12-01,4,14,lo
 loons,1,trend,2026-11-18,2026-11-18,1,15,lo
-long legs,2,trend,2026-11-18,2026-11-18,1,17,lo
+long legs,2,trend,2026-11-18,2026-12-06,2,17,lo
 lou ferrigno,2,trend,2026-11-18,2026-11-27,3,18,lo
 lotm,1,trend,2026-11-18,2026-11-24,3,19,lo
 gfoty,1,pop,2026-11-18,2026-11-18,1,1,gf
@@ -12323,7 +12323,7 @@ gothic castle,2,pop,2026-11-18,2026-11-18,1,19,gothic
 genshin impact venti,3,pop,2026-11-18,2026-11-21,3,1,genshin impact
 genshin impact furina,3,pop,2026-11-18,2026-11-21,2,2,genshin impact
 genshin impact columbina,3,pop,2026-11-18,2026-11-18,1,3,genshin impact
-varka genshin impact,3,pop,2026-11-18,2026-11-18,1,4,genshin impact
+varka genshin impact,3,pop,2026-11-18,2026-12-06,2,4,genshin impact
 genshin impact arlecchino,3,pop,2026-11-18,2026-11-28,2,5,genshin impact
 genshin impact xiao,3,pop,2026-11-18,2026-11-20,3,6,genshin impact
 furina genshin impact,3,pop,2026-11-18,2026-11-18,1,7,genshin impact
@@ -12672,7 +12672,7 @@ nasa artemis ii,3,pop,2026-11-18,2026-11-18,1,6,artemis ii
 artemis ii rise,3,pop,2026-11-18,2026-11-18,1,7,artemis ii
 artemis ii mission,3,pop,2026-11-18,2026-11-18,1,8,artemis ii
 artemis ii moon,3,pop,2026-11-18,2026-11-18,1,9,artemis ii
-snoopy birthday,2,pop,2026-11-18,2026-11-18,1,4,snoopy
+snoopy birthday,2,pop,2026-11-18,2026-12-06,2,4,snoopy
 snoopy hockey,2,pop,2026-11-18,2026-11-19,2,5,snoopy
 snoopy halloween,2,pop,2026-11-18,2026-11-19,2,6,snoopy
 snoopy joe cool,3,pop,2026-11-18,2026-11-18,2,7,snoopy
@@ -13047,7 +13047,7 @@ genshin impact xingqiu,3,pop,2026-11-18,2026-12-02,2,16,gen x
 genshin impact xinyan,3,pop,2026-11-18,2026-12-02,2,17,gen x
 gen x birthday,3,pop,2026-11-18,2026-11-18,1,18,gen x
 generation x logo,3,pop,2026-11-18,2026-11-18,1,19,gen x
-heated rivalry series,3,pop,2026-11-18,2026-11-18,1,1,heated rivalry
+heated rivalry series,3,pop,2026-11-18,2026-12-06,2,1,heated rivalry
 heated rivalry cottage,3,pop,2026-11-18,2026-11-18,1,2,heated rivalry
 heated rivalry jersey,3,pop,2026-11-18,2026-11-18,1,3,heated rivalry
 heated rivalry show,3,pop,2026-11-18,2026-11-18,1,4,heated rivalry
@@ -13098,13 +13098,13 @@ superhero parody,2,pop,2026-11-18,2026-11-18,1,16,superhero
 dc superheroes,2,pop,2026-11-18,2026-11-18,1,17,superhero
 superhero art,2,pop,2026-11-18,2026-11-18,1,18,superhero
 female superheroes,2,pop,2026-11-18,2026-11-18,1,19,superhero
-yellow lab,2,pop,2026-11-18,2026-11-27,2,7,yellow
-yellow jackets,2,pop,2026-11-18,2026-11-18,1,8,yellow
-the king in yellow,4,pop,2026-11-18,2026-11-18,1,9,yellow
-blue and yellow,3,pop,2026-11-18,2026-11-18,1,10,yellow
-undertale yellow,2,pop,2026-11-18,2026-11-18,2,11,yellow
-yellow labrador,2,pop,2026-11-18,2026-11-18,1,12,yellow
-yellow flowers,2,pop,2026-11-18,2026-11-19,2,14,yellow
+yellow lab,2,pop,2026-11-18,2026-12-06,3,7,yellow
+yellow jackets,2,pop,2026-11-18,2026-12-06,2,8,yellow
+the king in yellow,4,pop,2026-11-18,2026-12-06,2,9,yellow
+blue and yellow,3,pop,2026-11-18,2026-12-06,2,10,yellow
+undertale yellow,2,pop,2026-11-18,2026-12-06,3,11,yellow
+yellow labrador,2,pop,2026-11-18,2026-12-06,2,12,yellow
+yellow flowers,2,pop,2026-11-18,2026-12-06,3,14,yellow
 yellow duck,2,pop,2026-11-18,2026-11-18,1,15,yellow
 pink and yellow,3,pop,2026-11-18,2026-11-18,1,16,yellow
 yellow rose,2,pop,2026-11-18,2026-11-18,1,17,yellow
@@ -13143,7 +13143,7 @@ canada soccer,2,pop,2026-11-18,2026-11-18,1,15,canada
 canada online shop,3,pop,2026-11-18,2026-11-18,1,16,canada
 hockey night in canada,4,pop,2026-11-18,2026-11-18,1,17,canada
 made in canada,3,pop,2026-11-18,2026-11-18,1,18,canada
-canada dry,2,pop,2026-11-18,2026-11-18,1,19,canada
+canada dry,2,pop,2026-11-18,2026-12-06,2,19,canada
 the new yorker,3,pop,2026-11-18,2026-11-30,2,4,new york
 new york mets,3,pop,2026-11-18,2026-11-30,3,5,new york
 new york giants,3,pop,2026-11-18,2026-11-30,3,6,new york
@@ -13761,7 +13761,7 @@ die hard xmas,3,pop,2026-11-18,2026-11-18,1,15,xmas
 mens xmas,2,pop,2026-11-18,2026-11-18,1,16,xmas
 xmas kookaburra,2,pop,2026-11-18,2026-11-18,1,17,xmas
 disney xmas,2,pop,2026-11-18,2026-11-18,1,18,xmas
-mobile suit gundam,3,pop,2026-11-18,2026-11-27,2,2,gundam
+mobile suit gundam,3,pop,2026-11-18,2026-12-06,3,2,gundam
 g gundam,2,pop,2026-11-18,2026-11-18,1,3,gundam
 gundam seed,2,pop,2026-11-18,2026-11-29,2,4,gundam
 gundam barbatos,2,pop,2026-11-18,2026-11-18,1,5,gundam
@@ -13842,7 +13842,7 @@ cool cat,2,pop,2026-11-18,2026-11-18,1,8,cool
 coolkid,1,pop,2026-11-18,2026-12-05,2,9,cool
 cool hand luke,3,pop,2026-11-18,2026-11-19,2,10,cool
 yeti cooler,2,pop,2026-11-18,2026-12-05,3,13,cool
-fooly cooly,2,pop,2026-11-18,2026-11-18,1,14,cool
+fooly cooly,2,pop,2026-11-18,2026-12-06,2,14,cool
 cool girl aesthetic,3,pop,2026-11-18,2026-11-18,1,16,cool
 cool guy,2,pop,2026-11-18,2026-11-18,1,17,cool
 cool mom,2,pop,2026-11-18,2026-11-18,1,18,cool
@@ -14404,7 +14404,7 @@ er nurse,2,pop,2026-11-18,2026-11-30,2,6,nurse
 nurses,1,pop,2026-11-18,2026-11-30,3,8,nurse
 icu nurse,2,pop,2026-11-18,2026-12-05,3,9,nurse
 nicu nurse,2,pop,2026-11-18,2026-11-30,2,10,nurse
-registered nurse,2,pop,2026-11-18,2026-11-30,2,11,nurse
+registered nurse,2,pop,2026-11-18,2026-12-06,3,11,nurse
 pediatric nurse,2,pop,2026-11-18,2026-11-30,3,12,nurse
 vet nurse,2,pop,2026-11-18,2026-11-30,3,13,nurse
 nurse funny,2,pop,2026-11-18,2026-11-18,1,15,nurse
@@ -14940,7 +14940,7 @@ jazz cup,2,pop,2026-11-18,2026-12-01,3,4,jazz
 ya like jazz,3,pop,2026-11-18,2026-12-01,3,5,jazz
 all that jazz,3,pop,2026-11-18,2026-12-01,2,7,jazz
 capn jazz,2,pop,2026-11-18,2026-12-01,2,8,jazz
-montreal jazz festival,3,pop,2026-11-18,2026-12-01,2,9,jazz
+montreal jazz festival,3,pop,2026-11-18,2026-12-06,3,9,jazz
 jazzpunk,1,pop,2026-11-18,2026-12-01,3,11,jazz
 jazz jackrabbit,2,pop,2026-11-18,2026-12-01,2,13,jazz
 jazz cat,2,pop,2026-11-18,2026-12-01,2,14,jazz
@@ -15085,7 +15085,7 @@ orange juice noah kahan,4,pop,2026-11-18,2026-11-18,1,16,noah kahan
 noah kahan tour,3,pop,2026-11-18,2026-11-18,1,17,noah kahan
 noah kahan albums,3,pop,2026-11-18,2026-11-18,1,18,noah kahan
 noah kahan fenway,3,pop,2026-11-18,2026-11-30,2,19,noah kahan
-yoshitomo nara art,3,pop,2026-11-18,2026-11-18,2,3,nara yoshitomo
+yoshitomo nara art,3,pop,2026-11-18,2026-12-06,3,3,nara yoshitomo
 yoshitomo nara shop,3,pop,2026-11-18,2026-11-18,2,4,nara yoshitomo
 yoshitomo nara cat,3,pop,2026-11-18,2026-11-18,2,5,nara yoshitomo
 yoshitomo nara dog,3,pop,2026-11-18,2026-11-18,2,6,nara yoshitomo
@@ -15274,7 +15274,7 @@ duck hunt nintendo,3,pop,2026-11-18,2026-11-18,1,17,nintendo
 nintendo nes,2,pop,2026-11-18,2026-11-18,1,18,nintendo
 nintendo gamecube,2,pop,2026-11-18,2026-11-18,1,19,nintendo
 naruto shippuden,2,pop,2026-11-18,2026-12-05,2,1,naruto
-rock lee naruto,3,pop,2026-11-18,2026-11-18,1,2,naruto
+rock lee naruto,3,pop,2026-11-18,2026-12-06,2,2,naruto
 pain naruto,2,pop,2026-11-18,2026-11-18,1,3,naruto
 naruto pain,2,pop,2026-11-18,2026-11-18,1,5,naruto
 anime naruto,2,pop,2026-11-18,2026-11-18,1,7,naruto
@@ -15334,7 +15334,7 @@ magnetic bumper,2,pop,2026-11-18,2026-11-18,1,17,bumper
 feminist bumper,2,pop,2026-11-18,2026-11-18,1,18,bumper
 christian bumper,2,pop,2026-11-18,2026-11-18,1,19,bumper
 possum bumper,2,trend,2026-11-18,2026-12-05,2,3,bumper
-off campus series,3,pop,2026-11-18,2026-11-27,2,1,off campus
+off campus series,3,pop,2026-11-18,2026-12-06,3,1,off campus
 off campus dean,3,pop,2026-11-18,2026-11-18,1,3,off campus
 off campus dean di laurentis,5,pop,2026-11-18,2026-11-18,1,4,off campus
 off campus jersey,3,pop,2026-11-18,2026-11-18,1,5,off campus
@@ -16297,15 +16297,15 @@ jojos bizarre adventure iggy,4,pop,2026-11-19,2026-11-28,2,16,jojos bizarre adve
 jojos bizarre adventure giorno,4,pop,2026-11-19,2026-11-19,1,17,jojos bizarre adventure
 jojos bizarre adventure kira,4,pop,2026-11-19,2026-11-19,1,18,jojos bizarre adventure
 jojos bizarre adventure part 3,5,pop,2026-11-19,2026-11-19,1,19,jojos bizarre adventure
-lightning mcqueen logo 95,4,pop,2026-11-19,2026-11-19,1,2,lightning mcqueen
-lightning mcqueen 95,3,pop,2026-11-19,2026-11-19,1,3,lightning mcqueen
-cars lightning mcqueen,3,pop,2026-11-19,2026-11-19,1,4,lightning mcqueen
-lightning mcqueen meme,3,pop,2026-11-19,2026-11-19,1,5,lightning mcqueen
-lightning mcqueen smile,3,pop,2026-11-19,2026-11-19,1,6,lightning mcqueen
-lightning mcqueen crocs,3,pop,2026-11-19,2026-11-19,1,7,lightning mcqueen
-lightning mcqueen flag,3,pop,2026-11-19,2026-11-19,1,8,lightning mcqueen
-lightning mcqueen logo,3,pop,2026-11-19,2026-11-19,1,9,lightning mcqueen
-lightning mcqueen kachow,3,pop,2026-11-19,2026-11-19,1,10,lightning mcqueen
+lightning mcqueen logo 95,4,pop,2026-11-19,2026-12-06,2,2,lightning mcqueen
+lightning mcqueen 95,3,pop,2026-11-19,2026-12-06,2,3,lightning mcqueen
+cars lightning mcqueen,3,pop,2026-11-19,2026-12-06,2,4,lightning mcqueen
+lightning mcqueen meme,3,pop,2026-11-19,2026-12-06,2,5,lightning mcqueen
+lightning mcqueen smile,3,pop,2026-11-19,2026-12-06,2,6,lightning mcqueen
+lightning mcqueen crocs,3,pop,2026-11-19,2026-12-06,2,7,lightning mcqueen
+lightning mcqueen flag,3,pop,2026-11-19,2026-12-06,2,8,lightning mcqueen
+lightning mcqueen logo,3,pop,2026-11-19,2026-12-06,2,9,lightning mcqueen
+lightning mcqueen kachow,3,pop,2026-11-19,2026-12-06,2,10,lightning mcqueen
 lightning mcqueen wallpaper,3,pop,2026-11-19,2026-11-19,1,11,lightning mcqueen
 lightning mcqueen cars,3,pop,2026-11-19,2026-11-19,1,12,lightning mcqueen
 lightning mcqueen memes,3,pop,2026-11-19,2026-11-19,1,13,lightning mcqueen
@@ -16436,7 +16436,7 @@ fern frieren,2,pop,2026-11-19,2026-11-19,1,5,frieren
 frieren fern,2,pop,2026-11-19,2026-11-19,1,6,frieren
 frieren himmel,2,pop,2026-11-19,2026-11-19,1,7,frieren
 frieren and himmel,3,pop,2026-11-19,2026-11-19,1,8,frieren
-frieren mimic,2,pop,2026-11-19,2026-11-19,1,9,frieren
+frieren mimic,2,pop,2026-11-19,2026-12-06,2,9,frieren
 frieren the slayer,3,pop,2026-11-19,2026-11-19,1,10,frieren
 frieren meme,2,pop,2026-11-19,2026-11-19,1,11,frieren
 frieren manga,2,pop,2026-11-19,2026-11-19,1,12,frieren
@@ -16781,7 +16781,7 @@ vampire survivors,2,pop,2026-11-19,2026-11-19,1,17,vampire
 my babysitters a vampire,4,pop,2026-11-19,2026-11-28,2,18,vampire
 animal animals blue film,4,pop,2026-11-19,2026-11-27,2,4,animals
 australian animals,2,pop,2026-11-19,2026-11-29,3,7,animals
-exotic animals,2,pop,2026-11-19,2026-11-19,1,8,animals
+exotic animals,2,pop,2026-11-19,2026-12-06,2,8,animals
 sea animals,2,pop,2026-11-19,2026-11-19,1,9,animals
 farm animals,2,pop,2026-11-19,2026-11-19,1,10,animals
 animals as leaders,3,pop,2026-11-19,2026-11-19,1,12,animals
@@ -16947,7 +16947,7 @@ sushi dragon,2,trend,2026-11-19,2026-11-27,2,12,dragon
 dune movie,2,pop,2026-11-19,2026-11-27,2,2,dune
 sleeping bear dunes,3,pop,2026-11-19,2026-11-30,2,3,dune
 dune arrakis,2,pop,2026-11-19,2026-11-19,1,4,dune
-dunedin,1,pop,2026-11-19,2026-11-19,1,5,dune
+dunedin,1,pop,2026-11-19,2026-12-06,2,5,dune
 dune 2,2,pop,2026-11-19,2026-11-19,1,6,dune
 dune quotes,2,pop,2026-11-19,2026-11-19,1,7,dune
 dune rats,2,pop,2026-11-19,2026-11-19,1,8,dune
@@ -18515,7 +18515,7 @@ singer,1,pop,2026-11-19,2026-11-19,1,7,sin
 universal studios singapore,3,pop,2026-11-19,2026-11-28,2,8,sin
 sinjin drowning,2,pop,2026-11-19,2026-11-30,2,9,sin
 pitbull singer,2,pop,2026-11-19,2026-11-24,2,10,sin
-seven deadly sins,3,pop,2026-11-19,2026-11-19,1,11,sin
+seven deadly sins,3,pop,2026-11-19,2026-12-06,2,11,sin
 singapore airlines,2,pop,2026-11-19,2026-11-19,1,12,sin
 singing in the rain,4,pop,2026-11-19,2026-11-19,1,13,sin
 john singer sargent,3,pop,2026-11-19,2026-11-19,1,15,sin
@@ -18540,7 +18540,7 @@ btd6,1,pop,2026-11-19,2026-11-19,1,1,btd
 btd strade,2,pop,2026-11-19,2026-11-19,1,2,btd
 strade btd,2,pop,2026-11-19,2026-11-19,1,3,btd
 btd 6,2,pop,2026-11-19,2026-11-19,1,4,btd
-lisa rinna,2,pop,2026-11-19,2026-11-19,1,4,rin
+lisa rinna,2,pop,2026-11-19,2026-12-06,2,4,rin
 key ring,2,pop,2026-11-19,2026-11-19,1,6,rin
 rina kent,2,pop,2026-11-19,2026-11-19,1,7,rin
 ringer,1,pop,2026-11-19,2026-11-19,1,8,rin
@@ -18830,8 +18830,8 @@ walter mitty,2,pop,2026-11-19,2026-11-19,1,7,mit
 phil mitchell,2,pop,2026-11-19,2026-11-19,1,9,mit
 mitochondria,1,pop,2026-11-19,2026-11-19,1,10,mit
 mitch hedberg,2,pop,2026-11-19,2026-11-28,2,11,mit
-joan mitchell,2,pop,2026-11-19,2026-11-19,1,12,mit
-mitsubishi evo,2,pop,2026-11-19,2026-11-19,1,13,mit
+joan mitchell,2,pop,2026-11-19,2026-12-06,2,12,mit
+mitsubishi evo,2,pop,2026-11-19,2026-12-06,2,13,mit
 secret life of walter mitty,5,pop,2026-11-19,2026-11-19,1,14,mit
 mitchell starc,2,pop,2026-11-19,2026-11-19,1,15,mit
 david mitchell,2,pop,2026-11-19,2026-11-19,1,16,mit
@@ -19478,7 +19478,7 @@ bme,1,pop,2026-11-19,2026-11-19,1,0,bme
 bmet,1,pop,2026-11-19,2026-11-19,1,1,bme
 animal hospital,2,pop,2026-11-19,2026-11-19,1,1,hos
 general hospital,2,pop,2026-11-19,2026-11-19,1,2,hos
-hoshimachi suisei,2,pop,2026-11-19,2026-11-19,1,3,hos
+hoshimachi suisei,2,pop,2026-11-19,2026-12-06,2,3,hos
 hoshimi miyabi,2,pop,2026-11-19,2026-11-19,1,4,hos
 kirara hoshi,2,pop,2026-11-19,2026-12-03,2,5,hos
 hospital records,2,pop,2026-11-19,2026-11-19,2,6,hos
@@ -19793,7 +19793,7 @@ zosan,1,pop,2026-11-19,2026-11-19,1,1,zos
 zosia,1,pop,2026-11-19,2026-11-19,1,2,zos
 solus zos galvus,3,pop,2026-11-19,2026-11-19,1,3,zos
 metal gear,2,pop,2026-11-19,2026-11-22,2,4,gea
-luffy gear 5,3,pop,2026-11-19,2026-11-19,1,6,gea
+luffy gear 5,3,pop,2026-11-19,2026-12-06,2,6,gea
 top gear anyenglishtop geartop gear,5,pop,2026-11-19,2026-11-30,2,7,gea
 air gear,2,pop,2026-11-19,2026-11-19,1,8,gea
 gear 5,2,pop,2026-11-19,2026-11-19,1,9,gea
@@ -19801,7 +19801,7 @@ metal gear rising,3,pop,2026-11-19,2026-11-19,1,10,gea
 gearhead,1,pop,2026-11-19,2026-11-19,1,11,gea
 guilty gear strive,3,pop,2026-11-19,2026-11-21,2,12,gea
 outdoor gear,2,pop,2026-11-19,2026-11-19,1,13,gea
-gear 5 luffy,3,pop,2026-11-19,2026-11-19,1,14,gea
+gear 5 luffy,3,pop,2026-11-19,2026-12-06,2,14,gea
 fixed gear,2,pop,2026-11-19,2026-11-19,1,16,gea
 gears,1,pop,2026-11-19,2026-11-19,1,18,gea
 gear,1,pop,2026-11-19,2026-11-19,1,19,gea
@@ -19820,7 +19820,7 @@ area 51,2,pop,2026-11-19,2026-11-19,1,5,are
 not all who wander are lost,6,pop,2026-11-19,2026-12-04,5,6,are
 you are enough,3,pop,2026-11-19,2026-11-26,2,8,are
 aretha franklin,2,pop,2026-11-19,2026-11-19,1,9,are
-are you being served,4,pop,2026-11-19,2026-11-19,1,10,are
+are you being served,4,pop,2026-11-19,2026-12-06,2,10,are
 are you afraid of the dark,6,pop,2026-11-19,2026-11-19,1,11,are
 how lucky are we,4,pop,2026-11-19,2026-12-05,2,12,are
 thunderbirds are go,3,pop,2026-11-19,2026-11-19,1,13,are
@@ -19834,7 +19834,7 @@ happy girls are the prettiest,5,trend,2026-11-19,2026-11-27,2,9,are
 there are no saints,4,trend,2026-11-19,2026-12-05,2,11,are
 osmosis jones,2,pop,2026-11-19,2026-11-19,1,2,osm
 kurulus osman,2,pop,2026-11-19,2026-11-19,1,3,osm
-richard osman suitcase,3,pop,2026-11-19,2026-11-19,1,4,osm
+richard osman suitcase,3,pop,2026-11-19,2026-12-06,2,4,osm
 william osman,2,pop,2026-11-19,2026-11-19,1,5,osm
 the osmonds,2,pop,2026-11-19,2026-11-19,1,6,osm
 marie osmond,2,pop,2026-11-19,2026-11-19,1,7,osm
@@ -20868,7 +20868,7 @@ joe pesci,2,pop,2026-11-20,2026-11-20,1,1,pes
 fernando pessoa,2,pop,2026-11-20,2026-11-20,1,2,pes
 pessi,1,pop,2026-11-20,2026-11-20,1,3,pes
 pest control,2,pop,2026-11-20,2026-11-20,1,4,pes
-pest regretevator,2,pop,2026-11-20,2026-11-20,1,5,pes
+pest regretevator,2,pop,2026-11-20,2026-12-06,2,5,pes
 pesto,1,pop,2026-11-20,2026-11-20,1,6,pes
 pessimism,1,pop,2026-11-20,2026-11-20,1,7,pes
 pescara,1,pop,2026-11-20,2026-11-20,1,8,pes
@@ -21043,7 +21043,7 @@ inclusivity,1,pop,2026-11-20,2026-11-20,1,12,inc
 string cheese incident,3,pop,2026-11-20,2026-11-20,1,13,inc
 inca,1,pop,2026-11-20,2026-11-20,1,14,inc
 incredible gassy,2,pop,2026-11-20,2026-11-24,2,15,inc
-inca kola,2,pop,2026-11-20,2026-11-20,1,16,inc
+inca kola,2,pop,2026-11-20,2026-12-06,2,16,inc
 incelcore,1,pop,2026-11-20,2026-11-20,1,17,inc
 sprunki incredibox,2,pop,2026-11-20,2026-11-20,1,19,inc
 monsters inc boo,3,trend,2026-11-20,2026-12-04,3,1,inc
@@ -21995,7 +21995,7 @@ febrero,1,pop,2026-11-20,2026-11-20,1,11,feb
 february girl,2,pop,2026-11-20,2026-11-20,1,12,feb
 fighter jet,2,pop,2026-11-20,2026-11-29,2,1,jet
 jet set radio,3,pop,2026-11-20,2026-11-27,3,2,jet
-joan jett,2,pop,2026-11-20,2026-11-20,1,3,jet
+joan jett,2,pop,2026-11-20,2026-12-06,2,3,jet
 jett lawrence,2,pop,2026-11-20,2026-11-27,2,4,jet
 winnipeg jets,2,pop,2026-11-20,2026-11-20,1,6,jet
 jet lag the game,4,pop,2026-11-20,2026-11-21,2,7,jet
@@ -22165,7 +22165,7 @@ jafa,1,pop,2026-11-20,2026-11-20,1,10,jaf
 wudu,1,pop,2026-11-20,2026-11-20,1,0,wud
 wudang,1,pop,2026-11-20,2026-11-20,1,1,wud
 chloe price,2,pop,2026-11-20,2026-11-20,1,0,chl
-chloe sevigny,2,pop,2026-11-20,2026-11-20,1,1,chl
+chloe sevigny,2,pop,2026-11-20,2026-12-06,2,1,chl
 sir chloe,2,pop,2026-11-20,2026-12-03,2,2,chl
 chloe,1,pop,2026-11-20,2026-11-20,1,3,chl
 max chloe,2,pop,2026-11-20,2026-11-20,1,4,chl
@@ -22250,7 +22250,7 @@ fuyuhiko kuzuryu,2,pop,2026-11-20,2026-11-24,2,0,fuy
 fuyuhiko,1,pop,2026-11-20,2026-11-20,1,1,fuy
 minami fuyuki,2,pop,2026-11-20,2026-11-20,1,2,fuy
 fuyuhiko kuzuryuu,2,pop,2026-11-20,2026-11-24,2,3,fuy
-dohc vtec,2,pop,2026-11-20,2026-11-20,1,3,vte
+dohc vtec,2,pop,2026-11-20,2026-12-06,2,3,vte
 vtec yo,2,pop,2026-11-20,2026-11-20,1,4,vte
 vtec club,2,pop,2026-11-20,2026-11-20,1,5,vte
 anti government,2,pop,2026-11-20,2026-11-20,1,1,gov
@@ -22592,7 +22592,7 @@ tdot,1,pop,2026-11-21,2026-11-21,1,2,tdo
 nullarbor,1,pop,2026-11-21,2026-11-21,1,0,nul
 null,1,pop,2026-11-21,2026-11-21,1,1,nul
 nullabor,1,pop,2026-11-21,2026-11-21,1,2,nul
-jury nullification,2,pop,2026-11-21,2026-11-21,1,3,nul
+jury nullification,2,pop,2026-11-21,2026-12-06,2,3,nul
 dev null,2,pop,2026-11-21,2026-11-21,1,4,nul
 null royale,2,pop,2026-11-21,2026-11-21,1,5,nul
 the nullarbor,2,pop,2026-11-21,2026-11-21,1,6,nul
@@ -22980,7 +22980,7 @@ ryan dunn,2,pop,2026-11-21,2026-11-21,1,13,rya
 toni and ryan,3,pop,2026-11-21,2026-11-21,1,15,rya
 jake ryan,2,pop,2026-11-21,2026-11-21,1,16,rya
 richelle ryan,2,pop,2026-11-21,2026-11-21,1,17,rya
-ryan upchurch,2,pop,2026-11-21,2026-11-21,1,18,rya
+ryan upchurch,2,pop,2026-11-21,2026-12-06,2,18,rya
 drive ryan gosling,3,pop,2026-11-21,2026-11-30,2,19,rya
 buongiorno,1,pop,2026-11-21,2026-11-21,1,1,buo
 buon natale,2,pop,2026-11-21,2026-11-21,1,2,buo
@@ -23438,7 +23438,7 @@ zeff,1,pop,2026-11-21,2026-11-21,1,2,zef
 zeffirelli,1,pop,2026-11-21,2026-11-21,1,3,zef
 zef style,2,pop,2026-11-21,2026-11-21,1,4,zef
 vic fuentes,2,pop,2026-11-21,2026-11-21,1,0,fue
-fuerza regida,2,pop,2026-11-21,2026-11-21,1,1,fue
+fuerza regida,2,pop,2026-11-21,2026-12-06,2,1,fue
 fuecoco,1,pop,2026-11-21,2026-11-21,1,2,fue
 fuel,1,pop,2026-11-21,2026-11-21,1,3,fue
 fuerteventura,1,pop,2026-11-21,2026-11-21,1,4,fue
@@ -24917,7 +24917,7 @@ samantha jones,2,pop,2026-11-22,2026-11-23,2,14,jon
 jonathan groff,2,pop,2026-11-22,2026-11-22,1,17,jon
 jontron,1,pop,2026-11-22,2026-11-22,1,19,jon
 sharon jones,2,trend,2026-11-22,2026-11-22,1,5,jon
-rickie lee jones,3,trend,2026-11-22,2026-12-04,2,6,jon
+rickie lee jones,3,trend,2026-11-22,2026-12-06,3,6,jon
 john rylands library,3,pop,2026-11-22,2026-11-22,1,1,ryl
 ryland,1,pop,2026-11-22,2026-11-22,1,2,ryl
 rylee,1,pop,2026-11-22,2026-11-22,1,3,ryl
@@ -25076,7 +25076,7 @@ gacha club,2,pop,2026-11-22,2026-11-22,1,9,gac
 gachiakuta zanka,2,pop,2026-11-22,2026-12-01,2,10,gac
 gachiakuta riyo,2,pop,2026-11-22,2026-11-27,2,11,gac
 enjin gachiakuta,2,pop,2026-11-22,2026-11-22,1,12,gac
-gachiakuta jabber,2,pop,2026-11-22,2026-11-22,1,13,gac
+gachiakuta jabber,2,pop,2026-11-22,2026-12-06,2,13,gac
 gachi,1,pop,2026-11-22,2026-11-22,1,14,gac
 gachapon,1,pop,2026-11-22,2026-11-22,1,15,gac
 rudo gachiakuta,2,pop,2026-11-22,2026-11-22,1,16,gac
@@ -26842,7 +26842,7 @@ submissive,1,pop,2026-11-23,2026-11-23,1,4,sub
 the substance,2,pop,2026-11-23,2026-11-23,1,5,sub
 submarine,1,pop,2026-11-23,2026-11-23,1,6,sub
 subtronics,1,pop,2026-11-23,2026-11-23,1,9,sub
-discord subcription services,3,pop,2026-11-23,2026-11-23,1,12,sub
+discord subcription services,3,pop,2026-11-23,2026-12-06,2,12,sub
 sub zero,2,pop,2026-11-23,2026-11-24,2,14,sub
 subway sandwich,2,pop,2026-11-23,2026-11-28,3,15,sub
 subway surfer,2,pop,2026-11-23,2026-11-23,1,16,sub
@@ -27142,7 +27142,7 @@ yumeship,1,pop,2026-11-23,2026-11-23,1,4,yum
 yumis cells,2,pop,2026-11-23,2026-11-23,1,5,yum
 yummy,1,pop,2026-11-23,2026-11-23,1,6,yum
 bubble yum,2,pop,2026-11-23,2026-11-23,1,7,yum
-yumeko jabami,2,pop,2026-11-23,2026-11-23,1,8,yum
+yumeko jabami,2,pop,2026-11-23,2026-12-06,2,8,yum
 yum,1,pop,2026-11-23,2026-11-23,1,9,yum
 yumeko,1,pop,2026-11-23,2026-11-23,1,10,yum
 hi hi puffy ami yumi,5,pop,2026-11-23,2026-11-23,1,11,yum
@@ -27306,7 +27306,7 @@ mips,1,pop,2026-11-23,2026-11-23,1,1,mip
 edmonton,1,pop,2026-11-23,2026-11-23,1,3,edm
 edmund dulac,2,pop,2026-11-23,2026-11-23,1,4,edm
 edmund mcmillen,2,pop,2026-11-23,2026-11-29,2,5,edm
-edmonds arts festival,3,pop,2026-11-23,2026-12-04,2,6,edm
+edmonds arts festival,3,pop,2026-11-23,2026-12-06,3,6,edm
 edmonton transit,2,pop,2026-11-23,2026-11-23,1,7,edm
 the wreck of the edmund fitzgerald,6,pop,2026-11-23,2026-11-23,1,8,edm
 west edmonton mall,3,pop,2026-11-23,2026-11-23,1,10,edm
@@ -27336,7 +27336,7 @@ surf board,2,pop,2026-11-23,2026-11-23,1,18,boa
 boaz priestly,2,pop,2026-11-23,2026-11-23,1,19,boa
 malibu boat,2,trend,2026-11-23,2026-11-24,2,5,boa
 supra boats,2,trend,2026-11-23,2026-12-05,2,6,boa
-regal boat,2,trend,2026-11-23,2026-11-23,1,7,boa
+regal boat,2,trend,2026-11-23,2026-12-06,2,7,boa
 nct johnny,2,pop,2026-11-23,2026-11-23,1,4,nct
 nct jaehyun,2,pop,2026-11-23,2026-11-23,1,5,nct
 nct mark lee,3,pop,2026-11-23,2026-11-23,1,6,nct
@@ -27394,7 +27394,7 @@ sam and max,3,pop,2026-11-23,2026-11-27,2,8,sam
 sammy hagar,2,pop,2026-11-23,2026-11-23,1,11,sam
 samoyed,1,pop,2026-11-23,2026-11-23,1,12,sam
 sam and cat,3,pop,2026-11-23,2026-11-23,1,14,sam
-seven samurai,2,pop,2026-11-23,2026-11-23,1,15,sam
+seven samurai,2,pop,2026-11-23,2026-12-06,2,15,sam
 samoan,1,pop,2026-11-23,2026-11-23,1,16,sam
 samoa,1,pop,2026-11-23,2026-11-23,1,17,sam
 samus aran,2,pop,2026-11-23,2026-11-23,1,18,sam
@@ -27954,7 +27954,7 @@ ramadan 2026,2,pop,2026-11-24,2026-11-24,1,12,ram
 jai shri ram,3,pop,2026-11-24,2026-12-05,2,14,ram
 dave ramsey,2,pop,2026-11-24,2026-11-24,1,15,ram
 dodge ram,2,pop,2026-11-24,2026-11-25,2,16,ram
-sergio ramos,2,pop,2026-11-24,2026-11-24,1,17,ram
+sergio ramos,2,pop,2026-11-24,2026-12-06,2,17,ram
 cat eating ramen,3,pop,2026-11-24,2026-12-01,2,18,ram
 ram records,2,trend,2026-11-24,2026-11-24,1,3,ram
 skwisgaar,1,pop,2026-11-24,2026-11-24,1,0,skw
@@ -28082,7 +28082,7 @@ yuki,1,pop,2026-11-24,2026-11-24,1,4,yuk
 makoto yuki,2,pop,2026-11-24,2026-11-24,1,5,yuk
 yukee chen,2,pop,2026-11-24,2026-11-24,1,6,yuk
 mr yuk,2,pop,2026-11-24,2026-11-24,1,7,yuk
-yuki suou,2,pop,2026-11-24,2026-11-24,1,8,yuk
+yuki suou,2,pop,2026-11-24,2026-12-06,2,8,yuk
 yukari akiyama,2,pop,2026-11-24,2026-11-24,1,9,yuk
 yukari takeba,2,pop,2026-11-24,2026-11-24,1,11,yuk
 kaai yuki,2,pop,2026-11-24,2026-11-24,1,12,yuk
@@ -28511,7 +28511,7 @@ apt rose,2,pop,2026-11-24,2026-11-24,1,4,apt
 aptera,1,pop,2026-11-24,2026-11-24,1,5,apt
 roadrunner,1,pop,2026-11-24,2026-11-24,1,2,roa
 papa roach,2,pop,2026-11-24,2026-11-24,1,3,roa
-roald dahl,2,pop,2026-11-24,2026-11-24,1,5,roa
+roald dahl,2,pop,2026-11-24,2026-12-06,2,5,roa
 texas roadhouse,2,pop,2026-11-24,2026-11-24,1,6,roa
 chappel roan,2,pop,2026-11-24,2026-11-24,1,7,roa
 road trip,2,pop,2026-11-24,2026-11-24,1,8,roa
@@ -28561,7 +28561,7 @@ trogdor,1,pop,2026-11-24,2026-11-24,1,10,tro
 super troopers,2,pop,2026-11-24,2026-12-05,2,12,tro
 trolls,1,pop,2026-11-24,2026-11-24,1,13,tro
 troll face,2,pop,2026-11-24,2026-11-24,1,14,tro
-tron legacy,2,pop,2026-11-24,2026-11-24,1,15,tro
+tron legacy,2,pop,2026-11-24,2026-12-06,2,15,tro
 troll,1,pop,2026-11-24,2026-11-24,1,16,tro
 troll face meme,3,pop,2026-11-24,2026-11-24,1,17,tro
 rainbow trout,2,pop,2026-11-24,2026-11-24,1,18,tro
@@ -28922,7 +28922,7 @@ chaos zero,2,pop,2026-11-24,2026-11-24,1,9,zer
 f zero,2,pop,2026-11-24,2026-11-24,1,10,zer
 zerobaseone,1,pop,2026-11-24,2026-11-24,1,12,zer
 zero escape,2,pop,2026-11-24,2026-11-24,1,13,zer
-zero suit samus,3,pop,2026-11-24,2026-11-24,1,14,zer
+zero suit samus,3,pop,2026-11-24,2026-12-06,2,14,zer
 katana zero,2,pop,2026-11-24,2026-11-24,1,16,zer
 megaman zero,2,pop,2026-11-24,2026-11-24,1,17,zer
 zero skateboards,2,pop,2026-11-24,2026-11-24,1,18,zer
@@ -28935,7 +28935,7 @@ bread,1,pop,2026-11-24,2026-11-24,1,8,bre
 brett whiteley,2,pop,2026-11-24,2026-11-24,1,9,bre
 bret hart,2,pop,2026-11-24,2026-11-24,1,11,bre
 brewery,1,pop,2026-11-24,2026-11-24,1,12,bre
-brennan lee mulligan,3,pop,2026-11-24,2026-11-24,1,14,bre
+brennan lee mulligan,3,pop,2026-11-24,2026-12-06,2,14,bre
 breckenridge,1,pop,2026-11-24,2026-11-24,1,16,bre
 brewdog,1,pop,2026-11-24,2026-11-24,1,18,bre
 wind breaker,2,pop,2026-11-24,2026-11-24,1,19,bre
@@ -29691,7 +29691,7 @@ rajasthan royals,2,pop,2026-11-25,2026-11-25,1,7,raj
 rajasthan,1,pop,2026-11-25,2026-11-25,1,8,raj
 rajput,1,pop,2026-11-25,2026-11-25,1,9,raj
 raja ampat,2,pop,2026-11-25,2026-11-25,1,10,raj
-raja ravi varma,3,pop,2026-11-25,2026-11-25,1,11,raj
+raja ravi varma,3,pop,2026-11-25,2026-12-06,2,11,raj
 raja,1,pop,2026-11-25,2026-11-25,1,12,raj
 sushant singh rajput,3,pop,2026-11-25,2026-11-25,1,13,raj
 rajang,1,pop,2026-11-25,2026-11-25,1,14,raj
@@ -29935,7 +29935,7 @@ majha,1,pop,2026-11-25,2026-11-25,1,16,maj
 major arcana,2,pop,2026-11-25,2026-11-25,1,17,maj
 drab majesty,2,pop,2026-11-25,2026-11-25,1,18,maj
 majima construction,2,pop,2026-11-25,2026-11-25,1,19,maj
-command sergeant major,3,trend,2026-11-25,2026-11-25,1,1,maj
+command sergeant major,3,trend,2026-11-25,2026-12-06,2,1,maj
 sbb cff ffs,3,pop,2026-11-25,2026-12-01,2,1,sbb
 mosaic,1,pop,2026-11-25,2026-11-25,1,2,mos
 moss,1,pop,2026-11-25,2026-11-25,1,3,mos
@@ -30208,7 +30208,7 @@ wicklow,1,pop,2026-11-25,2026-11-25,1,16,wic
 wicket,1,pop,2026-11-25,2026-11-25,1,17,wic
 wicca phase springs eternal,4,pop,2026-11-25,2026-11-25,1,18,wic
 wicker man alton towers,4,pop,2026-11-25,2026-11-25,1,19,wic
-joan baez,2,pop,2026-11-25,2026-11-25,1,1,bae
+joan baez,2,pop,2026-11-25,2026-12-06,2,1,bae
 hakos baelz,2,pop,2026-11-25,2026-11-25,1,2,bae
 baekhyun,1,pop,2026-11-25,2026-11-25,1,3,bae
 bae suzy,2,pop,2026-11-25,2026-11-29,2,4,bae
@@ -30223,7 +30223,7 @@ exo baekhyun,2,pop,2026-11-25,2026-11-25,1,12,bae
 baelz,1,pop,2026-11-25,2026-11-25,1,13,bae
 baemon,1,pop,2026-11-25,2026-11-25,1,15,bae
 baer,1,pop,2026-11-25,2026-11-25,1,16,bae
-dohwa baek,2,pop,2026-11-25,2026-11-25,1,18,bae
+dohwa baek,2,pop,2026-11-25,2026-12-06,2,18,bae
 baepsae,1,pop,2026-11-25,2026-11-25,1,19,bae
 meshuggah,1,pop,2026-11-25,2026-11-25,1,1,mes
 black mesa,2,pop,2026-11-25,2026-11-25,1,2,mes
@@ -30812,7 +30812,7 @@ star wrs,2,pop,2026-11-26,2026-11-26,1,0,wrs
 ndsu bison,2,pop,2026-11-26,2026-11-26,1,1,nds
 microbiology,1,pop,2026-11-26,2026-11-26,1,6,mic
 microsoft,1,pop,2026-11-26,2026-11-26,1,8,mic
-michael scott,2,pop,2026-11-26,2026-11-26,1,9,mic
+michael scott,2,pop,2026-11-26,2026-12-06,2,9,mic
 michelin star,2,pop,2026-11-26,2026-11-26,1,10,mic
 michelin,1,pop,2026-11-26,2026-11-26,1,11,mic
 michigan state,2,pop,2026-11-26,2026-11-26,1,13,mic
@@ -30853,7 +30853,7 @@ yale university,2,pop,2026-11-26,2026-11-26,1,2,yal
 yall,1,pop,2026-11-26,2026-11-26,1,3,yal
 yalla,1,pop,2026-11-26,2026-11-26,1,4,yal
 yalda,1,pop,2026-11-26,2026-11-26,1,6,yal
-yalla habibi,2,pop,2026-11-26,2026-11-26,1,7,yal
+yalla habibi,2,pop,2026-11-26,2026-12-06,2,7,yal
 yallingup,1,pop,2026-11-26,2026-11-26,1,8,yal
 yallternative,1,pop,2026-11-26,2026-11-26,1,10,yal
 yale law school,3,pop,2026-11-26,2026-11-26,1,11,yal
@@ -31147,7 +31147,7 @@ cuentos,1,pop,2026-11-26,2026-11-26,1,13,cue
 snooker cue,2,pop,2026-11-26,2026-11-26,1,14,cue
 cuento de hadas,3,pop,2026-11-26,2026-11-26,1,15,cue
 predator cues logo,3,pop,2026-11-26,2026-11-26,1,16,cue
-cuenca ecuador,2,pop,2026-11-26,2026-11-26,1,17,cue
+cuenca ecuador,2,pop,2026-11-26,2026-12-06,2,17,cue
 cuernavaca,1,pop,2026-11-26,2026-11-26,1,18,cue
 cuervos,1,pop,2026-11-26,2026-11-26,1,19,cue
 tapestries,1,pop,2026-11-27,2026-11-27,1,0,tap
@@ -31178,7 +31178,7 @@ franz kafka,2,pop,2026-11-27,2026-12-01,2,13,fra
 fractal,1,pop,2026-11-27,2026-11-27,1,15,fra
 fatal frame,2,pop,2026-11-27,2026-11-27,1,16,fra
 fran bow,2,pop,2026-11-27,2026-11-27,1,17,fra
-lisa frankenstein,2,pop,2026-11-27,2026-11-27,1,19,fra
+lisa frankenstein,2,pop,2026-11-27,2026-12-06,2,19,fra
 gris grimly frankenstein,3,trend,2026-11-27,2026-11-27,1,7,fra
 oxbow,1,pop,2026-11-27,2026-11-27,1,0,oxb
 oxbridge,1,pop,2026-11-27,2026-11-27,1,1,oxb
@@ -31211,7 +31211,7 @@ ruki,1,pop,2026-11-27,2026-11-27,1,16,ruk
 rukawa kaede,2,pop,2026-11-27,2026-11-27,1,17,ruk
 eocene,1,pop,2026-11-27,2026-11-27,1,0,eoc
 efa,1,pop,2026-11-27,2026-11-27,1,1,efa
-pudgy penguin,2,pop,2026-11-27,2026-11-27,1,6,pen
+pudgy penguin,2,pop,2026-11-27,2026-12-06,2,6,pen
 pennsylvania,1,pop,2026-11-27,2026-11-27,1,7,pen
 pencil,1,pop,2026-11-27,2026-11-27,1,9,pen
 pentagram,1,pop,2026-11-27,2026-11-27,1,10,pen
@@ -31351,7 +31351,7 @@ eihl,1,pop,2026-11-27,2026-11-27,1,0,eih
 eihwaz,1,pop,2026-11-27,2026-11-27,1,1,eih
 huey lewis,2,pop,2026-11-27,2026-12-02,2,0,hue
 huey lewis and the news,5,pop,2026-11-27,2026-12-02,2,2,hue
-hablando huevadas,2,pop,2026-11-27,2026-11-27,1,3,hue
+hablando huevadas,2,pop,2026-11-27,2026-12-06,2,3,hue
 alpe d huez,3,pop,2026-11-27,2026-11-27,1,4,hue
 huey,1,pop,2026-11-27,2026-11-27,1,5,hue
 huey freeman,2,pop,2026-11-27,2026-11-27,1,6,hue
@@ -31620,7 +31620,7 @@ atom ant,2,pop,2026-11-27,2026-11-27,1,8,ato
 atonement,1,pop,2026-11-27,2026-11-27,1,9,ato
 atomic blonde,2,pop,2026-11-27,2026-11-27,1,10,ato
 atomic rooster,2,pop,2026-11-27,2026-11-27,1,11,ato
-atomic habits,2,pop,2026-11-27,2026-11-27,1,12,ato
+atomic habits,2,pop,2026-11-27,2026-12-06,2,12,ato
 atomium,1,pop,2026-11-27,2026-11-27,1,13,ato
 general atomics,2,pop,2026-11-27,2026-11-27,1,14,ato
 atom bomb,2,pop,2026-11-27,2026-11-27,1,15,ato
@@ -31757,7 +31757,7 @@ down,1,pop,2026-11-27,2026-11-27,1,11,dow
 bear down,2,pop,2026-11-27,2026-11-27,1,14,dow
 upside down pineapple,3,pop,2026-11-27,2026-11-27,1,15,dow
 slow down,2,pop,2026-11-27,2026-11-27,1,17,dow
-download festival,2,pop,2026-11-27,2026-11-27,1,18,dow
+download festival,2,pop,2026-11-27,2026-12-06,2,18,dow
 shine down,2,trend,2026-11-27,2026-12-05,2,6,dow
 cfm56,1,pop,2026-11-27,2026-11-27,1,4,cfm
 tlr,1,pop,2026-11-27,2026-11-27,1,0,tlr
@@ -31924,7 +31924,7 @@ darkthrone,1,pop,2026-11-27,2026-11-27,1,17,dar
 darthvader,1,trend,2026-11-27,2026-11-27,1,2,dar
 dark side,2,trend,2026-11-27,2026-12-05,3,3,dar
 dark throne,2,trend,2026-11-27,2026-11-27,1,4,dar
-dark netflix series,3,trend,2026-11-27,2026-11-29,2,5,dar
+dark netflix series,3,trend,2026-11-27,2026-12-06,3,5,dar
 onryo,1,pop,2026-11-27,2026-11-27,1,0,onr
 rogue onramp package,3,pop,2026-11-27,2026-11-27,1,1,onr
 dashboard,1,pop,2026-11-27,2026-11-27,1,4,das
@@ -31936,7 +31936,7 @@ dashie,1,pop,2026-11-27,2026-11-27,1,12,das
 geometry dash demon,3,pop,2026-11-27,2026-11-27,1,13,das
 bernd das brot,3,pop,2026-11-27,2026-11-27,1,14,das
 geometry dash game,3,pop,2026-11-27,2026-11-27,1,15,das
-mime and dash,3,pop,2026-11-27,2026-11-27,1,16,das
+mime and dash,3,pop,2026-11-27,2026-12-06,2,16,das
 dash and lily,3,pop,2026-11-27,2026-11-27,1,17,das
 dassault,1,pop,2026-11-27,2026-11-27,1,18,das
 em dash,2,pop,2026-11-27,2026-11-27,1,19,das
@@ -32041,7 +32041,7 @@ jujustu kaisen,2,pop,2026-11-27,2026-11-27,1,11,juj
 jujutsukaisen,1,pop,2026-11-27,2026-11-27,1,14,juj
 jujutsu kaisen jujutsukaisen,3,pop,2026-11-27,2026-11-27,1,17,juj
 elza,1,pop,2026-11-27,2026-11-27,1,1,elz
-joan didion,2,pop,2026-11-27,2026-11-27,1,2,did
+joan didion,2,pop,2026-11-27,2026-12-06,2,2,did
 but did you die,4,pop,2026-11-27,2026-12-01,2,3,did
 your did it,3,pop,2026-11-27,2026-11-27,1,6,did
 diddl,1,pop,2026-11-27,2026-11-27,1,7,did
@@ -32397,7 +32397,7 @@ wrightsville beach,2,pop,2026-11-27,2026-11-27,1,15,wri
 for writers,2,pop,2026-11-27,2026-11-27,1,16,wri
 wrist watch,2,pop,2026-11-27,2026-11-27,1,17,wri
 wright brothers,2,pop,2026-11-27,2026-11-27,1,19,wri
-joan miro,2,pop,2026-11-27,2026-11-27,1,1,mir
+joan miro,2,pop,2026-11-27,2026-12-06,2,1,mir
 miranda hart,2,pop,2026-11-27,2026-11-27,1,2,mir
 black mirror,2,pop,2026-11-27,2026-11-27,1,3,mir
 mirko,1,pop,2026-11-27,2026-11-27,1,5,mir
@@ -32742,7 +32742,7 @@ hazbin lucifer,2,pop,2026-11-27,2026-11-27,1,11,haz
 hazbin vox,2,pop,2026-11-27,2026-11-27,1,12,haz
 loser baby hazbin,3,pop,2026-11-27,2026-11-27,1,15,haz
 hazard,1,pop,2026-11-27,2026-11-27,1,16,haz
-adam the exorcist hazbin,4,pop,2026-11-27,2026-11-28,2,17,haz
+adam the exorcist hazbin,4,pop,2026-11-27,2026-12-06,3,17,haz
 pcm,1,pop,2026-11-27,2026-11-27,1,0,pcm
 pcmr,1,pop,2026-11-27,2026-11-27,1,1,pcm
 pcmasterrace,1,pop,2026-11-27,2026-11-27,1,2,pcm
@@ -32771,7 +32771,7 @@ twst,1,pop,2026-11-27,2026-11-27,1,1,tws
 kpop tws,2,pop,2026-11-27,2026-11-27,1,2,tws
 tws kpop,2,pop,2026-11-27,2026-11-27,1,3,tws
 twsbi,1,pop,2026-11-27,2026-11-27,1,4,tws
-dohoon tws,2,pop,2026-11-27,2026-11-27,1,5,tws
+dohoon tws,2,pop,2026-11-27,2026-12-06,2,5,tws
 twst silver,2,pop,2026-11-27,2026-11-27,1,6,tws
 coolmathgames,1,pop,2026-11-27,2026-11-27,1,0,coolm
 coolmath games,2,pop,2026-11-27,2026-11-27,1,1,coolm
@@ -32785,7 +32785,7 @@ wholesome,1,pop,2026-11-27,2026-11-27,1,6,who
 horton hears a who,4,pop,2026-11-27,2026-11-27,1,9,who
 whose line is it anyway,5,pop,2026-11-27,2026-11-27,1,11,who
 for those who come after,5,pop,2026-11-27,2026-12-01,2,12,who
-to the stars who listen,5,pop,2026-11-27,2026-11-27,1,14,who
+to the stars who listen,5,pop,2026-11-27,2026-12-06,2,14,who
 whoville,1,pop,2026-11-27,2026-11-27,1,15,who
 who decided that,3,pop,2026-11-27,2026-11-27,1,16,who
 who cares,2,pop,2026-11-27,2026-11-27,1,17,who
@@ -32814,7 +32814,7 @@ alkebulan,1,pop,2026-11-27,2026-11-27,1,8,alk
 alki,1,pop,2026-11-27,2026-11-27,1,9,alk
 alki beach,2,pop,2026-11-27,2026-11-27,1,10,alk
 alkpote,1,pop,2026-11-27,2026-11-27,1,11,alk
-mobile legends,2,pop,2026-11-27,2026-11-27,1,2,mob
+mobile legends,2,pop,2026-11-27,2026-12-06,2,2,mob
 mobland,1,pop,2026-11-27,2026-11-27,1,3,mob
 mobb deep,2,pop,2026-11-27,2026-12-02,2,4,mob
 moby,1,pop,2026-11-27,2026-11-27,1,6,mob
@@ -33480,7 +33480,7 @@ ospuze the finals,3,pop,2026-11-27,2026-11-27,1,6,osp
 ospreys rugby,2,pop,2026-11-27,2026-11-27,1,7,osp
 ospreys,1,pop,2026-11-27,2026-11-27,1,8,osp
 v22 osprey,2,pop,2026-11-27,2026-11-27,1,9,osp
-suite life of zack and cody,6,pop,2026-11-27,2026-11-27,1,4,zac
+suite life of zack and cody,6,pop,2026-11-27,2026-12-06,2,4,zac
 zacatecas,1,pop,2026-11-27,2026-11-27,1,5,zac
 zacian,1,pop,2026-11-27,2026-11-27,1,6,zac
 zach galifianakis,2,pop,2026-11-27,2026-11-27,1,10,zac
@@ -33631,7 +33631,7 @@ uncut gems,2,pop,2026-11-27,2026-11-30,2,11,unc
 uncsa,1,pop,2026-11-27,2026-11-27,1,12,unc
 uncle ruckus,2,pop,2026-11-27,2026-11-30,2,13,unc
 uncle sam,2,pop,2026-11-27,2026-11-27,1,14,unc
-uncle fester,2,pop,2026-11-27,2026-11-27,1,15,unc
+uncle fester,2,pop,2026-11-27,2026-12-06,2,15,unc
 uncrustables,1,pop,2026-11-27,2026-11-27,1,17,unc
 uncle rico,2,pop,2026-11-27,2026-11-27,1,19,unc
 ibrahimovic,1,pop,2026-11-27,2026-11-27,1,2,ibr
@@ -34524,7 +34524,7 @@ icy,1,pop,2026-11-28,2026-11-28,1,2,icy
 icy hot,2,pop,2026-11-28,2026-11-28,1,3,icy
 i like my coffee icy and my books spicy,9,pop,2026-11-28,2026-11-28,1,4,icy
 coffee icy books spicy,4,pop,2026-11-28,2026-11-28,1,5,icy
-scott adams,2,pop,2026-11-28,2026-11-28,1,3,ada
+scott adams,2,pop,2026-11-28,2026-12-06,2,3,ada
 adam ant,2,pop,2026-11-28,2026-11-28,1,4,ada
 creation of adam,3,pop,2026-11-28,2026-11-28,1,6,ada
 adam smasher,2,pop,2026-11-28,2026-11-28,1,7,ada
@@ -35006,7 +35006,7 @@ anti nowhere league,3,pop,2026-11-28,2026-11-28,1,18,now
 documentary now,2,pop,2026-11-28,2026-11-28,1,19,now
 aiura mikoto,2,pop,2026-11-28,2026-11-28,1,0,aiu
 aiu,1,pop,2026-11-28,2026-11-28,1,1,aiu
-jack hughes,2,pop,2026-11-28,2026-11-28,1,6,jac
+jack hughes,2,pop,2026-11-28,2026-12-06,2,6,jac
 jack skellington,2,pop,2026-11-28,2026-12-04,2,7,jac
 jack stauber,2,pop,2026-11-28,2026-11-28,1,10,jac
 jack reacher,2,pop,2026-11-28,2026-12-01,2,13,jac
@@ -35158,7 +35158,7 @@ usac,1,pop,2026-11-28,2026-11-28,1,0,usac
 usachan,1,pop,2026-11-28,2026-11-28,1,1,usac
 usacapoc,1,pop,2026-11-28,2026-11-28,1,2,usac
 honda crv,2,pop,2026-11-28,2026-11-28,1,1,crv
-crvena jabuka,2,pop,2026-11-28,2026-11-28,1,2,crv
+crvena jabuka,2,pop,2026-11-28,2026-12-06,2,2,crv
 crv,1,pop,2026-11-28,2026-11-28,1,3,crv
 crvena,1,pop,2026-11-28,2026-11-28,1,12,crv
 ultra crvena zvezda,3,pop,2026-11-28,2026-11-28,1,13,crv
@@ -35170,7 +35170,7 @@ ricky bobby,2,pop,2026-11-28,2026-12-04,2,5,bob
 boba tea,2,pop,2026-11-28,2026-11-28,1,7,bob
 bobby sands,2,pop,2026-11-28,2026-11-28,1,8,bob
 bobcat,1,pop,2026-11-28,2026-11-28,1,9,bob
-bobby lee,2,pop,2026-11-28,2026-11-28,1,10,bob
+bobby lee,2,pop,2026-11-28,2026-12-06,2,10,bob
 bobby fischer,2,pop,2026-11-28,2026-11-28,1,12,bob
 bobs big boy,3,pop,2026-11-28,2026-11-28,1,15,bob
 bobby flay,2,pop,2026-11-28,2026-11-28,1,16,bob
@@ -35270,7 +35270,7 @@ mudvayne,1,pop,2026-11-28,2026-11-28,1,1,mud
 mudhoney,1,pop,2026-11-28,2026-11-28,1,2,mud
 muddy waters,2,pop,2026-11-28,2026-11-28,1,3,mud
 toledo mud hens,3,pop,2026-11-28,2026-12-03,2,4,mud
-puddle of mudd,3,pop,2026-11-28,2026-11-28,1,5,mud
+puddle of mudd,3,pop,2026-11-28,2026-12-06,2,5,mud
 luxe bunny muddlehop,3,pop,2026-11-28,2026-12-05,2,7,mud
 mud,1,pop,2026-11-28,2026-11-28,1,8,mud
 mud dogs,2,pop,2026-11-28,2026-11-28,1,9,mud
@@ -35378,12 +35378,12 @@ udt,1,pop,2026-11-28,2026-11-28,1,0,udt
 djmax,1,pop,2026-11-28,2026-11-28,1,0,djm
 world cup qatar,3,pop,2026-11-28,2026-11-28,1,7,qat
 qatar world cup,3,pop,2026-11-28,2026-11-28,1,8,qat
-qatar doha,2,pop,2026-11-28,2026-11-28,1,10,qat
+qatar doha,2,pop,2026-11-28,2026-12-06,2,10,qat
 emblem of qatar,3,pop,2026-11-28,2026-11-28,1,11,qat
 qatar airlines,2,pop,2026-11-28,2026-11-28,1,12,qat
 qatar football,2,pop,2026-11-28,2026-11-28,1,13,qat
 qatar world cup 2022,4,pop,2026-11-28,2026-11-28,1,14,qat
-doha qatar motogp,3,pop,2026-11-28,2026-11-28,1,15,qat
+doha qatar motogp,3,pop,2026-11-28,2026-12-06,2,15,qat
 qatar airways logo,3,pop,2026-11-28,2026-11-28,1,16,qat
 qatar sheikh,2,pop,2026-11-28,2026-11-28,1,17,qat
 state of qatar,3,pop,2026-11-28,2026-11-28,1,18,qat
@@ -35490,7 +35490,7 @@ brenton thwaites,2,pop,2026-11-28,2026-11-28,1,4,thw
 thwomp mario,2,pop,2026-11-28,2026-11-28,1,5,thw
 track and field,3,pop,2026-11-28,2026-11-28,1,1,fie
 field of dreams,3,pop,2026-11-28,2026-11-28,1,4,fie
-fields of the nephilim,4,pop,2026-11-28,2026-11-28,1,5,fie
+fields of the nephilim,4,pop,2026-11-28,2026-12-06,2,5,fie
 behold the field,3,pop,2026-11-28,2026-12-05,2,6,fie
 fields of mistria,3,pop,2026-11-28,2026-11-28,1,7,fie
 marshall fields,2,pop,2026-11-28,2026-11-28,1,9,fie
@@ -36049,7 +36049,7 @@ baby onsies,2,pop,2026-11-28,2026-11-28,1,8,ons
 japanese onsen,2,pop,2026-11-28,2026-11-28,1,9,ons
 onsies,1,pop,2026-11-28,2026-11-28,1,10,ons
 iron ons,2,pop,2026-11-28,2026-11-28,1,11,ons
-ons jabeur,2,pop,2026-11-28,2026-11-28,1,12,ons
+ons jabeur,2,pop,2026-11-28,2026-12-06,2,12,ons
 capybara onsen,2,pop,2026-11-28,2026-11-28,1,13,ons
 kom ons braai,3,pop,2026-11-28,2026-11-28,1,14,ons
 aglaea,1,pop,2026-11-28,2026-11-28,1,0,agl
@@ -36851,7 +36851,7 @@ abdl comic,2,pop,2026-11-29,2026-11-29,1,2,abd
 abdl diaper,2,pop,2026-11-29,2026-11-29,1,3,abd
 alien abduction,2,pop,2026-11-29,2026-11-29,1,4,abd
 abduction,1,pop,2026-11-29,2026-11-29,1,5,abd
-kareem abdul jabbar,3,pop,2026-11-29,2026-11-29,1,6,abd
+kareem abdul jabbar,3,pop,2026-11-29,2026-12-06,2,6,abd
 paula abdul,2,pop,2026-11-29,2026-11-29,1,7,abd
 abdl diaper change,3,pop,2026-11-29,2026-11-29,1,8,abd
 abdl diapers,2,pop,2026-11-29,2026-11-29,1,9,abd
@@ -36861,7 +36861,7 @@ abdl girl,2,pop,2026-11-29,2026-11-29,1,13,abd
 abdl videos,2,pop,2026-11-29,2026-11-29,1,14,abd
 abdl art,2,pop,2026-11-29,2026-11-29,1,17,abd
 abdulwahab abdullah mohammed al abdulwahab,5,pop,2026-11-29,2026-12-04,2,18,abd
-sulaiman bin abdulaziz al habib,5,pop,2026-11-29,2026-11-29,1,19,abd
+sulaiman bin abdulaziz al habib,5,pop,2026-11-29,2026-12-06,2,19,abd
 ovni,1,pop,2026-11-29,2026-11-29,1,0,ovn
 ovnis,1,pop,2026-11-29,2026-11-29,1,1,ovn
 anjuna,1,pop,2026-11-29,2026-11-29,1,0,anj
@@ -36967,7 +36967,7 @@ witchcore,1,pop,2026-11-29,2026-11-29,1,2,witchc
 witchcraft band,2,pop,2026-11-29,2026-11-29,1,3,witchc
 protected by witchcraft,3,pop,2026-11-29,2026-11-29,1,4,witchc
 fca,1,pop,2026-11-29,2026-11-29,1,1,fca
-remedios varo,2,pop,2026-11-29,2026-11-29,1,3,rem
+remedios varo,2,pop,2026-11-29,2026-12-06,2,3,rem
 remedy entertainment,2,pop,2026-11-29,2026-11-29,1,4,rem
 remy,1,pop,2026-11-29,2026-11-29,1,6,rem
 rembrandt,1,pop,2026-11-29,2026-11-29,1,7,rem
@@ -37906,10 +37906,10 @@ gregory isaacs,2,pop,2026-11-30,2026-11-30,1,14,isa
 isaiah 41 10,3,pop,2026-11-30,2026-11-30,1,15,isa
 mistress isabelle brooks,3,pop,2026-11-30,2026-11-30,1,17,isa
 isaiah,1,pop,2026-11-30,2026-11-30,1,18,isa
-siya kolisi,2,pop,2026-11-30,2026-11-30,1,0,siy
+siya kolisi,2,pop,2026-11-30,2026-12-06,2,0,siy
 siyeon,1,pop,2026-11-30,2026-11-30,1,1,siy
 jai siya ram,3,pop,2026-11-30,2026-11-30,1,3,siy
-scottish widows,2,pop,2026-11-30,2026-11-30,1,1,wid
+scottish widows,2,pop,2026-11-30,2026-12-06,2,1,wid
 caleb widogast,2,pop,2026-11-30,2026-11-30,1,5,wid
 widows bay patricia,3,pop,2026-11-30,2026-11-30,1,6,wid
 life wide open,3,pop,2026-11-30,2026-11-30,1,8,wid
@@ -38085,7 +38085,7 @@ falling,1,pop,2026-11-30,2026-11-30,1,3,falli
 falling into your smile,4,pop,2026-11-30,2026-11-30,1,4,falli
 fallingwater,1,pop,2026-11-30,2026-11-30,1,5,falli
 falling down movie,3,pop,2026-11-30,2026-11-30,1,6,falli
-jigsaw falling into place,4,pop,2026-11-30,2026-11-30,1,7,falli
+jigsaw falling into place,4,pop,2026-11-30,2026-12-06,2,7,falli
 falling in love,3,pop,2026-11-30,2026-11-30,1,8,falli
 all we know is falling,5,pop,2026-11-30,2026-11-30,1,9,falli
 falling leaves,2,pop,2026-11-30,2026-11-30,1,10,falli
@@ -39640,14 +39640,14 @@ pâques,1,pop,2026-12-01,2026-12-01,1,4,paq
 mairimashita iruma kun,3,pop,2026-12-01,2026-12-03,2,0,iru
 iruma kun,2,pop,2026-12-01,2026-12-03,2,1,iru
 welcome to demon school iruma kun,6,pop,2026-12-01,2026-12-03,2,2,iru
-miu iruma,2,pop,2026-12-01,2026-12-01,1,3,iru
+miu iruma,2,pop,2026-12-01,2026-12-06,2,3,iru
 iruma,1,pop,2026-12-01,2026-12-01,1,4,iru
 iruma suzuki,2,pop,2026-12-01,2026-12-01,1,5,iru
 monster musume no iru nichijou,5,pop,2026-12-01,2026-12-01,1,6,iru
 iruka,1,pop,2026-12-01,2026-12-01,1,7,iru
 welcome to demon school iruma,5,pop,2026-12-01,2026-12-01,1,8,iru
 iruru,1,pop,2026-12-01,2026-12-01,1,9,iru
-iruma miu,2,pop,2026-12-01,2026-12-01,1,10,iru
+iruma miu,2,pop,2026-12-01,2026-12-06,2,10,iru
 btc,1,pop,2026-12-01,2026-12-01,1,1,btc
 volvo 850 btcc,3,pop,2026-12-01,2026-12-01,1,2,btc
 cytology,1,pop,2026-12-01,2026-12-01,1,0,cyt
@@ -39883,7 +39883,7 @@ liberty tana lawn ciara,4,pop,2026-12-01,2026-12-01,1,15,cia
 frantz cialec,2,pop,2026-12-01,2026-12-01,1,16,cia
 ciao bello,2,pop,2026-12-01,2026-12-01,1,17,cia
 ciabatta,1,pop,2026-12-01,2026-12-01,1,18,cia
-lee ho fooks,3,pop,2026-12-01,2026-12-01,1,13,foo
+lee ho fooks,3,pop,2026-12-01,2026-12-06,2,13,foo
 footloose,1,pop,2026-12-01,2026-12-01,1,14,foo
 dvs shoes,2,pop,2026-12-01,2026-12-01,1,2,dvs
 lizard,1,pop,2026-12-01,2026-12-01,1,3,liz
@@ -40612,7 +40612,7 @@ zap rowsdower,2,pop,2026-12-02,2026-12-02,1,17,zap
 zapato,1,pop,2026-12-02,2026-12-02,1,18,zap
 zapped,1,pop,2026-12-02,2026-12-02,1,19,zap
 deer,1,pop,2026-12-02,2026-12-02,1,0,dee
-neck deep,2,pop,2026-12-02,2026-12-02,1,4,dee
+neck deep,2,pop,2026-12-02,2026-12-06,2,4,dee
 deepwoken,1,pop,2026-12-02,2026-12-02,1,6,dee
 the deep,2,pop,2026-12-02,2026-12-02,1,8,dee
 deez nuts,2,pop,2026-12-02,2026-12-04,2,9,dee
@@ -40624,7 +40624,7 @@ deepseek,1,pop,2026-12-02,2026-12-02,1,16,dee
 the boys deep,3,pop,2026-12-02,2026-12-02,1,17,dee
 deep,1,pop,2026-12-02,2026-12-02,1,18,dee
 the deer hunter,3,pop,2026-12-02,2026-12-02,1,19,dee
-neck deep band,3,trend,2026-12-02,2026-12-02,1,2,dee
+neck deep band,3,trend,2026-12-02,2026-12-06,2,2,dee
 wushu,1,pop,2026-12-02,2026-12-02,1,0,wus
 wustl,1,pop,2026-12-02,2026-12-02,1,1,wus
 wussy,1,pop,2026-12-02,2026-12-02,1,2,wus
@@ -40795,7 +40795,7 @@ keep calm and carry on,5,pop,2026-12-02,2026-12-02,1,15,kee
 kevin keegan,2,pop,2026-12-02,2026-12-02,1,16,kee
 always keep fighting,3,pop,2026-12-02,2026-12-02,1,17,kee
 graveyard keeper,2,pop,2026-12-02,2026-12-02,1,18,kee
-keep honking im listening to,5,pop,2026-12-02,2026-12-02,1,19,kee
+keep honking im listening to,5,pop,2026-12-02,2026-12-06,2,19,kee
 sackboy,1,pop,2026-12-02,2026-12-02,1,1,sac
 goldman sachs,2,pop,2026-12-02,2026-12-02,1,2,sac
 angel delight sachet,3,pop,2026-12-02,2026-12-02,1,3,sac
@@ -40926,11 +40926,11 @@ teya,1,pop,2026-12-02,2026-12-02,1,2,tey
 lana del tey,3,pop,2026-12-02,2026-12-02,1,3,tey
 puzzle,1,pop,2026-12-02,2026-12-02,1,0,puz
 mr puzzles,2,pop,2026-12-02,2026-12-02,1,1,puz
-jigsaw puzzle,2,pop,2026-12-02,2026-12-02,1,2,puz
+jigsaw puzzle,2,pop,2026-12-02,2026-12-06,2,2,puz
 puzzles,1,pop,2026-12-02,2026-12-02,1,3,puz
 puzzle piece,2,pop,2026-12-02,2026-12-02,1,4,puz
 puzzlevision,1,pop,2026-12-02,2026-12-02,1,5,puz
-jigsaw puzzles,2,pop,2026-12-02,2026-12-02,1,6,puz
+jigsaw puzzles,2,pop,2026-12-02,2026-12-06,2,6,puz
 puzzler,1,pop,2026-12-02,2026-12-02,1,7,puz
 puzzel,1,pop,2026-12-02,2026-12-02,1,8,puz
 puzzels,1,pop,2026-12-02,2026-12-02,1,9,puz
@@ -41152,7 +41152,7 @@ adepta sororitas,2,pop,2026-12-03,2026-12-05,2,6,ade
 port adelaide,2,pop,2026-12-03,2026-12-03,1,7,ade
 adelaide zoo,2,pop,2026-12-03,2026-12-03,1,8,ade
 adenaj,1,pop,2026-12-03,2026-12-03,1,10,ade
-adelaide oval,2,pop,2026-12-03,2026-12-03,1,11,ade
+adelaide oval,2,pop,2026-12-03,2026-12-06,2,11,ade
 bam adebayo,2,pop,2026-12-03,2026-12-03,1,12,ade
 palotás adél,2,pop,2026-12-03,2026-12-03,1,13,ade
 adem jashari,2,pop,2026-12-03,2026-12-03,1,14,ade
@@ -41314,7 +41314,7 @@ one piece uta,3,pop,2026-12-03,2026-12-03,1,16,uta
 utatane piko,2,pop,2026-12-03,2026-12-03,1,18,uta
 hikaru utada,2,pop,2026-12-03,2026-12-03,1,19,uta
 kigali,1,pop,2026-12-03,2026-12-03,1,0,kig
-rwanda kigali,2,pop,2026-12-03,2026-12-03,1,2,kig
+rwanda kigali,2,pop,2026-12-03,2026-12-06,2,2,kig
 kigurumi,1,pop,2026-12-03,2026-12-03,1,3,kig
 grand ole opry,3,pop,2026-12-03,2026-12-04,2,0,opr
 oprah winfrey,2,pop,2026-12-03,2026-12-03,1,1,opr
@@ -41582,7 +41582,7 @@ siren head,2,pop,2026-12-03,2026-12-03,1,2,sir
 sirius black,2,pop,2026-12-03,2026-12-03,1,3,sir
 sir pentious,2,pop,2026-12-03,2026-12-03,1,4,sir
 tornado siren,2,pop,2026-12-03,2026-12-03,1,7,sir
-siri dahl,2,pop,2026-12-03,2026-12-03,1,8,sir
+siri dahl,2,pop,2026-12-03,2026-12-06,2,8,sir
 san siro,2,pop,2026-12-03,2026-12-03,1,9,sir
 sir hiss,2,pop,2026-12-03,2026-12-03,1,12,sir
 sirius,1,pop,2026-12-03,2026-12-03,1,13,sir
@@ -41744,7 +41744,7 @@ malenia blade of miquella,4,pop,2026-12-03,2026-12-03,1,4,miq
 npt,1,pop,2026-12-03,2026-12-03,1,0,npt
 kirk,1,pop,2026-12-03,2026-12-03,1,2,kir
 kiriko,1,pop,2026-12-03,2026-12-03,1,4,kir
-yoshikage kira,2,pop,2026-12-03,2026-12-03,1,5,kir
+yoshikage kira,2,pop,2026-12-03,2026-12-06,2,5,kir
 kirishima,1,pop,2026-12-03,2026-12-03,1,8,kir
 kira perez,2,pop,2026-12-03,2026-12-03,1,11,kir
 kiryu,1,pop,2026-12-03,2026-12-03,1,12,kir
@@ -41888,7 +41888,7 @@ the boondocks,2,pop,2026-12-04,2026-12-04,1,17,boo
 asahi,1,pop,2026-12-04,2026-12-04,1,2,asa
 asake,1,pop,2026-12-04,2026-12-04,1,3,asa
 asap,1,pop,2026-12-04,2026-12-04,1,4,asa
-asahi super dry,3,pop,2026-12-04,2026-12-04,1,5,asa
+asahi super dry,3,pop,2026-12-04,2026-12-06,2,5,asa
 babymonster asa,2,pop,2026-12-04,2026-12-04,1,6,asa
 asap rocky flag,3,pop,2026-12-04,2026-12-04,1,7,asa
 taimanin asagi,2,pop,2026-12-04,2026-12-04,1,8,asa
@@ -42017,7 +42017,7 @@ karen carpenter,2,pop,2026-12-04,2026-12-04,1,16,kar
 karen,1,pop,2026-12-04,2026-12-04,1,17,kar
 karasuno,1,pop,2026-12-04,2026-12-04,1,18,kar
 karting,1,pop,2026-12-04,2026-12-04,1,19,kar
-mario kart yoshi,3,trend,2026-12-04,2026-12-04,1,5,kar
+mario kart yoshi,3,trend,2026-12-04,2026-12-06,2,5,kar
 loveworm,1,pop,2026-12-04,2026-12-04,1,0,lovew
 beabadoobee loveworm,2,pop,2026-12-04,2026-12-04,1,1,lovew
 lovewins,1,pop,2026-12-04,2026-12-04,1,2,lovew
@@ -42713,7 +42713,7 @@ dubai,1,pop,2026-12-04,2026-12-04,1,1,dub
 dubstep,1,pop,2026-12-04,2026-12-04,1,2,dub
 dubrovnik,1,pop,2026-12-04,2026-12-04,1,3,dub
 dub,1,pop,2026-12-04,2026-12-04,1,4,dub
-dubioza kolektiv,2,pop,2026-12-04,2026-12-04,1,5,dub
+dubioza kolektiv,2,pop,2026-12-04,2026-12-06,2,5,dub
 v dub,2,pop,2026-12-04,2026-12-04,1,6,dub
 dublin gaa,2,pop,2026-12-04,2026-12-04,1,9,dub
 trinity college dublin,3,pop,2026-12-04,2026-12-04,1,10,dub
@@ -42721,7 +42721,7 @@ university college dublin,3,pop,2026-12-04,2026-12-04,1,11,dub
 dublin bus,2,pop,2026-12-04,2026-12-04,1,12,dub
 dubbo,1,pop,2026-12-04,2026-12-04,1,13,dub
 the dubliners,2,pop,2026-12-04,2026-12-04,1,14,dub
-dub reggae,2,pop,2026-12-04,2026-12-04,1,15,dub
+dub reggae,2,pop,2026-12-04,2026-12-06,2,15,dub
 dubble bubble,2,pop,2026-12-04,2026-12-04,1,16,dub
 dubliners,1,pop,2026-12-04,2026-12-04,1,17,dub
 dubrovnik croatia,2,pop,2026-12-04,2026-12-04,1,18,dub
@@ -43308,7 +43308,7 @@ bbs rims,2,pop,2026-12-04,2026-12-04,1,2,bbs
 bbs wheel,2,pop,2026-12-04,2026-12-04,1,3,bbs
 vfts,1,pop,2026-12-04,2026-12-04,1,0,vft
 mejibray,1,pop,2026-12-04,2026-12-04,1,0,mej
-mejiro mcqueen,2,pop,2026-12-04,2026-12-04,1,1,mej
+mejiro mcqueen,2,pop,2026-12-04,2026-12-06,2,1,mej
 la mejor mama del mundo,5,pop,2026-12-04,2026-12-04,1,2,mej
 mejor abuela,2,pop,2026-12-04,2026-12-04,1,3,mej
 mejiro ardan,2,pop,2026-12-04,2026-12-04,1,4,mej
@@ -43500,7 +43500,7 @@ post milk generation,3,pop,2026-12-05,2026-12-05,1,12,pos
 positano,1,pop,2026-12-05,2026-12-05,1,14,pos
 postal,1,pop,2026-12-05,2026-12-05,1,15,pos
 postman pat,2,pop,2026-12-05,2026-12-05,1,18,pos
-pose series,2,trend,2026-12-05,2026-12-05,1,4,pos
+pose series,2,trend,2026-12-05,2026-12-06,2,4,pos
 chamonix vintage poster,3,trend,2026-12-05,2026-12-05,1,10,pos
 pati patni aur woh,4,pop,2026-12-05,2026-12-05,2,0,woh
 wohnmobil,1,pop,2026-12-05,2026-12-05,1,1,woh
@@ -44071,7 +44071,7 @@ balance build diamonds pave earrings,5,pop,2026-12-05,2026-12-05,1,18,pav
 balance neo diamonds pave pendant,5,pop,2026-12-05,2026-12-05,1,19,pav
 emu,1,pop,2026-12-05,2026-12-05,1,0,emu
 emu export,2,pop,2026-12-05,2026-12-05,1,2,emu
-otori emu,2,pop,2026-12-05,2026-12-05,1,3,emu
+otori emu,2,pop,2026-12-05,2026-12-06,2,3,emu
 emu war,2,pop,2026-12-05,2026-12-05,1,4,emu
 old man emu,3,pop,2026-12-05,2026-12-05,1,5,emu
 emunah,1,pop,2026-12-05,2026-12-05,1,6,emu
@@ -44733,7 +44733,7 @@ sorbonne university,2,pop,2026-12-05,2026-12-05,1,11,sor
 our lady of sorrows,4,pop,2026-12-05,2026-12-05,1,12,sor
 sorayama,1,pop,2026-12-05,2026-12-05,1,14,sor
 sorry not sorry,3,pop,2026-12-05,2026-12-05,1,16,sor
-joaquin sorolla,2,pop,2026-12-05,2026-12-05,1,17,sor
+joaquin sorolla,2,pop,2026-12-05,2026-12-06,2,17,sor
 see it say it sorted,5,pop,2026-12-05,2026-12-05,1,18,sor
 sorry bro,2,pop,2026-12-05,2026-12-05,1,19,sor
 funny pcr,2,pop,2026-12-05,2026-12-05,1,1,pcr
@@ -45358,7 +45358,7 @@ hyperpop,1,pop,2026-12-05,2026-12-05,1,5,hyp
 hyper light drifter,3,pop,2026-12-05,2026-12-05,1,6,hyp
 hype,1,pop,2026-12-05,2026-12-05,1,7,hyp
 hyperia,1,pop,2026-12-05,2026-12-05,1,8,hyp
-hyperdimension neptunia,2,pop,2026-12-05,2026-12-05,1,9,hyp
+hyperdimension neptunia,2,pop,2026-12-05,2026-12-06,2,9,hyp
 hyperliquid,1,pop,2026-12-05,2026-12-05,1,10,hyp
 hypixel,1,pop,2026-12-05,2026-12-05,1,11,hyp
 hypnosis,1,pop,2026-12-05,2026-12-05,1,12,hyp
@@ -45869,3 +45869,897 @@ toy machine,2,pop,2026-12-05,2026-12-05,1,19,mac
 mack truck,2,trend,2026-12-05,2026-12-05,1,1,mac
 maceo parker,2,trend,2026-12-05,2026-12-05,1,3,mac
 macos,1,trend,2026-12-05,2026-12-05,1,6,mac
+tvo,1,pop,2026-12-06,2026-12-06,1,0,tvo
+creek squad upchurch,3,pop,2026-12-06,2026-12-06,1,2,upc
+upchuck,1,pop,2026-12-06,2026-12-06,1,3,upc
+upcycle,1,pop,2026-12-06,2026-12-06,1,4,upc
+upc,1,pop,2026-12-06,2026-12-06,1,5,upc
+upcycled,1,pop,2026-12-06,2026-12-06,1,6,upc
+upcycling,1,pop,2026-12-06,2026-12-06,1,7,upc
+holler boys upchurch,3,pop,2026-12-06,2026-12-06,1,8,upc
+upchurch rhec,2,pop,2026-12-06,2026-12-06,1,9,upc
+rhec upchurch,2,pop,2026-12-06,2026-12-06,1,10,upc
+upchurch upchurch rhec flag,4,pop,2026-12-06,2026-12-06,1,11,upc
+teva,1,pop,2026-12-06,2026-12-06,1,0,tev
+tevez,1,pop,2026-12-06,2026-12-06,1,1,tev
+carlos tevez,2,pop,2026-12-06,2026-12-06,1,2,tev
+tevinter,1,pop,2026-12-06,2026-12-06,1,3,tev
+yolo,1,pop,2026-12-06,2026-12-06,1,0,yol
+yolandi,1,pop,2026-12-06,2026-12-06,1,1,yol
+yolo crystal fantasy,3,pop,2026-12-06,2026-12-06,1,2,yol
+egg yolk,2,pop,2026-12-06,2026-12-06,1,3,yol
+yolanda hadid,2,pop,2026-12-06,2026-12-06,1,4,yol
+yolanda,1,pop,2026-12-06,2026-12-06,1,6,yol
+yolk,1,pop,2026-12-06,2026-12-06,1,7,yol
+jesus yolo,2,pop,2026-12-06,2026-12-06,1,8,yol
+yola,1,pop,2026-12-06,2026-12-06,1,9,yol
+nepal,1,pop,2026-12-06,2026-12-06,1,0,nep
+neptune,1,pop,2026-12-06,2026-12-06,1,2,nep
+nepali,1,pop,2026-12-06,2026-12-06,1,3,nep
+neptunia,1,pop,2026-12-06,2026-12-06,1,5,nep
+sailor neptune,2,pop,2026-12-06,2026-12-06,1,6,nep
+nephrology,1,pop,2026-12-06,2026-12-06,1,7,nep
+nephilim,1,pop,2026-12-06,2026-12-06,1,8,nep
+nepeta,1,pop,2026-12-06,2026-12-06,1,9,nep
+nephew,1,pop,2026-12-06,2026-12-06,1,10,nep
+nepo baby,2,pop,2026-12-06,2026-12-06,1,11,nep
+neptunic,1,pop,2026-12-06,2026-12-06,1,12,nep
+nepeta leijon,2,pop,2026-12-06,2026-12-06,1,13,nep
+nepa,1,pop,2026-12-06,2026-12-06,1,14,nep
+funny nephew memes,3,pop,2026-12-06,2026-12-06,1,15,nep
+nepenthes,1,pop,2026-12-06,2026-12-06,1,16,nep
+nepal flag,2,pop,2026-12-06,2026-12-06,1,17,nep
+nephrologist,1,pop,2026-12-06,2026-12-06,1,18,nep
+nepali culture,2,pop,2026-12-06,2026-12-06,1,19,nep
+spca,1,pop,2026-12-06,2026-12-06,1,0,spc
+spc,1,pop,2026-12-06,2026-12-06,1,1,spc
+spcx,1,pop,2026-12-06,2026-12-06,1,2,spc
+festival,1,pop,2026-12-06,2026-12-06,1,0,fes
+festivus,1,pop,2026-12-06,2026-12-06,1,1,fes
+music festival,2,pop,2026-12-06,2026-12-06,1,2,fes
+festive,1,pop,2026-12-06,2026-12-06,1,3,fes
+cannes film festival,3,pop,2026-12-06,2026-12-06,1,6,fes
+newport folk festival,3,pop,2026-12-06,2026-12-06,1,7,fes
+tomorrowland festival,2,pop,2026-12-06,2026-12-06,1,9,fes
+festool,1,pop,2026-12-06,2026-12-06,1,10,fes
+ultra music festival,3,pop,2026-12-06,2026-12-06,1,11,fes
+glastonbury festival,2,pop,2026-12-06,2026-12-06,1,12,fes
+film festival,2,pop,2026-12-06,2026-12-06,1,14,fes
+sundance film festival,3,pop,2026-12-06,2026-12-06,1,16,fes
+mad cool festival,3,pop,2026-12-06,2026-12-06,1,19,fes
+miu miu,2,pop,2026-12-06,2026-12-06,1,0,miu
+kentaro miura,2,pop,2026-12-06,2026-12-06,1,2,miu
+miura,1,pop,2026-12-06,2026-12-06,1,3,miu
+miu,1,pop,2026-12-06,2026-12-06,1,4,miu
+miumiu,1,pop,2026-12-06,2026-12-06,1,5,miu
+miu danganronpa,2,pop,2026-12-06,2026-12-06,1,7,miu
+dunedain,1,pop,2026-12-06,2026-12-06,1,1,duned
+dunedin florida,2,pop,2026-12-06,2026-12-06,1,2,duned
+dunedin new zealand,3,pop,2026-12-06,2026-12-06,1,3,duned
+dunedin nz,2,pop,2026-12-06,2026-12-06,1,4,duned
+dunedin railways,2,pop,2026-12-06,2026-12-06,1,5,duned
+dunedin sound,2,pop,2026-12-06,2026-12-06,1,6,duned
+dunedin blue jays,3,pop,2026-12-06,2026-12-06,1,7,duned
+dunedin railway station,3,pop,2026-12-06,2026-12-06,1,8,duned
+dunedin otago,2,pop,2026-12-06,2026-12-06,1,9,duned
+neco arc,2,pop,2026-12-06,2026-12-06,1,1,nec
+necron,1,pop,2026-12-06,2026-12-06,1,2,nec
+necklace,1,pop,2026-12-06,2026-12-06,1,3,nec
+necrophagist,1,pop,2026-12-06,2026-12-06,1,4,nec
+v neck t shirts,4,pop,2026-12-06,2026-12-06,1,5,nec
+necromancer,1,pop,2026-12-06,2026-12-06,1,6,nec
+necronomicon,1,pop,2026-12-06,2026-12-06,1,7,nec
+necrons,1,pop,2026-12-06,2026-12-06,1,8,nec
+necromunda,1,pop,2026-12-06,2026-12-06,1,9,nec
+necromancy,1,pop,2026-12-06,2026-12-06,1,10,nec
+crypt of the necrodancer,4,pop,2026-12-06,2026-12-06,1,11,nec
+by any means necessary,4,pop,2026-12-06,2026-12-06,1,12,nec
+neck,1,pop,2026-12-06,2026-12-06,1,13,nec
+neck brace,2,pop,2026-12-06,2026-12-06,1,14,nec
+chants necklace,2,pop,2026-12-06,2026-12-06,1,15,nec
+warhammer necron,2,pop,2026-12-06,2026-12-06,1,16,nec
+necktie,1,pop,2026-12-06,2026-12-06,1,17,nec
+necro,1,pop,2026-12-06,2026-12-06,1,18,nec
+crew neck,2,pop,2026-12-06,2026-12-06,1,19,nec
+opla,1,pop,2026-12-06,2026-12-06,1,0,opl
+opl,1,pop,2026-12-06,2026-12-06,1,1,opl
+yoshimoto nara,2,pop,2026-12-06,2026-12-06,1,4,yos
+yosemite,1,pop,2026-12-06,2026-12-06,1,5,yos
+yosemite national park,3,pop,2026-12-06,2026-12-06,1,7,yos
+yoshitomo,1,pop,2026-12-06,2026-12-06,1,10,yos
+nara yoshimoto,2,pop,2026-12-06,2026-12-06,1,11,yos
+yoshimura,1,pop,2026-12-06,2026-12-06,1,12,yos
+yoshinobu yamamoto,2,pop,2026-12-06,2026-12-06,1,15,yos
+yoshimi battles the pink robots,5,pop,2026-12-06,2026-12-06,1,16,yos
+yoshitaka amano final fantasy,4,pop,2026-12-06,2026-12-06,1,17,yos
+yoshi egg,2,pop,2026-12-06,2026-12-06,1,18,yos
+yosuke hanamura,2,pop,2026-12-06,2026-12-06,1,19,yos
+japanoise,1,pop,2026-12-06,2026-12-06,1,0,japano
+maxfield parish,2,pop,2026-12-06,2026-12-06,1,0,parish
+parish,1,pop,2026-12-06,2026-12-06,1,1,parish
+mgg,1,pop,2026-12-06,2026-12-06,1,0,mgg
+grc,1,pop,2026-12-06,2026-12-06,1,0,grc
+jigsaws,1,pop,2026-12-06,2026-12-06,1,2,jig
+jigokuraku,1,pop,2026-12-06,2026-12-06,1,4,jig
+jigoku shoujo,2,pop,2026-12-06,2026-12-06,1,5,jig
+jigoro kano,2,pop,2026-12-06,2026-12-06,1,6,jig
+jig ai,2,pop,2026-12-06,2026-12-06,1,7,jig
+jiggly puff,2,pop,2026-12-06,2026-12-06,1,8,jig
+pokemon jigglypuff,2,pop,2026-12-06,2026-12-06,1,10,jig
+jigsaw movie,2,pop,2026-12-06,2026-12-06,1,11,jig
+jigsaw saw,2,pop,2026-12-06,2026-12-06,1,12,jig
+jiggle,1,pop,2026-12-06,2026-12-06,1,13,jig
+jigen,1,pop,2026-12-06,2026-12-06,1,15,jig
+jiggy,1,pop,2026-12-06,2026-12-06,1,16,jig
+daisuke jigen,2,pop,2026-12-06,2026-12-06,1,17,jig
+jiggly,1,pop,2026-12-06,2026-12-06,1,18,jig
+jiggle physics,2,pop,2026-12-06,2026-12-06,1,19,jig
+mezzanine,1,pop,2026-12-06,2026-12-06,1,0,mez
+mezcal,1,pop,2026-12-06,2026-12-06,1,1,mez
+mezzo piano,2,pop,2026-12-06,2026-12-06,1,2,mez
+mezo shoji,2,pop,2026-12-06,2026-12-06,1,3,mez
+mezmerize,1,pop,2026-12-06,2026-12-06,1,4,mez
+mezzo,1,pop,2026-12-06,2026-12-06,1,5,mez
+mezquita,1,pop,2026-12-06,2026-12-06,1,6,mez
+mezuzah,1,pop,2026-12-06,2026-12-06,1,7,mez
+mezzo soprano,2,pop,2026-12-06,2026-12-06,1,8,mez
+mezcal 400 conejos,3,pop,2026-12-06,2026-12-06,1,9,mez
+scsu,1,pop,2026-12-06,2026-12-06,1,0,scs
+carnegie mellon scs,3,pop,2026-12-06,2026-12-06,1,1,scs
+jazzercise,1,pop,2026-12-06,2026-12-06,1,0,jazze
+ucc,1,pop,2026-12-06,2026-12-06,1,0,ucc
+uccelli,1,pop,2026-12-06,2026-12-06,1,1,ucc
+uccs,1,pop,2026-12-06,2026-12-06,1,2,ucc
+paolo uccello,2,pop,2026-12-06,2026-12-06,1,3,ucc
+noah lyles,2,pop,2026-12-06,2026-12-06,1,0,lyl
+lyle lovett,2,pop,2026-12-06,2026-12-06,1,1,lyl
+lyla sage,2,pop,2026-12-06,2026-12-06,1,2,lyl
+lyla,1,pop,2026-12-06,2026-12-06,1,3,lyl
+lyle,1,pop,2026-12-06,2026-12-06,1,4,lyl
+lyla name,2,pop,2026-12-06,2026-12-06,1,5,lyl
+lyles golden syrup,3,pop,2026-12-06,2026-12-06,1,6,lyl
+lyle menendez,2,pop,2026-12-06,2026-12-06,1,7,lyl
+cooly rocks on,3,pop,2026-12-06,2026-12-06,1,1,cooly
+otgw,1,pop,2026-12-06,2026-12-06,1,0,otg
+tfboys,1,pop,2026-12-06,2026-12-06,1,1,tfb
+musicman,1,pop,2026-12-06,2026-12-06,1,0,musicm
+musicman bass,2,pop,2026-12-06,2026-12-06,1,1,musicm
+manchester orchestra,2,pop,2026-12-06,2026-12-06,1,3,orc
+orc,1,pop,2026-12-06,2026-12-06,1,4,orc
+orchestra,1,pop,2026-12-06,2026-12-06,1,5,orc
+orchids,1,pop,2026-12-06,2026-12-06,1,7,orc
+orchid band,2,pop,2026-12-06,2026-12-06,1,8,orc
+orcas,1,pop,2026-12-06,2026-12-06,1,9,orc
+mahavishnu orchestra,2,pop,2026-12-06,2026-12-06,1,10,orc
+orca whale,2,pop,2026-12-06,2026-12-06,1,11,orc
+angry orchard,2,pop,2026-12-06,2026-12-06,1,12,orc
+orchestral manoeuvres in the dark,5,pop,2026-12-06,2026-12-06,1,13,orc
+pastel orchid,2,pop,2026-12-06,2026-12-06,1,14,orc
+orchid mantis,2,pop,2026-12-06,2026-12-06,1,15,orc
+kaizers orchestra,2,pop,2026-12-06,2026-12-06,1,16,orc
+orcas island,2,pop,2026-12-06,2026-12-06,1,17,orc
+cincinnati symphony orchestra,3,pop,2026-12-06,2026-12-06,1,19,orc
+stl,1,pop,2026-12-06,2026-12-06,1,0,stl
+stl blues,2,pop,2026-12-06,2026-12-06,1,1,stl
+stl cardinals,2,pop,2026-12-06,2026-12-06,1,2,stl
+stlouis,1,pop,2026-12-06,2026-12-06,1,3,stl
+tccc,1,pop,2026-12-06,2026-12-06,1,1,tcc
+jibbitz,1,pop,2026-12-06,2026-12-06,1,0,jib
+jibaro,1,pop,2026-12-06,2026-12-06,1,1,jib
+crocs jibbitz,2,pop,2026-12-06,2026-12-06,1,2,jib
+jibanyan,1,pop,2026-12-06,2026-12-06,1,3,jib
+jib,1,pop,2026-12-06,2026-12-06,1,4,jib
+jibril,1,pop,2026-12-06,2026-12-06,1,5,jib
+jibbitz crocs charms,3,pop,2026-12-06,2026-12-06,1,6,jib
+jibbits,1,pop,2026-12-06,2026-12-06,1,7,jib
+jibaku shounen hanako kun,4,pop,2026-12-06,2026-12-06,1,8,jib
+jibbitz charms,2,pop,2026-12-06,2026-12-06,1,9,jib
+jibbitzs,1,pop,2026-12-06,2026-12-06,1,10,jib
+jibbitz croc charms,3,pop,2026-12-06,2026-12-06,1,11,jib
+jibbitz crocs charm,3,pop,2026-12-06,2026-12-06,1,12,jib
+jibbitz shoe charm,3,pop,2026-12-06,2026-12-06,1,13,jib
+inter city jibbers,3,pop,2026-12-06,2026-12-06,1,14,jib
+los jibbities,2,pop,2026-12-06,2026-12-06,1,15,jib
+love death robots jibaro,4,pop,2026-12-06,2026-12-06,1,16,jib
+croc jib bits,3,pop,2026-12-06,2026-12-06,1,17,jib
+vrod,1,pop,2026-12-06,2026-12-06,1,3,vro
+vroid,1,pop,2026-12-06,2026-12-06,1,4,vro
+vronsky,1,pop,2026-12-06,2026-12-06,1,5,vro
+mimikyu,1,pop,2026-12-06,2026-12-06,1,0,mim
+mimic,1,pop,2026-12-06,2026-12-06,1,1,mim
+mimi,1,pop,2026-12-06,2026-12-06,1,2,mim
+mimosa,1,pop,2026-12-06,2026-12-06,1,3,mim
+madam mim,2,pop,2026-12-06,2026-12-06,1,4,mim
+pokemon mimikyu,2,pop,2026-12-06,2026-12-06,1,5,mim
+mr mime,2,pop,2026-12-06,2026-12-06,1,7,mim
+the mimic roblox,3,pop,2026-12-06,2026-12-06,1,9,mim
+mime,1,pop,2026-12-06,2026-12-06,1,10,mim
+mimimi,1,pop,2026-12-06,2026-12-06,1,11,mim
+not a mimic,3,pop,2026-12-06,2026-12-06,1,12,mim
+mimitchi,1,pop,2026-12-06,2026-12-06,1,13,mim
+the mimic,2,pop,2026-12-06,2026-12-06,1,14,mim
+madame mim,2,pop,2026-12-06,2026-12-06,1,15,mim
+montana mime artist bill bowers,5,pop,2026-12-06,2026-12-06,1,16,mim
+mimir,1,pop,2026-12-06,2026-12-06,1,18,mim
+secret of the mimic,4,pop,2026-12-06,2026-12-06,1,19,mim
+pycharm,1,pop,2026-12-06,2026-12-06,1,0,pyc
+hugh jackman,2,pop,2026-12-06,2026-12-06,1,2,hug
+hugh grant,2,pop,2026-12-06,2026-12-06,1,4,hug
+hug,1,pop,2026-12-06,2026-12-06,1,5,hug
+free hugs,2,pop,2026-12-06,2026-12-06,1,6,hug
+evelyn hugo,2,pop,2026-12-06,2026-12-06,1,7,hug
+john hughes,2,pop,2026-12-06,2026-12-06,1,8,hug
+tree hugger,2,pop,2026-12-06,2026-12-06,1,9,hug
+victor hugo,2,pop,2026-12-06,2026-12-06,1,10,hug
+not a hugger,3,pop,2026-12-06,2026-12-06,1,11,hug
+hugo,1,pop,2026-12-06,2026-12-06,1,12,hug
+boss hugo boss,3,pop,2026-12-06,2026-12-06,1,13,hug
+the seven husbands of evelyn hugo,6,pop,2026-12-06,2026-12-06,1,14,hug
+hugs,1,pop,2026-12-06,2026-12-06,1,15,hug
+hugo spritz,2,pop,2026-12-06,2026-12-06,1,17,hug
+huggies,1,pop,2026-12-06,2026-12-06,1,18,hug
+hugh laurie,2,pop,2026-12-06,2026-12-06,1,19,hug
+lisa ann,2,pop,2026-12-06,2026-12-06,1,0,lis
+lisbon,1,pop,2026-12-06,2026-12-06,1,1,lis
+mona lisa,2,pop,2026-12-06,2026-12-06,1,2,lis
+lisa,1,pop,2026-12-06,2026-12-06,1,3,lis
+lisa blackpink,2,pop,2026-12-06,2026-12-06,1,6,lis
+fleur de lis,3,pop,2026-12-06,2026-12-06,1,7,lis
+lisa barlow,2,pop,2026-12-06,2026-12-06,1,8,lis
+lisboa,1,pop,2026-12-06,2026-12-06,1,9,lis
+blackpink lisa,2,pop,2026-12-06,2026-12-06,1,11,lis
+lisa vanderpump,2,pop,2026-12-06,2026-12-06,1,12,lis
+clarice lispector,2,pop,2026-12-06,2026-12-06,1,13,lis
+teresa lisbon,2,pop,2026-12-06,2026-12-06,1,16,lis
+anne lister,2,pop,2026-12-06,2026-12-06,1,17,lis
+sonny liston,2,pop,2026-12-06,2026-12-06,1,18,lis
+to do list,3,pop,2026-12-06,2026-12-06,1,19,lis
+han tyumi,2,pop,2026-12-06,2026-12-06,1,0,tyu
+tyudeongi,1,pop,2026-12-06,2026-12-06,1,1,tyu
+doxa,1,pop,2026-12-06,2026-12-06,1,0,dox
+doxie,1,pop,2026-12-06,2026-12-06,1,1,dox
+doxycycline,1,pop,2026-12-06,2026-12-06,1,2,dox
+doxology,1,pop,2026-12-06,2026-12-06,1,3,dox
+dox,1,pop,2026-12-06,2026-12-06,1,4,dox
+doxy,1,pop,2026-12-06,2026-12-06,1,5,dox
+doxie mom,2,pop,2026-12-06,2026-12-06,1,6,dox
+serbia,1,pop,2026-12-06,2026-12-06,1,5,ser
+serial killer,2,pop,2026-12-06,2026-12-06,1,9,ser
+serbian,1,pop,2026-12-06,2026-12-06,1,12,ser
+windy city series,3,pop,2026-12-06,2026-12-06,1,13,ser
+serious sam,2,pop,2026-12-06,2026-12-06,1,14,ser
+serenity,1,pop,2026-12-06,2026-12-06,1,15,ser
+pals sudden service,3,pop,2026-12-06,2026-12-06,1,19,ser
+gllit,1,pop,2026-12-06,2026-12-06,1,0,gll
+katharine hepburn,2,pop,2026-12-06,2026-12-06,1,0,hep
+hep alien,2,pop,2026-12-06,2026-12-06,1,1,hep
+katherine hepburn,2,pop,2026-12-06,2026-12-06,1,2,hep
+heptapod,1,pop,2026-12-06,2026-12-06,1,3,hep
+hephaestus,1,pop,2026-12-06,2026-12-06,1,4,hep
+hepburn,1,pop,2026-12-06,2026-12-06,1,5,hep
+arrival heptapod,2,pop,2026-12-06,2026-12-06,1,6,hep
+heptagram,1,pop,2026-12-06,2026-12-06,1,7,hep
+hepcat,1,pop,2026-12-06,2026-12-06,1,8,hep
+audry hepburn,2,pop,2026-12-06,2026-12-06,1,9,hep
+barbara hepworth,2,pop,2026-12-06,2026-12-06,1,10,hep
+hepatitis c,2,pop,2026-12-06,2026-12-06,1,11,hep
+arrival heptapods,2,pop,2026-12-06,2026-12-06,1,12,hep
+hepatitis b,2,pop,2026-12-06,2026-12-06,1,13,hep
+brady hepner,2,pop,2026-12-06,2026-12-06,1,14,hep
+hepatology,1,pop,2026-12-06,2026-12-06,1,15,hep
+aubrey hepburn,2,pop,2026-12-06,2026-12-06,1,16,hep
+hepatitis,1,pop,2026-12-06,2026-12-06,1,17,hep
+heptapod language,2,pop,2026-12-06,2026-12-06,1,18,hep
+world hepatitis day,3,pop,2026-12-06,2026-12-06,1,19,hep
+jrrt,1,pop,2026-12-06,2026-12-06,1,0,jrr
+lufthansa,1,pop,2026-12-06,2026-12-06,1,4,luf
+lufthansa airlines,2,pop,2026-12-06,2026-12-06,1,6,luf
+luffy one piece,3,pop,2026-12-06,2026-12-06,1,7,luf
+luffy wanted,2,pop,2026-12-06,2026-12-06,1,8,luf
+luffy scar,2,pop,2026-12-06,2026-12-06,1,9,luf
+5th gear luffy,3,pop,2026-12-06,2026-12-06,1,10,luf
+99 luftballons,2,pop,2026-12-06,2026-12-06,1,11,luf
+lufc,1,pop,2026-12-06,2026-12-06,1,12,luf
+ace sabo luffy,3,pop,2026-12-06,2026-12-06,1,13,luf
+luftgekühlt,1,pop,2026-12-06,2026-12-06,1,14,luf
+anime christmas one piece luffy,5,pop,2026-12-06,2026-12-06,1,15,luf
+luffy funny face,3,pop,2026-12-06,2026-12-06,1,16,luf
+one piece luffy baby,4,pop,2026-12-06,2026-12-06,1,17,luf
+one piece luffy gear 5,5,pop,2026-12-06,2026-12-06,1,18,luf
+luffy gear,2,pop,2026-12-06,2026-12-06,1,19,luf
+vo5 fast dry 2000,4,pop,2026-12-06,2026-12-06,1,0,dry
+ken dryden,2,pop,2026-12-06,2026-12-06,1,4,dry
+dry bones,2,pop,2026-12-06,2026-12-06,1,5,dry
+dry humour,2,pop,2026-12-06,2026-12-06,1,6,dry
+dry cleaning,2,pop,2026-12-06,2026-12-06,1,7,dry
+dryad,1,pop,2026-12-06,2026-12-06,1,8,dry
+drywall,1,pop,2026-12-06,2026-12-06,1,9,dry
+dry bones mario,3,pop,2026-12-06,2026-12-06,1,10,dry
+dry tortugas,2,pop,2026-12-06,2026-12-06,1,12,dry
+dry tortugas national park,4,pop,2026-12-06,2026-12-06,1,13,dry
+dry january,2,pop,2026-12-06,2026-12-06,1,14,dry
+dry,1,pop,2026-12-06,2026-12-06,1,15,dry
+hair dryer,2,pop,2026-12-06,2026-12-06,1,16,dry
+dry erase,2,pop,2026-12-06,2026-12-06,1,17,dry
+jamie drysdale,2,pop,2026-12-06,2026-12-06,1,18,dry
+cofiwch dryweryn,2,pop,2026-12-06,2026-12-06,1,19,dry
+juri han,2,pop,2026-12-06,2026-12-06,1,2,jur
+juri,1,pop,2026-12-06,2026-12-06,1,4,jur
+jurasic park,2,pop,2026-12-06,2026-12-06,1,5,jur
+jury duty,2,pop,2026-12-06,2026-12-06,1,6,jur
+jurien bay,2,pop,2026-12-06,2026-12-06,1,7,jur
+street fighter juri,3,pop,2026-12-06,2026-12-06,1,8,jur
+juraj slafkovsky,2,pop,2026-12-06,2026-12-06,1,9,jur
+jurrasic world,2,pop,2026-12-06,2026-12-06,1,10,jur
+jurassic bumpy,2,pop,2026-12-06,2026-12-06,1,11,jur
+jura,1,pop,2026-12-06,2026-12-06,1,12,jur
+jurgen leitner,2,pop,2026-12-06,2026-12-06,1,13,jur
+jurassic bark,2,pop,2026-12-06,2026-12-06,1,14,jur
+jurga ryan art,3,pop,2026-12-06,2026-12-06,1,15,jur
+jurrassic park,2,pop,2026-12-06,2026-12-06,1,17,jur
+rocio jurado,2,pop,2026-12-06,2026-12-06,1,18,jur
+jurassic coast,2,pop,2026-12-06,2026-12-06,1,19,jur
+evolution,1,pop,2026-12-06,2026-12-06,1,0,evo
+ark survival evolved,3,pop,2026-12-06,2026-12-06,1,1,evo
+evo,1,pop,2026-12-06,2026-12-06,1,3,evo
+evolve,1,pop,2026-12-06,2026-12-06,1,4,evo
+mega evolution,2,pop,2026-12-06,2026-12-06,1,5,evo
+evo x,2,pop,2026-12-06,2026-12-06,1,6,evo
+mitsubishi lancer evolution,3,pop,2026-12-06,2026-12-06,1,7,evo
+evony,1,pop,2026-12-06,2026-12-06,1,8,evo
+human evolution,2,pop,2026-12-06,2026-12-06,1,9,evo
+evo 9,2,pop,2026-12-06,2026-12-06,1,10,evo
+eevee evolutions,2,pop,2026-12-06,2026-12-06,1,11,evo
+lancer evo,2,pop,2026-12-06,2026-12-06,1,12,evo
+eevee evolution,2,pop,2026-12-06,2026-12-06,1,13,evo
+speculative evolution,2,pop,2026-12-06,2026-12-06,1,14,evo
+evo 8,2,pop,2026-12-06,2026-12-06,1,15,evo
+evolve this,2,pop,2026-12-06,2026-12-06,1,16,evo
+evo 6,2,pop,2026-12-06,2026-12-06,1,17,evo
+pro evolution soccer,3,pop,2026-12-06,2026-12-06,1,18,evo
+evolution of man,3,pop,2026-12-06,2026-12-06,1,19,evo
+otomi,1,pop,2026-12-06,2026-12-06,1,2,oto
+otokonoko,1,pop,2026-12-06,2026-12-06,1,3,oto
+katsuhiro otomo,2,pop,2026-12-06,2026-12-06,1,4,oto
+otome,1,pop,2026-12-06,2026-12-06,1,5,oto
+otolaryngologist,1,pop,2026-12-06,2026-12-06,1,6,oto
+otolaryngology,1,pop,2026-12-06,2026-12-06,1,7,oto
+otoño,1,pop,2026-12-06,2026-12-06,1,8,oto
+sora no otoshimono,3,pop,2026-12-06,2026-12-06,1,9,oto
+otomo,1,pop,2026-12-06,2026-12-06,1,10,oto
+otome game,2,pop,2026-12-06,2026-12-06,1,11,oto
+mexican otomi,2,pop,2026-12-06,2026-12-06,1,12,oto
+kono oto tomare,3,pop,2026-12-06,2026-12-06,1,13,oto
+ki ni natteru hito ga otoko janakatta,7,pop,2026-12-06,2026-12-06,1,14,oto
+otoscope,1,pop,2026-12-06,2026-12-06,1,15,oto
+peter otoole,2,pop,2026-12-06,2026-12-06,1,16,oto
+otome games,2,pop,2026-12-06,2026-12-06,1,17,oto
+otown,1,pop,2026-12-06,2026-12-06,1,18,oto
+oto,1,pop,2026-12-06,2026-12-06,1,19,oto
+akko,1,pop,2026-12-06,2026-12-06,1,0,akk
+akkadian,1,pop,2026-12-06,2026-12-06,1,1,akk
+akka,1,pop,2026-12-06,2026-12-06,1,2,akk
+akkad,1,pop,2026-12-06,2026-12-06,1,3,akk
+dbh led,2,pop,2026-12-06,2026-12-06,1,2,dbh
+dbh connor,2,pop,2026-12-06,2026-12-06,1,3,dbh
+simon dbh,2,pop,2026-12-06,2026-12-06,1,4,dbh
+ecuadorian,1,pop,2026-12-06,2026-12-06,1,3,ecu
+ecuador soccer,2,pop,2026-12-06,2026-12-06,1,4,ecu
+quito ecuador,2,pop,2026-12-06,2026-12-06,1,5,ecu
+ecuador football,2,pop,2026-12-06,2026-12-06,1,6,ecu
+ecuatoriano,1,pop,2026-12-06,2026-12-06,1,7,ecu
+ecu pirates,2,pop,2026-12-06,2026-12-06,1,8,ecu
+ecuadorian slang,2,pop,2026-12-06,2026-12-06,1,9,ecu
+écureuil,1,pop,2026-12-06,2026-12-06,1,10,ecu
+ecuador national football team,4,pop,2026-12-06,2026-12-06,1,11,ecu
+ecu nursing,2,pop,2026-12-06,2026-12-06,1,12,ecu
+ecuatorianos,1,pop,2026-12-06,2026-12-06,1,14,ecu
+ecuador world cup,3,pop,2026-12-06,2026-12-06,1,15,ecu
+ecuestre,1,pop,2026-12-06,2026-12-06,1,16,ecu
+ecuador futbol,2,pop,2026-12-06,2026-12-06,1,17,ecu
+ecuador soccer ball,3,pop,2026-12-06,2026-12-06,1,18,ecu
+ecusson,1,pop,2026-12-06,2026-12-06,1,19,ecu
+koln,1,pop,2026-12-06,2026-12-06,1,1,kol
+kolchak,1,pop,2026-12-06,2026-12-06,1,2,kol
+kolkata,1,pop,2026-12-06,2026-12-06,1,4,kol
+kolovrat,1,pop,2026-12-06,2026-12-06,1,5,kol
+kolam,1,pop,2026-12-06,2026-12-06,1,6,kol
+kerry kolosko,2,pop,2026-12-06,2026-12-06,1,7,kol
+kolkata knight riders,3,pop,2026-12-06,2026-12-06,1,8,kol
+kollywood,1,pop,2026-12-06,2026-12-06,1,9,kol
+kolchak the night stalker,4,pop,2026-12-06,2026-12-06,1,10,kol
+cheslin kolbe,2,pop,2026-12-06,2026-12-06,1,11,kol
+kol mikaelson,2,pop,2026-12-06,2026-12-06,1,12,kol
+kollegah,1,pop,2026-12-06,2026-12-06,1,13,kol
+kölsch,1,pop,2026-12-06,2026-12-06,1,14,kol
+koloman moser,2,pop,2026-12-06,2026-12-06,1,16,kol
+kathe kollwitz,2,pop,2026-12-06,2026-12-06,1,17,kol
+kolibri,1,pop,2026-12-06,2026-12-06,1,18,kol
+nirvanna the band the show,5,pop,2026-12-06,2026-12-06,1,1,nir
+nirvanna the band,3,pop,2026-12-06,2026-12-06,1,2,nir
+nirvanna,1,pop,2026-12-06,2026-12-06,1,3,nir
+robert de niro,3,pop,2026-12-06,2026-12-06,1,4,nir
+nirvanna the band the show the movie,7,pop,2026-12-06,2026-12-06,1,5,nir
+de niro,2,pop,2026-12-06,2026-12-06,1,6,nir
+niragi,1,pop,2026-12-06,2026-12-06,1,7,nir
+nirbhau,1,pop,2026-12-06,2026-12-06,1,8,nir
+nirbhau nirvair,2,pop,2026-12-06,2026-12-06,1,10,nir
+nirvair,1,pop,2026-12-06,2026-12-06,1,11,nir
+nirnroot,1,pop,2026-12-06,2026-12-06,1,12,nir
+kia niro,2,pop,2026-12-06,2026-12-06,1,13,nir
+nirvanna band,2,pop,2026-12-06,2026-12-06,1,14,nir
+chevelle niratias,2,pop,2026-12-06,2026-12-06,1,15,nir
+nirmal,1,pop,2026-12-06,2026-12-06,1,16,nir
+iago,1,pop,2026-12-06,2026-12-06,1,0,iag
+aed,1,pop,2026-12-06,2026-12-06,1,0,aed
+jabber,1,pop,2026-12-06,2026-12-06,1,0,jab
+jabber wonger,2,pop,2026-12-06,2026-12-06,1,1,jab
+jabberwocky,1,pop,2026-12-06,2026-12-06,1,4,jab
+jabberjaw,1,pop,2026-12-06,2026-12-06,1,6,jab
+walt jabsco,2,pop,2026-12-06,2026-12-06,1,8,jab
+jabiru,1,pop,2026-12-06,2026-12-06,1,9,jab
+jabroni,1,pop,2026-12-06,2026-12-06,1,10,jab
+jabber gachiakuta,2,pop,2026-12-06,2026-12-06,1,11,jab
+jabami yumeko,2,pop,2026-12-06,2026-12-06,1,12,jab
+jab,1,pop,2026-12-06,2026-12-06,1,13,jab
+gom jabbar,2,pop,2026-12-06,2026-12-06,1,14,jab
+stand and jabber,3,pop,2026-12-06,2026-12-06,1,15,jab
+jabami,1,pop,2026-12-06,2026-12-06,1,16,jab
+jabbas palace,2,pop,2026-12-06,2026-12-06,1,18,jab
+jaber,1,pop,2026-12-06,2026-12-06,1,19,jab
+prt,1,pop,2026-12-06,2026-12-06,1,0,prt
+ave dominus nox,3,pop,2026-12-06,2026-12-06,1,0,nox
+noxus,1,pop,2026-12-06,2026-12-06,1,1,nox
+nox,1,pop,2026-12-06,2026-12-06,1,2,nox
+noxchi,1,pop,2026-12-06,2026-12-06,1,3,nox
+nox padel,2,pop,2026-12-06,2026-12-06,1,4,nox
+atgc,1,pop,2026-12-06,2026-12-06,1,0,atg
+atg,1,pop,2026-12-06,2026-12-06,1,1,atg
+rougethebat rougethebat beach swimsuit beachbat sexyrouge,6,pop,2026-12-06,2026-12-06,1,0,beachb
+beachboys,1,pop,2026-12-06,2026-12-06,1,1,beachb
+abzu,1,pop,2026-12-06,2026-12-06,1,0,abz
+abzeichen,1,pop,2026-12-06,2026-12-06,1,1,abz
+abzu game,2,pop,2026-12-06,2026-12-06,1,2,abz
+mmvce,1,pop,2026-12-06,2026-12-06,1,0,mmv
+psb,1,pop,2026-12-06,2026-12-06,1,0,psb
+psbs,1,pop,2026-12-06,2026-12-06,1,1,psb
+habibi,1,pop,2026-12-06,2026-12-06,1,0,hab
+habs,1,pop,2026-12-06,2026-12-06,1,1,hab
+habbo,1,pop,2026-12-06,2026-12-06,1,2,hab
+hamood habibi,2,pop,2026-12-06,2026-12-06,1,3,hab
+habibti,1,pop,2026-12-06,2026-12-06,1,5,hab
+go habs go,3,pop,2026-12-06,2026-12-06,1,7,hab
+habesha,1,pop,2026-12-06,2026-12-06,1,8,hab
+habbo hotel,2,pop,2026-12-06,2026-12-06,1,9,hab
+habsburg,1,pop,2026-12-06,2026-12-06,1,12,hab
+everymanhybrid habit,2,pop,2026-12-06,2026-12-06,1,14,hab
+habibi call me senator,4,pop,2026-12-06,2026-12-06,1,15,hab
+habit tracker,2,pop,2026-12-06,2026-12-06,1,16,hab
+habit emh,2,pop,2026-12-06,2026-12-06,1,18,hab
+hesham sulaiman abdulaziz al habib,5,pop,2026-12-06,2026-12-06,1,19,hab
+adam ruzek,2,pop,2026-12-06,2026-12-06,1,0,ruz
+crimzon ruze,2,pop,2026-12-06,2026-12-06,1,1,ruz
+eusexua,1,pop,2026-12-06,2026-12-06,1,1,eus
+euskadi,1,pop,2026-12-06,2026-12-06,1,2,eus
+euskal herria,2,pop,2026-12-06,2026-12-06,1,3,eus
+eusocial,1,pop,2026-12-06,2026-12-06,1,4,eus
+eustace bagge,2,pop,2026-12-06,2026-12-06,1,5,eus
+eusebio,1,pop,2026-12-06,2026-12-06,1,6,eus
+eustass kidd,2,pop,2026-12-06,2026-12-06,1,7,eus
+euskera,1,pop,2026-12-06,2026-12-06,1,8,eus
+euskara,1,pop,2026-12-06,2026-12-06,1,9,eus
+eustass kid one piece,4,pop,2026-12-06,2026-12-06,1,11,eus
+eustace,1,pop,2026-12-06,2026-12-06,1,12,eus
+eustace masks,2,pop,2026-12-06,2026-12-06,1,13,eus
+sint eustatius,2,pop,2026-12-06,2026-12-06,1,14,eus
+olm,1,pop,2026-12-06,2026-12-06,1,0,olm
+olmec,1,pop,2026-12-06,2026-12-06,1,1,olm
+dani olmo,2,pop,2026-12-06,2026-12-06,1,2,olm
+olmec calendar,2,pop,2026-12-06,2026-12-06,1,3,olm
+olmeca,1,pop,2026-12-06,2026-12-06,1,4,olm
+olmec head,2,pop,2026-12-06,2026-12-06,1,5,olm
+edward james olmos,3,pop,2026-12-06,2026-12-06,1,6,olm
+olmec civilization,2,pop,2026-12-06,2026-12-06,1,8,olm
+yule,1,pop,2026-12-06,2026-12-06,1,1,yul
+yule lads,2,pop,2026-12-06,2026-12-06,1,2,yul
+yule goat,2,pop,2026-12-06,2026-12-06,1,3,yul
+yul brynner,2,pop,2026-12-06,2026-12-06,1,4,yul
+yuletide,1,pop,2026-12-06,2026-12-06,1,5,yul
+yule shall not pass,4,pop,2026-12-06,2026-12-06,1,6,yul
+yulje,1,pop,2026-12-06,2026-12-06,1,7,yul
+yule log,2,pop,2026-12-06,2026-12-06,1,8,yul
+pagan yule,2,pop,2026-12-06,2026-12-06,1,9,yul
+beware the yule cat,4,pop,2026-12-06,2026-12-06,1,10,yul
+yul,1,pop,2026-12-06,2026-12-06,1,11,yul
+yuli,1,pop,2026-12-06,2026-12-06,1,12,yul
+the yule cat,3,pop,2026-12-06,2026-12-06,1,13,yul
+yul airport,2,pop,2026-12-06,2026-12-06,1,14,yul
+oiia cat,2,pop,2026-12-06,2026-12-06,1,0,oii
+oiia,1,pop,2026-12-06,2026-12-06,1,1,oii
+oiiai,1,pop,2026-12-06,2026-12-06,1,2,oii
+oii oii,2,pop,2026-12-06,2026-12-06,1,3,oii
+oiiaoiia,1,pop,2026-12-06,2026-12-06,1,4,oii
+oiia oiia,2,pop,2026-12-06,2026-12-06,1,5,oii
+knack,1,pop,2026-12-06,2026-12-06,1,0,kna
+the knack,2,pop,2026-12-06,2026-12-06,1,1,kna
+karl ove knausgaard,3,pop,2026-12-06,2026-12-06,1,2,kna
+knafeh,1,pop,2026-12-06,2026-12-06,1,3,kna
+knaresborough,1,pop,2026-12-06,2026-12-06,1,4,kna
+knapsack,1,pop,2026-12-06,2026-12-06,1,5,kna
+knick knack,2,pop,2026-12-06,2026-12-06,1,6,kna
+flint knapping,2,pop,2026-12-06,2026-12-06,1,7,kna
+knappidesign,1,pop,2026-12-06,2026-12-06,1,8,kna
+knackered,1,pop,2026-12-06,2026-12-06,1,9,kna
+barry knauff,2,pop,2026-12-06,2026-12-06,1,10,kna
+knac,1,pop,2026-12-06,2026-12-06,1,11,kna
+knave of hearts,3,pop,2026-12-06,2026-12-06,1,12,kna
+abundance,1,pop,2026-12-06,2026-12-06,1,1,abu
+abu garcia,2,pop,2026-12-06,2026-12-06,1,2,abu
+ser papa es un honor ser abuelo no tiene precio,10,pop,2026-12-06,2026-12-06,1,3,abu
+abuela,1,pop,2026-12-06,2026-12-06,1,4,abu
+abuse,1,pop,2026-12-06,2026-12-06,1,6,abu
+abu,1,pop,2026-12-06,2026-12-06,1,7,abu
+narcissistic abuse,2,pop,2026-12-06,2026-12-06,1,8,abu
+emotional abuse,2,pop,2026-12-06,2026-12-06,1,9,abu
+abu simbel,2,pop,2026-12-06,2026-12-06,1,10,abu
+abuelo,1,pop,2026-12-06,2026-12-06,1,11,abu
+animal abuse,2,pop,2026-12-06,2026-12-06,1,12,abu
+abuja,1,pop,2026-12-06,2026-12-06,1,14,abu
+domestic abuse,2,pop,2026-12-06,2026-12-06,1,16,abu
+abuse of power comes as no surprise,7,pop,2026-12-06,2026-12-06,1,17,abu
+abu garcia logo,3,pop,2026-12-06,2026-12-06,1,18,abu
+abuelita,1,pop,2026-12-06,2026-12-06,1,19,abu
+opfor,1,pop,2026-12-06,2026-12-06,1,0,opf
+legos,1,pop,2026-12-06,2026-12-06,1,8,leg
+legoshi,1,pop,2026-12-06,2026-12-06,1,10,leg
+legend,1,pop,2026-12-06,2026-12-06,1,11,leg
+french foreign legion,3,pop,2026-12-06,2026-12-06,1,13,leg
+alpha legion,2,pop,2026-12-06,2026-12-06,1,14,leg
+legend of dragoon,3,pop,2026-12-06,2026-12-06,1,15,leg
+legends of avantris,3,pop,2026-12-06,2026-12-06,1,16,leg
+legally blonde musical,3,pop,2026-12-06,2026-12-06,1,17,leg
+legends of tomorrow,3,pop,2026-12-06,2026-12-06,1,18,leg
+legacy of kain,3,pop,2026-12-06,2026-12-06,1,19,leg
+yuh,1,pop,2026-12-06,2026-12-06,1,0,yuh
+yuhh,1,pop,2026-12-06,2026-12-06,1,1,yuh
+yuha,1,pop,2026-12-06,2026-12-06,1,2,yuh
+h2h yuha,2,pop,2026-12-06,2026-12-06,1,3,yuh
+hearts2hearts yuha,2,pop,2026-12-06,2026-12-06,1,4,yuh
+usb,1,pop,2026-12-06,2026-12-06,1,0,usb
+usb flash drive,3,pop,2026-12-06,2026-12-06,1,1,usb
+usb port,2,pop,2026-12-06,2026-12-06,1,2,usb
+fred again usb,3,pop,2026-12-06,2026-12-06,1,3,usb
+marshall mode usb c,4,pop,2026-12-06,2026-12-06,1,4,usb
+jeremy usborne,2,pop,2026-12-06,2026-12-06,1,5,usb
+canadian snowbirds,2,pop,2026-12-06,2026-12-06,1,14,sno
+snom,1,pop,2026-12-06,2026-12-06,1,16,sno
+burton snowboard,2,pop,2026-12-06,2026-12-06,1,17,sno
+snow patrol,2,pop,2026-12-06,2026-12-06,1,18,sno
+fmt,1,pop,2026-12-06,2026-12-06,1,0,fmt
+stb,1,pop,2026-12-06,2026-12-06,1,0,stb
+rtvs,1,pop,2026-12-06,2026-12-06,1,1,rtv
+leetcode,1,pop,2026-12-06,2026-12-06,1,2,lee
+rock lee,2,pop,2026-12-06,2026-12-06,1,5,lee
+leeds,1,pop,2026-12-06,2026-12-06,1,10,lee
+general lee,2,pop,2026-12-06,2026-12-06,1,11,lee
+spike lee,2,pop,2026-12-06,2026-12-06,1,13,lee
+lee min ho,3,pop,2026-12-06,2026-12-06,1,15,lee
+leeds rhinos,2,pop,2026-12-06,2026-12-06,1,16,lee
+lee priest,2,pop,2026-12-06,2026-12-06,1,17,lee
+lee pace,2,pop,2026-12-06,2026-12-06,1,19,lee
+bank of scotland,3,pop,2026-12-06,2026-12-06,1,5,sco
+scorpio,1,pop,2026-12-06,2026-12-06,1,7,sco
+scottish,1,pop,2026-12-06,2026-12-06,1,8,sco
+scott hunter,2,pop,2026-12-06,2026-12-06,1,9,sco
+scooter,1,pop,2026-12-06,2026-12-06,1,11,sco
+nova scotia,2,pop,2026-12-06,2026-12-06,1,12,sco
+scorpion,1,pop,2026-12-06,2026-12-06,1,13,sco
+scooby,1,pop,2026-12-06,2026-12-06,1,14,sco
+scorpions,1,pop,2026-12-06,2026-12-06,1,15,sco
+walker scobell,2,pop,2026-12-06,2026-12-06,1,16,sco
+no scotland no party,4,pop,2026-12-06,2026-12-06,1,17,sco
+scoliosis,1,pop,2026-12-06,2026-12-06,1,19,sco
+joan of arc,3,pop,2026-12-06,2026-12-06,1,0,joa
+joan crawford,2,pop,2026-12-06,2026-12-06,1,5,joa
+joanna newsom,2,pop,2026-12-06,2026-12-06,1,6,joa
+joao felix,2,pop,2026-12-06,2026-12-06,1,7,joa
+joachim trier,2,pop,2026-12-06,2026-12-06,1,9,joa
+joan cornella,2,pop,2026-12-06,2026-12-06,1,11,joa
+joanna the goanna,3,pop,2026-12-06,2026-12-06,1,12,joa
+joan rivers,2,pop,2026-12-06,2026-12-06,1,14,joa
+joanna,1,pop,2026-12-06,2026-12-06,1,15,joa
+joan sebastian,2,pop,2026-12-06,2026-12-06,1,16,joa
+joaquin phoenix,2,pop,2026-12-06,2026-12-06,1,17,joa
+joan cusack,2,pop,2026-12-06,2026-12-06,1,18,joa
+joan armatrading,2,pop,2026-12-06,2026-12-06,1,19,joa
+suica,1,pop,2026-12-06,2026-12-06,1,1,sui
+suits,1,pop,2026-12-06,2026-12-06,1,2,sui
+suitcase,1,pop,2026-12-06,2026-12-06,1,3,sui
+suikoden,1,pop,2026-12-06,2026-12-06,1,6,sui
+suica penguin,2,pop,2026-12-06,2026-12-06,1,8,sui
+suisei,1,pop,2026-12-06,2026-12-06,1,9,sui
+suits tv show,3,pop,2026-12-06,2026-12-06,1,10,sui
+suicune,1,pop,2026-12-06,2026-12-06,1,11,sui
+suit,1,pop,2026-12-06,2026-12-06,1,12,sui
+sui,1,pop,2026-12-06,2026-12-06,1,13,sui
+credit suisse,2,pop,2026-12-06,2026-12-06,1,14,sui
+suisse,1,pop,2026-12-06,2026-12-06,1,16,sui
+leisure suit larry,3,pop,2026-12-06,2026-12-06,1,17,sui
+suit and tie,3,pop,2026-12-06,2026-12-06,1,19,sui
+svu ice t,3,pop,2026-12-06,2026-12-06,1,3,svu
+kuomintang,1,pop,2026-12-06,2026-12-06,1,0,kuo
+kuon,1,pop,2026-12-06,2026-12-06,1,1,kuo
+lahore,1,pop,2026-12-06,2026-12-06,1,0,lah
+lahaina,1,pop,2026-12-06,2026-12-06,1,1,lah
+lahey,1,pop,2026-12-06,2026-12-06,1,2,lah
+mr lahey,2,pop,2026-12-06,2026-12-06,1,3,lah
+isaac lahey,2,pop,2026-12-06,2026-12-06,1,4,lah
+lahaina strong,2,pop,2026-12-06,2026-12-06,1,5,lah
+lahinch,1,pop,2026-12-06,2026-12-06,1,6,lah
+can lah,2,pop,2026-12-06,2026-12-06,1,7,lah
+allahumma barik laha,3,pop,2026-12-06,2026-12-06,1,8,lah
+tomi lahren,2,pop,2026-12-06,2026-12-06,1,9,lah
+lah,1,pop,2026-12-06,2026-12-06,1,10,lah
+lahmacun,1,pop,2026-12-06,2026-12-06,1,11,lah
+lahaina fire relief,3,pop,2026-12-06,2026-12-06,1,12,lah
+lahabrea,1,pop,2026-12-06,2026-12-06,1,13,lah
+lahiri mahasaya,2,pop,2026-12-06,2026-12-06,1,14,lah
+lahaine,1,pop,2026-12-06,2026-12-06,1,15,lah
+lahti,1,pop,2026-12-06,2026-12-06,1,16,lah
+trailer park boys lahey,4,pop,2026-12-06,2026-12-06,1,17,lah
+oval,1,pop,2026-12-06,2026-12-06,1,0,ova
+ovarian cancer,2,pop,2026-12-06,2026-12-06,1,1,ova
+ovaltine,1,pop,2026-12-06,2026-12-06,1,3,ova
+ovation guitar,2,pop,2026-12-06,2026-12-06,1,4,ova
+ovarian cancer awareness,3,pop,2026-12-06,2026-12-06,1,5,ova
+ovaries,1,pop,2026-12-06,2026-12-06,1,6,ova
+bubs oval candy,3,pop,2026-12-06,2026-12-06,1,7,ova
+ovation,1,pop,2026-12-06,2026-12-06,1,8,ova
+ovation of the seas,4,pop,2026-12-06,2026-12-06,1,9,ova
+meru the succubus ova,4,pop,2026-12-06,2026-12-06,1,10,ova
+oval d belt,3,pop,2026-12-06,2026-12-06,1,11,ova
+oval d collection diesel,4,pop,2026-12-06,2026-12-06,1,12,ova
+diesel oval d,3,pop,2026-12-06,2026-12-06,1,13,ova
+ovation guitars,2,pop,2026-12-06,2026-12-06,1,14,ova
+euro oval,2,pop,2026-12-06,2026-12-06,1,15,ova
+ford oval,2,pop,2026-12-06,2026-12-06,1,16,ova
+ova,1,pop,2026-12-06,2026-12-06,1,17,ova
+funny ovarian cancer,3,pop,2026-12-06,2026-12-06,1,18,ova
+devilman ova,2,pop,2026-12-06,2026-12-06,1,19,ova
+artdeco,1,pop,2026-12-06,2026-12-06,1,0,artd
+olodum,1,pop,2026-12-06,2026-12-06,1,0,olo
+alex oloughlin,2,pop,2026-12-06,2026-12-06,1,1,olo
+ologies,1,pop,2026-12-06,2026-12-06,1,2,olo
+olof,1,pop,2026-12-06,2026-12-06,1,3,olo
+olomouc,1,pop,2026-12-06,2026-12-06,1,4,olo
+olodum olodum,2,pop,2026-12-06,2026-12-06,1,5,olo
+olo,1,pop,2026-12-06,2026-12-06,1,6,olo
+sk sigma olomouc,3,pop,2026-12-06,2026-12-06,1,7,olo
+dcu,1,pop,2026-12-06,2026-12-06,1,0,dcu
+mo xiang tong xiu,4,pop,2026-12-06,2026-12-06,1,1,xiu
+exo xiumin,2,pop,2026-12-06,2026-12-06,1,2,xiu
+xiumin,1,pop,2026-12-06,2026-12-06,1,3,xiu
+snsd,1,pop,2026-12-06,2026-12-06,1,0,sns
+sns,1,pop,2026-12-06,2026-12-06,1,1,sns
+yob,1,pop,2026-12-06,2026-12-06,1,0,yob
+yob band,2,pop,2026-12-06,2026-12-06,1,1,yob
+yobagoya,1,pop,2026-12-06,2026-12-06,1,2,yob
+mavuika,1,pop,2026-12-06,2026-12-06,1,0,mav
+the mavericks band,3,pop,2026-12-06,2026-12-06,1,1,mav
+mavis,1,pop,2026-12-06,2026-12-06,1,2,mav
+mavericks,1,pop,2026-12-06,2026-12-06,1,3,mav
+the mavericks,2,pop,2026-12-06,2026-12-06,2,4,mav
+mavado,1,pop,2026-12-06,2026-12-06,1,5,mav
+mavi,1,pop,2026-12-06,2026-12-06,1,6,mav
+mavis staples,2,pop,2026-12-06,2026-12-06,1,7,mav
+hotel transylvania mavis,3,pop,2026-12-06,2026-12-06,1,8,mav
+portland mavericks,2,pop,2026-12-06,2026-12-06,1,9,mav
+kansas city mavericks,3,pop,2026-12-06,2026-12-06,1,10,mav
+mavic,1,pop,2026-12-06,2026-12-06,1,11,mav
+mavericks surf,2,pop,2026-12-06,2026-12-06,1,12,mav
+mavs,1,pop,2026-12-06,2026-12-06,1,13,mav
+mavel,1,pop,2026-12-06,2026-12-06,1,14,mav
+maven,1,pop,2026-12-06,2026-12-06,1,15,mav
+genshin mavuika,2,pop,2026-12-06,2026-12-06,1,16,mav
+mavka,1,pop,2026-12-06,2026-12-06,1,17,mav
+mavis hotel transylvania,3,pop,2026-12-06,2026-12-06,1,18,mav
+máv,1,pop,2026-12-06,2026-12-06,1,19,mav
+csbsju,1,pop,2026-12-06,2026-12-06,1,0,csb
+wuphf,1,pop,2026-12-06,2026-12-06,1,0,wup
+wuppertal,1,pop,2026-12-06,2026-12-06,1,1,wup
+lightening mcqueen,2,pop,2026-12-06,2026-12-06,1,3,mcq
+lighting mcqueen,2,pop,2026-12-06,2026-12-06,1,5,mcq
+lone wolf mcquade,3,pop,2026-12-06,2026-12-06,1,7,mcq
+alexander mcqueen,2,pop,2026-12-06,2026-12-06,1,8,mcq
+launchpad mcquack,2,pop,2026-12-06,2026-12-06,1,12,mcq
+flash mcqueen,2,pop,2026-12-06,2026-12-06,1,13,mcq
+tanya mcquoid,2,pop,2026-12-06,2026-12-06,1,19,mcq
+pudgy penguins,2,pop,2026-12-06,2026-12-06,1,1,pud
+pudding,1,pop,2026-12-06,2026-12-06,1,3,pud
+pudsey,1,pop,2026-12-06,2026-12-06,1,4,pud
+puddles pity party,3,pop,2026-12-06,2026-12-06,1,5,pud
+tesco pudsey bear,3,pop,2026-12-06,2026-12-06,1,6,pud
+pudsey bear,2,pop,2026-12-06,2026-12-06,1,7,pud
+pudge,1,pop,2026-12-06,2026-12-06,1,8,pud
+christmas pudding,2,pop,2026-12-06,2026-12-06,1,9,pud
+pudge the fish,3,pop,2026-12-06,2026-12-06,1,10,pud
+dota 2 pudge,3,pop,2026-12-06,2026-12-06,1,11,pud
+pudgy,1,pop,2026-12-06,2026-12-06,1,12,pud
+yorkshire pudding,2,pop,2026-12-06,2026-12-06,1,13,pud
+pudu,1,pop,2026-12-06,2026-12-06,1,14,pud
+pudelpointer,1,pop,2026-12-06,2026-12-06,1,15,pud
+david puddy,2,pop,2026-12-06,2026-12-06,1,16,pud
+puddle,1,pop,2026-12-06,2026-12-06,1,17,pud
+puddleglum,1,pop,2026-12-06,2026-12-06,1,18,pud
+pudi,1,pop,2026-12-06,2026-12-06,1,19,pud
+i am yelling carl,4,pop,2026-12-06,2026-12-06,1,12,yel
+yelena,1,pop,2026-12-06,2026-12-06,1,13,yel
+jdg,1,pop,2026-12-06,2026-12-06,1,0,jdg
+iskcon,1,pop,2026-12-06,2026-12-06,1,0,isk
+isky racing cams,3,pop,2026-12-06,2026-12-06,1,1,isk
+iskandar,1,pop,2026-12-06,2026-12-06,1,2,isk
+isky cams,2,pop,2026-12-06,2026-12-06,1,3,isk
+iskenderian,1,pop,2026-12-06,2026-12-06,1,4,isk
+isky,1,pop,2026-12-06,2026-12-06,1,5,isk
+iskcon iskcon iskcon,3,pop,2026-12-06,2026-12-06,1,6,isk
+alt nps,2,pop,2026-12-06,2026-12-06,1,1,nps
+six seven,2,pop,2026-12-06,2026-12-06,1,4,sev
+scissor seven,2,pop,2026-12-06,2026-12-06,1,5,sev
+delije sever,2,pop,2026-12-06,2026-12-06,1,6,sev
+shed seven,2,pop,2026-12-06,2026-12-06,1,11,sev
+sevilla,1,pop,2026-12-06,2026-12-06,1,12,sev
+seville,1,pop,2026-12-06,2026-12-06,1,13,sev
+seventh day adventist,3,pop,2026-12-06,2026-12-06,1,14,sev
+sevendust,1,pop,2026-12-06,2026-12-06,1,15,sev
+severence,1,pop,2026-12-06,2026-12-06,1,16,sev
+seven eleven,2,pop,2026-12-06,2026-12-06,1,17,sev
+a knight of seven kingdoms,5,pop,2026-12-06,2026-12-06,1,18,sev
+sevika,1,pop,2026-12-06,2026-12-06,1,19,sev
+tcnick3,1,pop,2026-12-06,2026-12-06,1,1,tcn
+tcnj logo,2,pop,2026-12-06,2026-12-06,1,2,tcn
+tcnj lions,2,pop,2026-12-06,2026-12-06,1,3,tcn
+suomi,1,pop,2026-12-06,2026-12-06,1,0,suo
+hayato suo,2,pop,2026-12-06,2026-12-06,1,2,suo
+tamaki suoh,2,pop,2026-12-06,2026-12-06,1,3,suo
+suou yuki,2,pop,2026-12-06,2026-12-06,1,4,suo
+suomi finland,2,pop,2026-12-06,2026-12-06,1,5,suo
+mikoto suoh,2,pop,2026-12-06,2026-12-06,1,6,suo
+yuki suo,2,pop,2026-12-06,2026-12-06,1,7,suo
+suomenlinna,1,pop,2026-12-06,2026-12-06,1,8,suo
+tatsuya suou,2,pop,2026-12-06,2026-12-06,1,9,suo
+bnuuy,1,pop,2026-12-06,2026-12-06,1,0,bnu
+tbm,1,pop,2026-12-06,2026-12-06,1,0,tbm
+tbm avenger,2,pop,2026-12-06,2026-12-06,1,1,tbm
+wolfoo,1,pop,2026-12-06,2026-12-06,1,0,wolfo
+agnes varda,2,pop,2026-12-06,2026-12-06,1,1,var
+varian,1,pop,2026-12-06,2026-12-06,1,2,var
+varka,1,pop,2026-12-06,2026-12-06,1,3,var
+varesa,1,pop,2026-12-06,2026-12-06,1,4,var
+varang,1,pop,2026-12-06,2026-12-06,1,5,var
+varian tangled,2,pop,2026-12-06,2026-12-06,1,6,var
+varsity blues,2,pop,2026-12-06,2026-12-06,1,7,var
+jamie vardy,2,pop,2026-12-06,2026-12-06,1,8,var
+varanasi,1,pop,2026-12-06,2026-12-06,1,9,var
+vargskelethor,1,pop,2026-12-06,2026-12-06,1,10,var
+nacho varga,2,pop,2026-12-06,2026-12-06,1,12,var
+tangled varian,2,pop,2026-12-06,2026-12-06,1,13,var
+varsity,1,pop,2026-12-06,2026-12-06,1,14,var
+vardy,1,pop,2026-12-06,2026-12-06,1,15,var
+vargas,1,pop,2026-12-06,2026-12-06,1,16,var
+time variance authority,3,pop,2026-12-06,2026-12-06,1,17,var
+jim varney,2,pop,2026-12-06,2026-12-06,1,19,var
+blue exorcist,2,pop,2026-12-06,2026-12-06,1,3,exo
+exodus,1,pop,2026-12-06,2026-12-06,1,4,exo
+exorcist,1,pop,2026-12-06,2026-12-06,1,6,exo
+exotic,1,pop,2026-12-06,2026-12-06,1,8,exo
+exodia,1,pop,2026-12-06,2026-12-06,1,9,exo
+joe exotic,2,pop,2026-12-06,2026-12-06,1,10,exo
+exodus band,2,pop,2026-12-06,2026-12-06,1,11,exo
+exo kai,2,pop,2026-12-06,2026-12-06,1,12,exo
+exotic women,2,pop,2026-12-06,2026-12-06,1,14,exo
+exotica,1,pop,2026-12-06,2026-12-06,1,16,exo
+exoplanet,1,pop,2026-12-06,2026-12-06,1,17,exo
+exotic bird,2,pop,2026-12-06,2026-12-06,1,18,exo
+exotic car,2,pop,2026-12-06,2026-12-06,1,19,exo
+doha,1,pop,2026-12-06,2026-12-06,1,0,doh
+shannen doherty,2,pop,2026-12-06,2026-12-06,1,1,doh
+peter doherty,2,pop,2026-12-06,2026-12-06,1,3,doh
+thomas doherty,2,pop,2026-12-06,2026-12-06,1,4,doh
+dohc,1,pop,2026-12-06,2026-12-06,1,5,doh
+doha airport,2,pop,2026-12-06,2026-12-06,1,10,doh
+i love doha,3,pop,2026-12-06,2026-12-06,1,11,doh
+doherty,1,pop,2026-12-06,2026-12-06,1,12,doh
+baek dohwa,2,pop,2026-12-06,2026-12-06,1,13,doh
+doha qatar souvenir,3,pop,2026-12-06,2026-12-06,1,14,doh
+doha skyline,2,pop,2026-12-06,2026-12-06,1,15,doh
+rwanda visit rwanda,3,pop,2026-12-06,2026-12-06,1,2,rwa
+rwanda flag,2,pop,2026-12-06,2026-12-06,1,3,rwa
+hytale,1,pop,2026-12-06,2026-12-06,1,0,hyt
+brooke lynn hytes,3,pop,2026-12-06,2026-12-06,1,1,hyt
+hythlodaeus,1,pop,2026-12-06,2026-12-06,1,2,hyt
+pelican,1,pop,2026-12-06,2026-12-06,1,0,pel
+pele,1,pop,2026-12-06,2026-12-06,1,1,pel
+peloton,1,pop,2026-12-06,2026-12-06,1,2,pel
+agnes pelton,2,pop,2026-12-06,2026-12-06,1,4,pel
+new orleans pelicans,3,pop,2026-12-06,2026-12-06,1,5,pel
+lucy van pelt,3,pop,2026-12-06,2026-12-06,1,6,pel
+películas,1,pop,2026-12-06,2026-12-06,1,7,pel
+san pellegrino,2,pop,2026-12-06,2026-12-06,1,8,pel
+pelle ohlin,2,pop,2026-12-06,2026-12-06,1,9,pel
+pelvic floor,2,pop,2026-12-06,2026-12-06,1,10,pel
+pelicans,1,pop,2026-12-06,2026-12-06,1,11,pel
+nathy peluso,2,pop,2026-12-06,2026-12-06,1,12,pel
+dean pelton,2,pop,2026-12-06,2026-12-06,1,15,pel
+peluche,1,pop,2026-12-06,2026-12-06,1,16,pel
+australian pelican,2,pop,2026-12-06,2026-12-06,1,17,pel
+pelagic,1,pop,2026-12-06,2026-12-06,1,18,pel
+pelvis,1,pop,2026-12-06,2026-12-06,1,19,pel
+xxv,1,pop,2026-12-06,2026-12-06,1,0,xxv
+disney dvc,2,pop,2026-12-06,2026-12-06,1,1,dvc
+spaceship,1,pop,2026-12-06,2026-12-06,1,0,spaces
+liminal spaces,2,pop,2026-12-06,2026-12-06,1,1,spaces
+alien spaceship,2,pop,2026-12-06,2026-12-06,1,2,spaces
+spaceships,1,pop,2026-12-06,2026-12-06,1,3,spaces
+spacesuit,1,pop,2026-12-06,2026-12-06,1,4,spaces
+spaceship control panel,3,pop,2026-12-06,2026-12-06,1,5,spaces
+wide open spaces,3,pop,2026-12-06,2026-12-06,1,6,spaces
+empty spaces,2,pop,2026-12-06,2026-12-06,1,7,spaces
+spacestation gaming,2,pop,2026-12-06,2026-12-06,1,8,spaces
+spaces,1,pop,2026-12-06,2026-12-06,1,9,spaces
+rick and morty spaceship,4,pop,2026-12-06,2026-12-06,1,10,spaces
+cibo matto,2,pop,2026-12-06,2026-12-06,1,0,cib
+cibie,1,pop,2026-12-06,2026-12-06,1,1,cib
+cib,1,pop,2026-12-06,2026-12-06,1,2,cib
+cibo,1,pop,2026-12-06,2026-12-06,1,3,cib
+ciberpunk,1,pop,2026-12-06,2026-12-06,1,4,cib
+ciber,1,pop,2026-12-06,2026-12-06,1,5,cib
+kaj,1,pop,2026-12-06,2026-12-06,1,0,kaj
+meiko kaji,2,pop,2026-12-06,2026-12-06,1,1,kaj
+kajagoogoo,1,pop,2026-12-06,2026-12-06,1,2,kaj
+kajol,1,pop,2026-12-06,2026-12-06,1,3,kaj
+kajukenbo,1,pop,2026-12-06,2026-12-06,1,4,kaj
+kajak,1,pop,2026-12-06,2026-12-06,1,5,kaj
+kaji,1,pop,2026-12-06,2026-12-06,1,6,kaj
+ryoji kaji,2,pop,2026-12-06,2026-12-06,1,7,kaj
+kajal,1,pop,2026-12-06,2026-12-06,1,8,kaj
+ren kaji,2,pop,2026-12-06,2026-12-06,1,9,kaj
+kaji meiko,2,pop,2026-12-06,2026-12-06,1,10,kaj
+ren kaji wind breaker,4,pop,2026-12-06,2026-12-06,1,11,kaj
+reggae,1,pop,2026-12-06,2026-12-06,1,1,reg
+regretevator,1,pop,2026-12-06,2026-12-06,1,2,reg
+age regression,2,pop,2026-12-06,2026-12-06,1,3,reg
+parachute regiment,2,pop,2026-12-06,2026-12-06,1,6,reg
+regulus black,2,pop,2026-12-06,2026-12-06,1,8,reg
+regina mills,2,pop,2026-12-06,2026-12-06,1,9,reg
+regency,1,pop,2026-12-06,2026-12-06,1,10,reg
+the regular show,3,pop,2026-12-06,2026-12-06,1,11,reg
+regal beagle,2,pop,2026-12-06,2026-12-06,1,12,reg
+reggie miller,2,pop,2026-12-06,2026-12-06,1,13,reg
+regretting you,2,pop,2026-12-06,2026-12-06,1,15,reg
+scout regiment,2,pop,2026-12-06,2026-12-06,1,18,reg
+regina,1,pop,2026-12-06,2026-12-06,1,19,reg
+oggun,1,pop,2026-12-06,2026-12-06,1,3,ogg
+ogg,1,pop,2026-12-06,2026-12-06,1,4,ogg
+oggy cockroaches cartoon,3,pop,2026-12-06,2026-12-06,1,5,ogg
+oggy cartoon,2,pop,2026-12-06,2026-12-06,1,6,ogg
+oggie boogie,2,pop,2026-12-06,2026-12-06,1,7,ogg
+oggy and cockroaches,3,pop,2026-12-06,2026-12-06,1,8,ogg
+dahlia,1,pop,2026-12-06,2026-12-06,1,1,dah
+dahyun,1,pop,2026-12-06,2026-12-06,1,2,dah
+dahls the twits,3,pop,2026-12-06,2026-12-06,1,4,dah
+dahlias,1,pop,2026-12-06,2026-12-06,1,5,dah
+dahlia flower,2,pop,2026-12-06,2026-12-06,1,6,dah
+twice dahyun,2,pop,2026-12-06,2026-12-06,1,7,dah
+dahab,1,pop,2026-12-06,2026-12-06,1,8,dah
+twice dahyun kpop,3,pop,2026-12-06,2026-12-06,1,9,dah
+jin dahaad,2,pop,2026-12-06,2026-12-06,1,10,dah
+fus ro dah,3,pop,2026-12-06,2026-12-06,1,11,dah
+rasmus dahlin,2,pop,2026-12-06,2026-12-06,1,12,dah
+dahl,1,pop,2026-12-06,2026-12-06,1,13,dah
+zip a dee doo dah,5,pop,2026-12-06,2026-12-06,1,14,dah
+dahlonega,1,pop,2026-12-06,2026-12-06,1,15,dah
+roald dahl the twits,4,pop,2026-12-06,2026-12-06,1,16,dah
+dahli,1,pop,2026-12-06,2026-12-06,1,17,dah
+bonzo dog doo dah band,5,pop,2026-12-06,2026-12-06,1,18,dah
+dahon,1,pop,2026-12-06,2026-12-06,1,19,dah
+mbf,1,pop,2026-12-06,2026-12-06,1,0,mbf
